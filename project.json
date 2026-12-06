@@ -1,10 +1,12 @@
 {
     "name": "Dark Matter",
     "id": "23c19b61-2109-40c0-925e-b475ddb73564",
+    "version": 1,
     "icon": "./images/Dark Matter.png",
     "meta": {
         "dirty": [],
-        "french_punctuation": true
+        "french_punctuation": false,
+        "language": "en"
     },
     "cards": [
         {
@@ -336,7 +338,7 @@
             "project_number": 2,
             "front": {
                 "doom": "7",
-                "flavor_text": "As you try to make sense of the situation, an alarm blares through the chambers and interrupts your thoughts. \n<center><font \"./fonts/agencyfb.ttf\">ALERT.\nENGINE STABILITY AT 7%.\nSYSTEM POWER CRITICAL.\nREQUIRES IMMEDIATE ATTENTION.\n</font>",
+                "flavor_text": "As you try to make sense of the situation, an alarm blares through the chambers and interrupts your thoughts. \n::: center\n<font \"./fonts/agencyfb.ttf\">ALERT.\nENGINE STABILITY AT 7%.\nSYSTEM POWER CRITICAL.\nREQUIRES IMMEDIATE ATTENTION.\n</font>",
                 "illustration": "./images/edited_images/0_space.jpg",
                 "illustration_pan_x": -1623.0,
                 "illustration_pan_y": -1058.0,
@@ -389,7 +391,7 @@
                 "illustration_scale": 3.028,
                 "index": "2b",
                 "subtitle": "Unmanned Power Loader",
-                "text": "<b>Spawn --</b> Cargo Hold.\nHunter. \nWhile moving or engaging, UPL-A21 'Demhe' ignores investigators without an <t>AI</t> encounter card in their threat area.\n<size 8.0><center><i><font \"./fonts/AgencyFB.ttf\">\"TARGET ACQUIRED\"</font></i></size>",
+                "text": "<b>Spawn --</b> Cargo Hold.\nHunter. \nWhile moving or engaging, UPL-A21 'Demhe' ignores investigators without an <t>AI</t> encounter card in their threat area.\n::: center\n<size 8.0><i><font \"./fonts/AgencyFB.ttf\">\"TARGET ACQUIRED\"</font></i></size>",
                 "title": "<unique><name>",
                 "traits": "AI. Machine. Elite.",
                 "type": "enemy",
@@ -418,7 +420,7 @@
             "back": {
                 "name": "Blackout",
                 "index": "3b",
-                "text": "<blockquote>Without warning, all of the lights in your room shut off. A loud mechanical thud and a sharp pain in the back of your head are the last things you remember before you plummet to the floor, into unconsciousness.</blockquote>\nEach remaining undefeated investigator is defeated and suffers 1 physical trauma. ",
+                "text": "::: blockquote\nWithout warning, all of the lights in your room shut off. A loud mechanical thud and a sharp pain in the back of your head are the last things you remember before you plummet to the floor, into unconsciousness.\n:::\nEach remaining undefeated investigator is defeated and suffers 1 physical trauma. ",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -444,7 +446,7 @@
             "back": {
                 "name": "Systems Online",
                 "index": "1b",
-                "text": "<blockquote>As the nuclear-ion engines begin their reboot sequence, the emergency lights shut off and leave you in darkness.\nYou see glimpses of an image -- of a memory. A great golden palace stands before you, older than time itself. A throne befit for a Queen, reigning over the infinite void of a sunless space. \nWhen the main fluorescent lights return, an ear piercing scream resonates out of the intercom system. It is the sound of several children's roboticized voices crying out in unison. \"Intruders detected! Go away! Please, leave us alone!\"</blockquote>\nShuffle the set aside <i>Artificial Intelligence</i> encounter set into the encounter deck, along with the encounter discard pile. This set is indicated by the following icon:\n<center><image \"project://icons/artificial intelligence.png\" 1cm>\n<left>Advance to agenda 2a and act 2a. Do not remove doom from play and move all doom from agenda 1a to agenda 2a.",
+                "text": "::: blockquote\nAs the nuclear-ion engines begin their reboot sequence, the emergency lights shut off and leave you in darkness.\nYou see glimpses of an image -- of a memory. A great golden palace stands before you, older than time itself. A throne befit for a Queen, reigning over the infinite void of a sunless space. \nWhen the main fluorescent lights return, an ear piercing scream resonates out of the intercom system. It is the sound of several children's roboticized voices crying out in unison. \"Intruders detected! Go away! Please, leave us alone!\"\n:::\nShuffle the set aside <i>Artificial Intelligence</i> encounter set into the encounter deck, along with the encounter discard pile. This set is indicated by the following icon:\n::: center\n<image \"project://icons/artificial intelligence.png\" 1cm>\n::: left\nAdvance to agenda 2a and act 2a. Do not remove doom from play and move all doom from agenda 1a to agenda 2a.",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -470,7 +472,7 @@
             "back": {
                 "name": "The Realm of Dreams",
                 "index": "2b",
-                "text": "<blockquote>It would be impossible to physically bypass or rewire K2-PS187. However, there is another way to repair the 'computer'. If you can reprogram the cryosleep chamber's dream protocols to interface with K2-PS187, you will essentially create a pocket reality in which you can virtually interact with K2-PS187 within its dreams. From there, you'll be able to bring the poor minds back to their senses.\nHowever, without proper psychological conditioning, entering the virtual reality may be damaging to your identity -- leaving you in a state of decoherence. Although some of your procedural memories have returned, your self-identity is still out of tune. You may want to explore the ship and remember who you used to be.</blockquote>\nPut the set aside Virtual Access Key story asset into play under any investigator's control. That investigator may choose to add it to their deck. This card does not count towards that investigator's deck limit.",
+                "text": "::: blockquote\nIt would be impossible to physically bypass or rewire K2-PS187. However, there is another way to repair the 'computer'. If you can reprogram the cryosleep chamber's dream protocols to interface with K2-PS187, you will essentially create a pocket reality in which you can virtually interact with K2-PS187 within its dreams. From there, you'll be able to bring the poor minds back to their senses.\nHowever, without proper psychological conditioning, entering the virtual reality may be damaging to your identity -- leaving you in a state of decoherence. Although some of your procedural memories have returned, your self-identity is still out of tune. You may want to explore the ship and remember who you used to be.\n:::\nPut the set aside Virtual Access Key story asset into play under any investigator's control. That investigator may choose to add it to their deck. This card does not count towards that investigator's deck limit.",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -490,7 +492,7 @@
                 "illustration_scale": 1.891,
                 "index": "3a",
                 "level": "None",
-                "text": "<obj> After an investigator at the Cryosleep Quarters performs a scan matching the icon below, regardless of whether it is successful or not, you may advance.\t\n<center><image \"project://images/edited_images/clover.png\" 0.59cm>\n\n<left><i>(Beware -- remember to recollect as many memories as you can.)</i>\n\n",
+                "text": "<obj> After an investigator at the Cryosleep Quarters performs a scan matching the icon below, regardless of whether it is successful or not, you may advance.\t\n::: center\n<image \"project://images/edited_images/clover.png\" 0.59cm>\n\n::: left\n<i>(Beware -- remember to recollect as many memories as you can.)</i>\n\n",
                 "type": "act"
             },
             "back": {
@@ -710,7 +712,7 @@
                 "illustrator": "Illus. Ann Manly",
                 "level": "None",
                 "shroud": "3",
-                "text": "<action>: <b>Scan.</b> Look for medical supplies. Search for the topmost card in the scanning deck with the icon below and draw it. Shuffle the scanning deck.\n<center><image \"project://images/edited_images/heart.png\" 0.59cm>",
+                "text": "<action>: <b>Scan.</b> Look for medical supplies. Search for the topmost card in the scanning deck with the icon below and draw it. Shuffle the scanning deck.\n::: center\n<image \"project://images/edited_images/heart.png\" 0.59cm>",
                 "traits": "Tatterdemalion.",
                 "type": "location"
             },
@@ -861,7 +863,7 @@
                 "level": "None",
                 "sanity": "<dash>",
                 "slot": "Body",
-                "text": "<rev> You may put <name> into play under the control of any investigator.\n<action> <action> If you are at an <t>Access</t> location: Move to another <t>Access</t> location. Then, <b>Scan.</b> Search for the topmost card in the scanning deck with the icon below and draw it. Shuffle the scanning deck.\n<center><image \"project://images/edited_images/star.png\" 0.59cm>",
+                "text": "<rev> You may put <name> into play under the control of any investigator.\n<action> <action> If you are at an <t>Access</t> location: Move to another <t>Access</t> location. Then, <b>Scan.</b> Search for the topmost card in the scanning deck with the icon below and draw it. Shuffle the scanning deck.\n::: center\n<image \"project://images/edited_images/star.png\" 0.59cm>",
                 "traits": "Armor. Item.",
                 "type": "asset"
             },
@@ -886,7 +888,7 @@
             "project_number": 18,
             "front": {
                 "level": "None",
-                "text": "<blockquote>You search the Tatterdemalion's console and discover its itinerary. Over a year ago, the ship departed in search of a trans-Saturnian asteroid of extrasolar origin codenamed \"Fragment\". The crew eventually found the mysterious object and sent several survey and excavation teams for unknown purposes. The mission proceeded smoothly, until the Tatterdemalion suddenly lost contact with one of its survey teams deep within the subterranean caverns of Fragment. \nDespite the disappearance, the mission was apparently deemed a success, and the ship was set to return home.\nYou vaguely recall stepping out of a shuttle, onto the rocky surface of a golden asteroid. The stars glittered bright and red. You must have been on one of the Tatterdemalion's survey teams.</blockquote>\nEach investigator at your location adds 1 tally mark next to their \"Memories\".\nYou may gain up to 3 resources.\nAdd this card to the victory display.\n<center><b>Victory 1.</b>\n<hr>",
+                "text": "::: blockquote\nYou search the Tatterdemalion's console and discover its itinerary. Over a year ago, the ship departed in search of a trans-Saturnian asteroid of extrasolar origin codenamed \"Fragment\". The crew eventually found the mysterious object and sent several survey and excavation teams for unknown purposes. The mission proceeded smoothly, until the Tatterdemalion suddenly lost contact with one of its survey teams deep within the subterranean caverns of Fragment. \nDespite the disappearance, the mission was apparently deemed a success, and the ship was set to return home.\nYou vaguely recall stepping out of a shuttle, onto the rocky surface of a golden asteroid. The stars glittered bright and red. You must have been on one of the Tatterdemalion's survey teams.\n:::\nEach investigator at your location adds 1 tally mark next to their \"Memories\".\nYou may gain up to 3 resources.\nAdd this card to the victory display.\n::: center\n<b>Victory 1.</b>\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -942,7 +944,7 @@
             "project_number": 20,
             "front": {
                 "level": "None",
-                "text": "<blockquote>Within the digital environment of the ship, you come across a vault containing petabytes of encrypted data. It appears that the Tatterdemalion's archives contain the brain scans and histories of hundreds of people from the 20th and 21st century. Curious, you search for your own name and are surprised to find files corresponding to your past life. \nAccording to these records, you were institutionalized after attempting to sabotage a theatre play. You lived the rest of your life in isolation, warning to all of \"Carcosa\" and of the one named \"Hastur\". After your death, your brain was preserved by the institution and eventually scanned for scientific research.\nDespite feeling sorrow for your past life, you can finally let go of that reality. Even though it's not exactly the world you expected, you've been given a second chance at life, and aim to not repeat the same mistakes.</blockquote>\nEach investigator at your location adds 1 tally mark next to their \"Memories\".\nYou may heal up to 2 horror.\nAdd this card to the victory display.\n<center><b>Victory 1.</b>\n<hr>",
+                "text": "::: blockquote\nWithin the digital environment of the ship, you come across a vault containing petabytes of encrypted data. It appears that the Tatterdemalion's archives contain the brain scans and histories of hundreds of people from the 20th and 21st century. Curious, you search for your own name and are surprised to find files corresponding to your past life. \nAccording to these records, you were institutionalized after attempting to sabotage a theatre play. You lived the rest of your life in isolation, warning to all of \"Carcosa\" and of the one named \"Hastur\". After your death, your brain was preserved by the institution and eventually scanned for scientific research.\nDespite feeling sorrow for your past life, you can finally let go of that reality. Even though it's not exactly the world you expected, you've been given a second chance at life, and aim to not repeat the same mistakes.\n:::\nEach investigator at your location adds 1 tally mark next to their \"Memories\".\nYou may heal up to 2 horror.\nAdd this card to the victory display.\n::: center\n<b>Victory 1.</b>\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -977,7 +979,7 @@
                 "illustrator": "Illus. GG-arts",
                 "level": "None",
                 "subtitle": "Artificial Co-Pilot",
-                "text": "Aloof. Alert.\n<action>: <b>Parley.</b> Test <willpower> (3). If you fail, <name> attacks you. If you succeed, choose one of the icons below; <b>Scan.</b> Search for the topmost card in the scanning deck with the chosen icon and draw it. Shuffle the scanning deck.\n<center><image \"project://images/edited_images/clover.png\" 0.59cm> <center><image \"project://images/edited_images/t.png\" 0.59cm> ",
+                "text": "Aloof. Alert.\n<action>: <b>Parley.</b> Test <willpower> (3). If you fail, <name> attacks you. If you succeed, choose one of the icons below; <b>Scan.</b> Search for the topmost card in the scanning deck with the chosen icon and draw it. Shuffle the scanning deck.\n::: center, center\n<image \"project://images/edited_images/clover.png\" 0.59cm> <image \"project://images/edited_images/t.png\" 0.59cm> ",
                 "title": "<unique><name>",
                 "traits": "AI. Machine.",
                 "type": "enemy",
@@ -1003,7 +1005,7 @@
             "project_number": 22,
             "front": {
                 "level": "None",
-                "text": "<blockquote>You finally uncover the direct access point to interface with the Tatterdemalion's main computer, K2-PS187. However, you quickly realize that disabling or rewiring it will not be as simple as you anticipated. \nK2-PS187 is not a true computer at all, and is actually a cybernetic organism. Deep within the mechanics of the ship’s bridge is the computer core, and within it are the disembodied brains of six young children. These brains are linked together to form a very powerful super-computer.\nThe situation sickens you to the core. Who would do such a thing? Damning these minds to an eternity of calculating ship trajectories and processing algorithms. You feel guilty, knowing that you must have been part of this heinous crew.</blockquote>\nEach investigator adds 1 tally mark next to their \"Memories\", regardless of their location.\nAdvance to act 2b.\nAdd this card to the victory display.\n\n<center><b>Victory 1.</b>\n<hr>",
+                "text": "::: blockquote\nYou finally uncover the direct access point to interface with the Tatterdemalion's main computer, K2-PS187. However, you quickly realize that disabling or rewiring it will not be as simple as you anticipated. \nK2-PS187 is not a true computer at all, and is actually a cybernetic organism. Deep within the mechanics of the ship’s bridge is the computer core, and within it are the disembodied brains of six young children. These brains are linked together to form a very powerful super-computer.\nThe situation sickens you to the core. Who would do such a thing? Damning these minds to an eternity of calculating ship trajectories and processing algorithms. You feel guilty, knowing that you must have been part of this heinous crew.\n:::\nEach investigator adds 1 tally mark next to their \"Memories\", regardless of their location.\nAdvance to act 2b.\nAdd this card to the victory display.\n\n::: center\n<b>Victory 1.</b>\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -1037,7 +1039,7 @@
                 "illustration_scale": 1.308,
                 "illustrator": "Illus. Frankie Perez",
                 "level": "None",
-                "text": "Aloof. Retaliate.\n<for> After you defeat this enemy: <b>Scan.</b> Search for the topmost card in the scanning deck with the icon below and draw it. Shuffle the scanning deck.\n<center><image \"project://images/edited_images/clover.png\" 0.59cm> ",
+                "text": "Aloof. Retaliate.\n<for> After you defeat this enemy: <b>Scan.</b> Search for the topmost card in the scanning deck with the icon below and draw it. Shuffle the scanning deck.\n::: center\n<image \"project://images/edited_images/clover.png\" 0.59cm> ",
                 "title": "<unique><name>",
                 "traits": "Humanoid. AI. Machine.",
                 "type": "enemy",
@@ -1107,7 +1109,7 @@
                 "illustration_scale": 1.3834,
                 "illustrator": "Illus. omen2501",
                 "level": "None",
-                "text": "<rev> You may put this card into play under the control of any investigator.\n<action> Spend 2<investigator> clues, as a group: <b>Scan.</b> Search for the topmost card in the scanning deck with the icon below and draw it. Shuffle the scanning deck.\n<center><image \"project://images/edited_images/clover.png\" 0.59cm> ",
+                "text": "<rev> You may put this card into play under the control of any investigator.\n<action> Spend 2<investigator> clues, as a group: <b>Scan.</b> Search for the topmost card in the scanning deck with the icon below and draw it. Shuffle the scanning deck.\n::: center\n<image \"project://images/edited_images/clover.png\" 0.59cm> ",
                 "traits": "Device.",
                 "type": "asset"
             },
@@ -1167,7 +1169,7 @@
             "project_number": 27,
             "front": {
                 "level": "None",
-                "text": "<blockquote>Donning the EVA suit, you leave the pressurized atmosphere of the ship to climb across the outside of the vessel. The Tatterdemalion appears much larger from the outside -- you barely see the access point on the other side. It will take quite some time to traverse the ship.\nAs you glide forwards, a glint from above catches your eye. A yellow and green flare undulates in the canvas of space. It dances in the sky and entwines into a singular design -- rings of concentric semicircles lined with strange runes, and at the center is a pair of wavy lines. You have seen this symbol before -- during the presentation of The King in Yellow. However, this wasn't the one in the Ward Theatre, but an amateur performance in the cramped and industrial interior of the Tatterdemalion. \nAfter the strange lights fade away, you realize you completely let go of your tethers and were beginning to drift away. With a small thrust of your suit's reaction control system, you grab hold of the ship once more and hastily climb your way to the next airlock, with a much firmer grip.</blockquote>\nAdd 2 tally marks next to your \"Memories\".\nAdd this card to the victory display.\n<center><b>Victory 1.</b>\n<hr>",
+                "text": "::: blockquote\nDonning the EVA suit, you leave the pressurized atmosphere of the ship to climb across the outside of the vessel. The Tatterdemalion appears much larger from the outside -- you barely see the access point on the other side. It will take quite some time to traverse the ship.\nAs you glide forwards, a glint from above catches your eye. A yellow and green flare undulates in the canvas of space. It dances in the sky and entwines into a singular design -- rings of concentric semicircles lined with strange runes, and at the center is a pair of wavy lines. You have seen this symbol before -- during the presentation of The King in Yellow. However, this wasn't the one in the Ward Theatre, but an amateur performance in the cramped and industrial interior of the Tatterdemalion. \nAfter the strange lights fade away, you realize you completely let go of your tethers and were beginning to drift away. With a small thrust of your suit's reaction control system, you grab hold of the ship once more and hastily climb your way to the next airlock, with a much firmer grip.\n:::\nAdd 2 tally marks next to your \"Memories\".\nAdd this card to the victory display.\n::: center\n<b>Victory 1.</b>\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -1228,8 +1230,13 @@
             "project_number": 29,
             "front": {
                 "level": "None",
-                "text": "<blockquote>Near the stern of the vessel is a large structure of human bones and skulls. At the top of the creation is a wax sculpture of a female figure in a yellow dress. The sculpture itself must be at least a hundred years old. It all seems so surreal, and sad.\nIn front of the strange altar lies a scroll which holds the first draft of a new prayer being written to a “Tassilda, Royal Princess of Carcosa.” You are certain you have heard this name before, but you can't recall when.</blockquote>\nEach investigator at your location adds 1 tally mark next to their \"Memories\".\nYou must either (choose one):\n<bullet>  Place 1 doom on the current agenda and \nadd this card to the victory display. This \neffect may cause the current agenda to \nadvance.\n<bullet>  Remove this card from the game.\n\n<center> <b>Victory 2.</b>\n<hr>",
-                "type": "story"
+                "text": "::: blockquote\nNear the stern of the vessel is a large structure of human bones and skulls. At the top of the creation is a wax sculpture of a female figure in a yellow dress. The sculpture itself must be at least a hundred years old. It all seems so surreal, and sad.\nIn front of the strange altar lies a scroll which holds the first draft of a new prayer being written to a “Tassilda, Royal Princess of Carcosa.” You are certain you have heard this name before, but you can't recall when.\n:::\nEach investigator at your location adds 1 tally mark next to their \"Memories\".\nYou must either (choose one):\n<bullet>  Place 1 doom on the current agenda and \nadd this card to the victory display. This \neffect may cause the current agenda to \nadvance.\n<bullet>  Remove this card from the game.",
+                "text_region": {
+                    "height": 1445,
+                    "inherit": true
+                },
+                "type": "story",
+                "victory": "Victory 2."
             },
             "back": {
                 "copyright": " ",
@@ -1252,7 +1259,7 @@
             "project_number": 30,
             "front": {
                 "level": "None",
-                "text": "<blockquote>Now that the ship's power has been restored and the imminent threat eliminated, you can re-examine the protocols of the cryo-chamber in which you were hibernating. The database mentions names and dates you have never heard of before, but that you instinctively know refer to you and your true history. According to the control panel, you were a citizen of the United Colonial Coalition, and you were born in 2127, in a city named New Brooklyn.\nFurther details suggest that the ship's AI has been implanting and running a simulation with the bodies of several of the sleeping crew. You probe for more information, but the main network catches on and shuts down the display before you can continue.</blockquote>\nEach investigator at your location adds 1 tally mark next to their \"Memories\".\nYou may search the top 6 cards of your deck for a card and draw it.\nAdd this card to the victory display.\n<center><b>Victory 1.</b>\n<hr>",
+                "text": "::: blockquote\nNow that the ship's power has been restored and the imminent threat eliminated, you can re-examine the protocols of the cryo-chamber in which you were hibernating. The database mentions names and dates you have never heard of before, but that you instinctively know refer to you and your true history. According to the control panel, you were a citizen of the United Colonial Coalition, and you were born in 2127, in a city named New Brooklyn.\nFurther details suggest that the ship's AI has been implanting and running a simulation with the bodies of several of the sleeping crew. You probe for more information, but the main network catches on and shuts down the display before you can continue.\n:::\nEach investigator at your location adds 1 tally mark next to their \"Memories\".\nYou may search the top 6 cards of your deck for a card and draw it.\nAdd this card to the victory display.\n::: center\n<b>Victory 1.</b>\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -1561,7 +1568,7 @@
             "back": {
                 "name": "<font \"./fonts/Chiller.ttf\"><b>NIGHT TERROR</b>",
                 "index": "1b",
-                "text": "<blockquote>You hear a giggling laughter that echoes through the virtual landscape. Footsteps shuffle from somewhere nearby, growing steadily louder. A nightmarish fiend creeps out of the shadows. Standing seven feet tall, with a white-painted face, red-ringed eyes, and unnatural yellow curly hair, the thing almost looks like a clown. But no real clown would ever wear the tattered, moldy, yellow-and black costume it’s garbed in. No clown’s eyes would ever be filled with such crazed menace. It smiles unnaturally wide, showing row upon row of sharp, triangular teeth. Upon its head is an old-fashioned doctor’s round reflector; around its neck hangs a stethoscope. It raises its fingers and you can see that each finger ends in a long, old-fashioned hypodermic needle. \nThis can only be every child’s worst nightmare, and you instantly, almost instinctively, know what this creature must be. This is the Boogeyman.</blockquote>\nIf it is act 1, spawn the set aside The Boogeyman enemy at the School Grounds, exhausted.\nIf it is act 2, spawn the set aside The Boogeyman enemy at the Entrance Hall, exhausted. \nRegardless of the current act, shuffle the set aside <i>The Boogeyman</i> encounter set into the encounter deck, along with the encounter discard pile. This set is indicated by the following icon:\n<center><image \"project://icons/the boogeyman.png\" 0.7cm>",
+                "text": "::: blockquote\nYou hear a giggling laughter that echoes through the virtual landscape. Footsteps shuffle from somewhere nearby, growing steadily louder. A nightmarish fiend creeps out of the shadows. Standing seven feet tall, with a white-painted face, red-ringed eyes, and unnatural yellow curly hair, the thing almost looks like a clown. But no real clown would ever wear the tattered, moldy, yellow-and black costume it’s garbed in. No clown’s eyes would ever be filled with such crazed menace. It smiles unnaturally wide, showing row upon row of sharp, triangular teeth. Upon its head is an old-fashioned doctor’s round reflector; around its neck hangs a stethoscope. It raises its fingers and you can see that each finger ends in a long, old-fashioned hypodermic needle. \nThis can only be every child’s worst nightmare, and you instantly, almost instinctively, know what this creature must be. This is the Boogeyman.\n:::\nIf it is act 1, spawn the set aside The Boogeyman enemy at the School Grounds, exhausted.\nIf it is act 2, spawn the set aside The Boogeyman enemy at the Entrance Hall, exhausted. \nRegardless of the current act, shuffle the set aside <i>The Boogeyman</i> encounter set into the encounter deck, along with the encounter discard pile. This set is indicated by the following icon:\n::: center\n<image \"project://icons/the boogeyman.png\" 0.7cm>",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -1581,13 +1588,13 @@
                 "illustration_scale": 1.792,
                 "index": "2a",
                 "level": "None",
-                "text": "<i><center><b><font \"./fonts/boneChiller.ttf\">A-HA! A-HA! A-HA! \nDon't you wanna play with me?</font></b></i>\n<left>\nEach location is connected to each location adjacent to it.\n<for> At the start of the enemy phase, if The Boogeyman is at the same location as an <t>Avatar</t> story asset: Place 1 doom on that story asset.",
+                "text": "::: center\n<i><b><font \"./fonts/boneChiller.ttf\">A-HA! A-HA! A-HA! \nDon't you wanna play with me?</font></b></i>\n::: left\nEach location is connected to each location adjacent to it.\n<for> At the start of the enemy phase, if The Boogeyman is at the same location as an <t>Avatar</t> story asset: Place 1 doom on that story asset.",
                 "type": "agenda"
             },
             "back": {
                 "name": "<font \"./fonts/boneChiller.ttf\">FEAR",
                 "index": "2b",
-                "text": "<i><center><font \"./fonts/boneChiller.ttf\">What took     you so long?\nNow we       can play \nforever      and ever \nand        ever.\nEach                    remaining\ninvestigator          is      \ndefeated. </i> </font></size></i>",
+                "text": "::: center\n<i><font \"./fonts/boneChiller.ttf\">What took     you so long?\nNow we       can play \nforever      and ever \nand        ever.\nEach                    remaining\ninvestigator          is      \ndefeated. </i> </font></size></i>",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -1614,7 +1621,7 @@
             "back": {
                 "name": "Scrambled Minds",
                 "index": "1b",
-                "text": "<blockquote>It doesn't take long for you to realize that something is horribly wrong. The interior is tangled in an impossible maze of hallways, spurting off into every direction.The school's simulation has been completely corrupted. It will be impossible to find the children without first restoring the layout, one segment of code at a time. </blockquote>\nPut the set aside Undefined Room locations into play in the area around the Entrance Hall, according to the following schematic of icons:\n\n<center><image \"project://images/edited_images/cross.png\" 0.59cm> <image \"project://images/edited_images/moon.png\" 0.59cm> <image \"project://images/edited_images/triangle.png\" 0.59cm> \n<image \"project://images/edited_images/square.png\" 0.59cm> <image \"project://images/edited_images/slash.png\" 0.59cm> <image \"project://images/edited_images/circle.png\" 0.59cm> \n\n<left><i>(Where  <image \"project://images/edited_images/slash.png\" 0.3cm center>  is the Entrance Hall.)</i>",
+                "text": "::: blockquote\nIt doesn't take long for you to realize that something is horribly wrong. The interior is tangled in an impossible maze of hallways, spurting off into every direction.The school's simulation has been completely corrupted. It will be impossible to find the children without first restoring the layout, one segment of code at a time. \n:::\nPut the set aside Undefined Room locations into play in the area around the Entrance Hall, according to the following schematic of icons:\n\n::: center\n<image \"project://images/edited_images/cross.png\" 0.59cm> <image \"project://images/edited_images/moon.png\" 0.59cm> <image \"project://images/edited_images/triangle.png\" 0.59cm> \n<image \"project://images/edited_images/square.png\" 0.59cm> <image \"project://images/edited_images/slash.png\" 0.59cm> <image \"project://images/edited_images/circle.png\" 0.59cm> \n\n::: left\n<i>(Where  <image \"project://images/edited_images/slash.png\" 0.3cm center>  is the Entrance Hall.)</i>",
                 "type": "act_back"
             },
             "encounter_number": "4",
@@ -1641,7 +1648,7 @@
             "back": {
                 "name": "Scrambled Minds",
                 "index": "1b",
-                "text": "<blockquote>It doesn't take long for you to realize that something is horribly wrong. The interior is tangled in an impossible maze of hallways, spurting off into every direction.The school's simulation has been completely corrupted. It will be impossible to find the children without first restoring the layout, one segment of code at a time. </blockquote>\nPut the set aside Undefined Room locations into play in the area around the Entrance Hall, according to the following schematic of icons:\n\n<center><image \"project://images/edited_images/cross.png\" 0.59cm> <image \"project://images/edited_images/square.png\" 0.59cm> <image \"project://images/edited_images/circle.png\" 0.59cm> \n<image \"project://images/edited_images/moon.png\" 0.59cm> <image \"project://images/edited_images/slash.png\" 0.59cm> <image \"project://images/edited_images/triangle.png\" 0.59cm> \n\n<left><i>(Where  <image \"project://images/edited_images/slash.png\" 0.3cm center>  is the Entrance Hall.)</i>",
+                "text": "::: blockquote\nIt doesn't take long for you to realize that something is horribly wrong. The interior is tangled in an impossible maze of hallways, spurting off into every direction.The school's simulation has been completely corrupted. It will be impossible to find the children without first restoring the layout, one segment of code at a time. \n:::\nPut the set aside Undefined Room locations into play in the area around the Entrance Hall, according to the following schematic of icons:\n\n::: center\n<image \"project://images/edited_images/cross.png\" 0.59cm> <image \"project://images/edited_images/square.png\" 0.59cm> <image \"project://images/edited_images/circle.png\" 0.59cm> \n<image \"project://images/edited_images/moon.png\" 0.59cm> <image \"project://images/edited_images/slash.png\" 0.59cm> <image \"project://images/edited_images/triangle.png\" 0.59cm> \n\n::: left\n<i>(Where  <image \"project://images/edited_images/slash.png\" 0.3cm center>  is the Entrance Hall.)</i>",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -1668,7 +1675,7 @@
             "back": {
                 "name": "Scrambled Minds",
                 "index": "1b",
-                "text": "<blockquote>It doesn't take long for you to realize that something is horribly wrong. The interior is tangled in an impossible maze of hallways, spurting off into every direction.The school's simulation has been completely corrupted. It will be impossible to find the children without first restoring the layout, one segment of code at a time. </blockquote>\nPut the set aside Undefined Room locations into play in the area around the Entrance Hall, according to the following schematic of icons:\n\n<center><image \"project://images/edited_images/triangle.png\" 0.59cm> <image \"project://images/edited_images/cross.png\" 0.59cm> <image \"project://images/edited_images/moon.png\" 0.59cm> \n<image \"project://images/edited_images/square.png\" 0.59cm> <image \"project://images/edited_images/slash.png\" 0.59cm> <image \"project://images/edited_images/circle.png\" 0.59cm> \n\n<left><i>(Where  <image \"project://images/edited_images/slash.png\" 0.3cm center>  is the Entrance Hall.)</i>",
+                "text": "::: blockquote\nIt doesn't take long for you to realize that something is horribly wrong. The interior is tangled in an impossible maze of hallways, spurting off into every direction.The school's simulation has been completely corrupted. It will be impossible to find the children without first restoring the layout, one segment of code at a time. \n:::\nPut the set aside Undefined Room locations into play in the area around the Entrance Hall, according to the following schematic of icons:\n\n::: center\n<image \"project://images/edited_images/triangle.png\" 0.59cm> <image \"project://images/edited_images/cross.png\" 0.59cm> <image \"project://images/edited_images/moon.png\" 0.59cm> \n<image \"project://images/edited_images/square.png\" 0.59cm> <image \"project://images/edited_images/slash.png\" 0.59cm> <image \"project://images/edited_images/circle.png\" 0.59cm> \n\n::: left\n<i>(Where  <image \"project://images/edited_images/slash.png\" 0.3cm center>  is the Entrance Hall.)</i>",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -1689,13 +1696,13 @@
                 "illustrator": "Illus. Robert Huckestein",
                 "index": "2a",
                 "level": "None",
-                "text": "<free> Spend 1<investigator> clues, as a group: Switch two adjacent locations with each other.\n<b>Objective --</b> At the end of the round, if the configuration of <t>School</t> locations correspond to the following schematic, advance.\n\n<center><image \"project://images/edited_images/circle.png\" 0.59cm> <image \"project://images/edited_images/square.png\" 0.59cm> <image \"project://images/edited_images/triangle.png\" 0.59cm>  \n<center>                    <image \"project://images/edited_images/cross.png\" 0.59cm> <image \"project://images/edited_images/slash.png\" 0.59cm> <image \"project://images/edited_images/moon.png\" 0.59cm>",
+                "text": "<free> Spend 1<investigator> clues, as a group: Switch two adjacent locations with each other.\n<b>Objective --</b> At the end of the round, if the configuration of <t>School</t> locations correspond to the following schematic, advance.\n\n::: center\n<image \"project://images/edited_images/circle.png\" 0.59cm> <image \"project://images/edited_images/square.png\" 0.59cm> <image \"project://images/edited_images/triangle.png\" 0.59cm>  \n::: center\n                    <image \"project://images/edited_images/cross.png\" 0.59cm> <image \"project://images/edited_images/slash.png\" 0.59cm> <image \"project://images/edited_images/moon.png\" 0.59cm>",
                 "type": "act"
             },
             "back": {
                 "name": "Just a Bad Dream",
                 "index": "2b",
-                "text": "<blockquote>When the school's simulation has finally been restored, a choir of children's voices cry out, insane with terror, from the school's intercom system. \"What did you do? We scrambled the school so the Boogeyman couldn't find us! It's coming to eat us!\"\nYou realize now that the corruption of the school and the Boogeyman itself are not an outside influence -- they are the manifestations of the childrens' insanity, the personifications of their fears. What could have driven them to the edge of sanity? Regardless, if you can convince them that the monster stems from their own simulated imagination, perhaps you can save them before they are completely consumed by the terror.</blockquote>\nIf The Boogeyman is not in play, spawn it in the Entrance Hall.\nReveal each unrevealed locations.\nRandomly attach a set aside <t>Avatar</t> story asset to Classroom K2, Library, Gymnasium and Biology Lab. <i>(one to each location)</i> \nIf The Boogeyman is at a location with an <t>Avatar</t> story asset, attach that <t>Avatar</t> story asset to the Cafeteria.",
+                "text": "::: blockquote\nWhen the school's simulation has finally been restored, a choir of children's voices cry out, insane with terror, from the school's intercom system. \"What did you do? We scrambled the school so the Boogeyman couldn't find us! It's coming to eat us!\"\nYou realize now that the corruption of the school and the Boogeyman itself are not an outside influence -- they are the manifestations of the childrens' insanity, the personifications of their fears. What could have driven them to the edge of sanity? Regardless, if you can convince them that the monster stems from their own simulated imagination, perhaps you can save them before they are completely consumed by the terror.\n:::\nIf The Boogeyman is not in play, spawn it in the Entrance Hall.\nReveal each unrevealed locations.\nRandomly attach a set aside <t>Avatar</t> story asset to Classroom K2, Library, Gymnasium and Biology Lab. <i>(one to each location)</i> \nIf The Boogeyman is at a location with an <t>Avatar</t> story asset, attach that <t>Avatar</t> story asset to the Cafeteria.",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -1722,7 +1729,7 @@
             "back": {
                 "name": "Nothing to Fear",
                 "index": "3b",
-                "text": "<blockquote>Without fear and terror of its victims minds to prey on, the horrific digital monstrosity deflates like a balloon and dissipates into the simulation.</blockquote>\n(<resolution><b>R3</b>) ",
+                "text": "::: blockquote\nWithout fear and terror of its victims minds to prey on, the horrific digital monstrosity deflates like a balloon and dissipates into the simulation.\n:::\n(<resolution><b>R3</b>) ",
                 "type": "act_back"
             },
             "encounter_number": "8",
@@ -1764,7 +1771,7 @@
             "front": {
                 "name": "<name>",
                 "level": "None",
-                "text": "<blockquote>With patience and care, you reassure Alma and persuade her to open her eyes and carefully scrutinize the simulated nightmare. Through her fingers, she finally notices the subtle discrepancies that can only be observed from specific angles, thus breaking the illusion of the dreadful monster. Without the sustenance of Alma's fear, the Boogeyman's thousand yellow teeth fall out of its gaping maw and shatter across the ceramic floor.  \n\"Thanks for helping us! I'm Alma, and I'm charge of environmental controls on the ship. It's really cold... I need a jacket.\" The little girl strolls out of the school without fear.</blockquote>\nPlace 1 horror token on The Boogeyman from the token pool. If there are 4 horror tokens on The Boogeyman, it is defeated.\n\nAdd this card to the victory display.\n<center><b>Victory 1.</b>\n<hr>",
+                "text": "::: blockquote\nWith patience and care, you reassure Alma and persuade her to open her eyes and carefully scrutinize the simulated nightmare. Through her fingers, she finally notices the subtle discrepancies that can only be observed from specific angles, thus breaking the illusion of the dreadful monster. Without the sustenance of Alma's fear, the Boogeyman's thousand yellow teeth fall out of its gaping maw and shatter across the ceramic floor.  \n\"Thanks for helping us! I'm Alma, and I'm charge of environmental controls on the ship. It's really cold... I need a jacket.\" The little girl strolls out of the school without fear.\n:::\nPlace 1 horror token on The Boogeyman from the token pool. If there are 4 horror tokens on The Boogeyman, it is defeated.\n\nAdd this card to the victory display.\n::: center\n<b>Victory 1.</b>\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -1794,7 +1801,7 @@
             "project_number": 58,
             "front": {
                 "level": "None",
-                "text": "<blockquote>You calm down the boy hiding under the desk and manage to convince him that the Boogeyman is no match for your combined strength and confidence. He stands up and yells towards the fiendish monstrosity. \"We're not scared of you. You're just a clown!\" The abomination cries out in pain as its hypodermic claws shrink and morph into limp red gloves.\nThe boy introduces himself as David. \"I'm in charge of the engines and the main power. I've been feeling awfully sick lately, but thank goodness my stomach finally stopped hurting.\" You tell David to wait for you outside the school, and he quickly runs off.</blockquote>\n\nPlace 1 horror token on The Boogeyman from the token pool. If there are 4 horror tokens on The Boogeyman, it is defeated.\n\nAdd this card to the victory display.\n<center><b>Victory 1.</b>\n<hr>",
+                "text": "::: blockquote\nYou calm down the boy hiding under the desk and manage to convince him that the Boogeyman is no match for your combined strength and confidence. He stands up and yells towards the fiendish monstrosity. \"We're not scared of you. You're just a clown!\" The abomination cries out in pain as its hypodermic claws shrink and morph into limp red gloves.\nThe boy introduces himself as David. \"I'm in charge of the engines and the main power. I've been feeling awfully sick lately, but thank goodness my stomach finally stopped hurting.\" You tell David to wait for you outside the school, and he quickly runs off.\n:::\n\nPlace 1 horror token on The Boogeyman from the token pool. If there are 4 horror tokens on The Boogeyman, it is defeated.\n\nAdd this card to the victory display.\n::: center\n<b>Victory 1.</b>\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -1824,7 +1831,7 @@
             "project_number": 59,
             "front": {
                 "level": "None",
-                "text": "<blockquote>You persuade the anxious girl that the monster's simple artificial intelligence can easily be outwitted and avoided. She observes the Boogeyman's movements, and finally nods in agreement. You both watch as the tattered clown's head deflates like a balloon, and its voice garbles into gibberish.\nThe girl thanks you for your help. \"My name is Tilde. I'm in charge of the ship's digital mainframe and cyber-security. I've had a headache for a while, but now I am feeling much better.\" She carefully navigates around the Boogeyman and exits the school building.</blockquote>\n\nPlace 1 horror token on The Boogeyman from the token pool. If there are 4 horror tokens on The Boogeyman, it is defeated.\n\nAdd this card to the victory display.\n\n<center><b>Victory 1.</b>\n<hr>",
+                "text": "::: blockquote\nYou persuade the anxious girl that the monster's simple artificial intelligence can easily be outwitted and avoided. She observes the Boogeyman's movements, and finally nods in agreement. You both watch as the tattered clown's head deflates like a balloon, and its voice garbles into gibberish.\nThe girl thanks you for your help. \"My name is Tilde. I'm in charge of the ship's digital mainframe and cyber-security. I've had a headache for a while, but now I am feeling much better.\" She carefully navigates around the Boogeyman and exits the school building.\n:::\n\nPlace 1 horror token on The Boogeyman from the token pool. If there are 4 horror tokens on The Boogeyman, it is defeated.\n\nAdd this card to the victory display.\n\n::: center\n<b>Victory 1.</b>\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -1854,7 +1861,7 @@
             "project_number": 60,
             "front": {
                 "level": "None",
-                "text": "<blockquote>You catch up with the boy that is frantically running around and calm him down by convincing him that the Boogeyman will never actually reach him, as it only means to scare him. When the nightmare stops dead in its tracks in front of you, the boy finally sighs in relief. Without the sustenance of the child's fear, the creature's wicked arms and legs shrink to a more comprehensible size.\n\"You can call me Will. I'm in charge of the ship's navigation systems and docking procedures.\" You tell him to wait for you outside, and he complies without hesitation.</blockquote>\n\nPlace 1 horror token on The Boogeyman from the token pool. If there are 4 horror tokens on The Boogeyman, it is defeated.\n\nAdd this card to the victory display.\n\n<center><b>Victory 1.</b>\n<hr>",
+                "text": "::: blockquote\nYou catch up with the boy that is frantically running around and calm him down by convincing him that the Boogeyman will never actually reach him, as it only means to scare him. When the nightmare stops dead in its tracks in front of you, the boy finally sighs in relief. Without the sustenance of the child's fear, the creature's wicked arms and legs shrink to a more comprehensible size.\n\"You can call me Will. I'm in charge of the ship's navigation systems and docking procedures.\" You tell him to wait for you outside, and he complies without hesitation.\n:::\n\nPlace 1 horror token on The Boogeyman from the token pool. If there are 4 horror tokens on The Boogeyman, it is defeated.\n\nAdd this card to the victory display.\n\n::: center\n<b>Victory 1.</b>\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -2466,8 +2473,8 @@
                 "collection_total": "<esi> <esn> /<est>",
                 "damage": 0,
                 "evade": "?",
-                "flavor_text": "<margin 40>A combination of many of the children's <br>greatest fears. The Boogeyman fills the virtual <br>dreamlands with sinister laughter.",
-                "flavor_text_format": "\n<center><i>{value}</i>",
+                "flavor_text": "::: margin 40\nA combination of many of the children's <br>greatest fears. The Boogeyman fills the virtual <br>dreamlands with sinister laughter.",
+                "flavor_text_format": "\n::: center\n<i>{value}</i>",
                 "health": "?",
                 "horror": "2",
                 "illustration": "./images/edited_images/boogey.png",
@@ -2624,7 +2631,7 @@
             "project_number": 70,
             "front": {
                 "doom": "3",
-                "flavor_text": "<center>\"I think I can safely say that nobody understands quantum mechanics.\"\n<right>-- Richard Feynman",
+                "flavor_text": "::: center\n\"I think I can safely say that nobody understands quantum mechanics.\"\n::: right\n-- Richard Feynman",
                 "illustration": "./images/edited_images/quantum mark garlick.jpg",
                 "illustration_pan_x": -467.0,
                 "illustration_pan_y": 3.0,
@@ -2638,7 +2645,7 @@
             "back": {
                 "name": "Observer Effect",
                 "index": "1b",
-                "text": "<blockquote>It doesn't take long for you to realize that there is no such thing as orientation in a place where anything can be simultaneously anywhere. Only the landmarks that you consciously observe will remain in their positions.</blockquote>\nEach investigator at a location without a resource token on it places the top card of the encounter deck into their threat area, face-down.\nShuffle all empty locations <i>(without enemies or investigators)</i> without a resource token on it into the scanning deck. \nIf there is another agenda below this one, set this agenda aside, out of play. Otherwise, add 1 tally mark under \"Impending Doom\" in your Campaign Log and shuffle this agenda with each set aside agenda to form a new agenda deck.",
+                "text": "::: blockquote\nIt doesn't take long for you to realize that there is no such thing as orientation in a place where anything can be simultaneously anywhere. Only the landmarks that you consciously observe will remain in their positions.\n:::\nEach investigator at a location without a resource token on it places the top card of the encounter deck into their threat area, face-down.\nShuffle all empty locations <i>(without enemies or investigators)</i> without a resource token on it into the scanning deck. \nIf there is another agenda below this one, set this agenda aside, out of play. Otherwise, add 1 tally mark under \"Impending Doom\" in your Campaign Log and shuffle this agenda with each set aside agenda to form a new agenda deck.",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -2651,7 +2658,7 @@
             "project_number": 71,
             "front": {
                 "doom": "3",
-                "flavor_text": "<center>\"I think I can safely say that nobody understands quantum mechanics.\"\n<right>-- Richard Feynman",
+                "flavor_text": "::: center\n\"I think I can safely say that nobody understands quantum mechanics.\"\n::: right\n-- Richard Feynman",
                 "illustration": "./images/edited_images/quantum mark garlick.jpg",
                 "illustration_pan_x": -467.0,
                 "illustration_pan_y": 3.0,
@@ -2665,7 +2672,7 @@
             "back": {
                 "name": "Quantum Tunneling",
                 "index": "1b",
-                "text": "<blockquote>You only realize now that every time you blink, something changes. Sometimes, a few rocks will shift a few feet. Some other times, you find yourself in a completely new environment.</blockquote>\nIf the scanning deck is not empty, look at the top card of the scanning deck. If it is a location, put it into play and move each investigator and non-<t>Liminal</t> enemy to it. \nShuffle all empty locations without a resource token on it into the scanning deck. \nIf there is another agenda below this one, set this agenda aside, out of play. Otherwise, add 1 tally mark under \"Impending Doom\" in your Campaign Log and shuffle this agenda with each set aside agenda to form a new agenda deck.",
+                "text": "::: blockquote\nYou only realize now that every time you blink, something changes. Sometimes, a few rocks will shift a few feet. Some other times, you find yourself in a completely new environment.\n:::\nIf the scanning deck is not empty, look at the top card of the scanning deck. If it is a location, put it into play and move each investigator and non-<t>Liminal</t> enemy to it. \nShuffle all empty locations without a resource token on it into the scanning deck. \nIf there is another agenda below this one, set this agenda aside, out of play. Otherwise, add 1 tally mark under \"Impending Doom\" in your Campaign Log and shuffle this agenda with each set aside agenda to form a new agenda deck.",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -2678,7 +2685,7 @@
             "project_number": 72,
             "front": {
                 "doom": "3",
-                "flavor_text": "<center>\"I think I can safely say that nobody understands quantum mechanics.\"\n<right>-- Richard Feynman",
+                "flavor_text": "::: center\n\"I think I can safely say that nobody understands quantum mechanics.\"\n::: right\n-- Richard Feynman",
                 "illustration": "./images/edited_images/quantum mark garlick.jpg",
                 "illustration_pan_x": -467.0,
                 "illustration_pan_y": 3.0,
@@ -2692,7 +2699,7 @@
             "back": {
                 "name": "Uncertainty Principle",
                 "index": "1b",
-                "text": "<blockquote>The basic property of quantum materials can be summed up as an elaboration of wave-particle duality. You never truly know what you are dealing with until you know.</blockquote>\nShuffle the encounter discard pile into the encounter deck. \nIn player order, each investigator places the top card of the encounter deck into their threat area, face-down.\nIf there is another agenda below this one, set this agenda aside, out of play. Otherwise, add 1 tally mark under \"Impending Doom\" in your Campaign Log and shuffle this agenda with each set aside agenda to form a new agenda deck.",
+                "text": "::: blockquote\nThe basic property of quantum materials can be summed up as an elaboration of wave-particle duality. You never truly know what you are dealing with until you know.\n:::\nShuffle the encounter discard pile into the encounter deck. \nIn player order, each investigator places the top card of the encounter deck into their threat area, face-down.\nIf there is another agenda below this one, set this agenda aside, out of play. Otherwise, add 1 tally mark under \"Impending Doom\" in your Campaign Log and shuffle this agenda with each set aside agenda to form a new agenda deck.",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -2705,7 +2712,7 @@
             "project_number": 73,
             "front": {
                 "clues": "3<per>",
-                "flavor_text": "<center><font \"./fonts/agencyfb.ttf\">QUANTUM FIELD UNSTABLE. \nEVACUATE ELBRUS STATION IMMEDIATELY.\n</font>\n<left>The warning startles you awake. Despite the troubling descent, the lander has coasted into one of the craters with minimal damage. It appears most of the asteroid has already been evacuated -- but then who stayed behind to send you the warning during your descent?",
+                "flavor_text": "::: center\n<font \"./fonts/agencyfb.ttf\">QUANTUM FIELD UNSTABLE. \nEVACUATE ELBRUS STATION IMMEDIATELY.\n</font>\n::: left\nThe warning startles you awake. Despite the troubling descent, the lander has coasted into one of the craters with minimal damage. It appears most of the asteroid has already been evacuated -- but then who stayed behind to send you the warning during your descent?",
                 "illustration": "./images/edited_images/asteroid base - artem-khorchev.jpg",
                 "illustration_pan_x": -147.0,
                 "illustration_pan_y": -66.0,
@@ -2718,7 +2725,7 @@
             "back": {
                 "name": "Quantum Shenanigans",
                 "index": "1b",
-                "text": "<blockquote>You finally find the lone scientist on the asteroid -- he introduces himself as Erwin Simmons, the lead quantum researcher at the facility. \"They stole the stabilizing shards!\" Those cultists!\" He explains the recent happenings.  \"Without the shards, the whole asteroid quickly lost itself in uncertainty. Everyone else was evacuated, but I stayed behind to contain the anomaly.\" </blockquote>\n<b>If there are 3 or more tally marks under \"Impending Doom\" in your Campaign Log:</b>\n<blockquote>\"Unfortunately, it's too late -- the maelstrom is affecting my reality. You need to leave this asteroid as soon as you can, lest you get trapped here too!\" Before you can react, the physicist fades out of existence right in front of you. </blockquote>\nShuffle the encounter discard pile into the encounter deck. \nShuffle Erwin Simmons (Fading) with the top 3<investigator> cards of the encounter deck. Then, distribute them into each investigator's threat area, face-down, as evenly as possible.\nProceed to act 2a, Destabilization, and remove act 2a, Quantum Zeno from the game.\n<b>Otherwise:</b>\n<blockquote>Despite the situation, he believes the facility can still be saved if you are able to help him distribute the modified Q-Crystal shards across the asteroid.</blockquote>\nPut the set aside Erwin Simmons (Quantum Physicist) story asset into play under any investigator's control. This story asset does not take up an ally slot for this scenario.\nProceed to act 2a, Quantum Zeno, and remove act 2a, Destabilization from the game.",
+                "text": "::: blockquote\nYou finally find the lone scientist on the asteroid -- he introduces himself as Erwin Simmons, the lead quantum researcher at the facility. \"They stole the stabilizing shards!\" Those cultists!\" He explains the recent happenings.  \"Without the shards, the whole asteroid quickly lost itself in uncertainty. Everyone else was evacuated, but I stayed behind to contain the anomaly.\" \n:::\n<b>If there are 3 or more tally marks under \"Impending Doom\" in your Campaign Log:</b>\n::: blockquote\n\"Unfortunately, it's too late -- the maelstrom is affecting my reality. You need to leave this asteroid as soon as you can, lest you get trapped here too!\" Before you can react, the physicist fades out of existence right in front of you. \n:::\nShuffle the encounter discard pile into the encounter deck. \nShuffle Erwin Simmons (Fading) with the top 3<investigator> cards of the encounter deck. Then, distribute them into each investigator's threat area, face-down, as evenly as possible.\nProceed to act 2a, Destabilization, and remove act 2a, Quantum Zeno from the game.\n<b>Otherwise:</b>\n::: blockquote\nDespite the situation, he believes the facility can still be saved if you are able to help him distribute the modified Q-Crystal shards across the asteroid.\n:::\nPut the set aside Erwin Simmons (Quantum Physicist) story asset into play under any investigator's control. This story asset does not take up an ally slot for this scenario.\nProceed to act 2a, Quantum Zeno, and remove act 2a, Destabilization from the game.",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -2745,7 +2752,7 @@
             "back": {
                 "name": "Certainty",
                 "index": "2b",
-                "text": "<blockquote>The purple glow of Elbrus subsides as you plant the final Q-Shard into the ground. The mad physicist is overjoyed and relieved. You have completely stabilized the quantum field. </blockquote>\n(<resolution><b>R2</b>)",
+                "text": "::: blockquote\nThe purple glow of Elbrus subsides as you plant the final Q-Shard into the ground. The mad physicist is overjoyed and relieved. You have completely stabilized the quantum field. \n:::\n(<resolution><b>R2</b>)",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -2772,7 +2779,7 @@
             "back": {
                 "name": "Uncertainty",
                 "index": "2b",
-                "text": "<b>If an investigator resigned with Erwin Simmons under their control:</b>\n<blockquote>The shuttle takes off in a medley of noises and barely escapes the collapsing quantum field. Erwin looks down at the facility in melancholy. Years of his research, lost in this unreality. Despite the tragedy, he is grateful for your efficacy.</blockquote>\n(<resolution><b>R3</b>)\n<b>Otherwise:</b>\n<blockquote>The shuttle takes off without a hitch and escapes quantum field. The short range radio crackles once more into life and you hear Erwin Simmon's final words. \"So long my friends! Hope you enjoyed your stay! Let it be known that --\". And it cuts to static.</blockquote>\n(<resolution><b>R1</b>)",
+                "text": "<b>If an investigator resigned with Erwin Simmons under their control:</b>\n::: blockquote\nThe shuttle takes off in a medley of noises and barely escapes the collapsing quantum field. Erwin looks down at the facility in melancholy. Years of his research, lost in this unreality. Despite the tragedy, he is grateful for your efficacy.\n:::\n(<resolution><b>R3</b>)\n<b>Otherwise:</b>\n::: blockquote\nThe shuttle takes off without a hitch and escapes quantum field. The short range radio crackles once more into life and you hear Erwin Simmon's final words. \"So long my friends! Hope you enjoyed your stay! Let it be known that --\". And it cuts to static.\n:::\n(<resolution><b>R1</b>)",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -3414,7 +3421,7 @@
             "back": {
                 "name": "In the Open",
                 "index": "1b",
-                "text": "<blockquote>You were not prepared to hear the horrible ear-piercing roar of disembodied cries. Your motion scanner bleeps uncontrollably -- there is biological movement detected in every direction. Whatever thing that has corrupted this ship has finally noticed your arrival.</blockquote>\nShuffle the encounter discard pile into the encounter deck.\nDiscard cards from the top of the encounter deck until an enemy is discarded. Spawn that enemy at the Ship Mainframe.",
+                "text": "::: blockquote\nYou were not prepared to hear the horrible ear-piercing roar of disembodied cries. Your motion scanner bleeps uncontrollably -- there is biological movement detected in every direction. Whatever thing that has corrupted this ship has finally noticed your arrival.\n:::\nShuffle the encounter discard pile into the encounter deck.\nDiscard cards from the top of the encounter deck until an enemy is discarded. Spawn that enemy at the Ship Mainframe.",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -3440,7 +3447,7 @@
             "back": {
                 "name": "The Lost",
                 "index": "2b",
-                "text": "<blockquote>You have come to understand that whatever plague has struck upon Earth has been transmitted to the ship as well. Perhaps the ship was too close to Earth's atmosphere -- or perhaps a crew member had accidentally watched one too many of the undecipherable and corrupting transmissions from Earth. \nWhatever the invisible corruption is, it has begun to affect you as well -- for every time you blink, you see visions of the hell left behind on Earth. Masses of flesh appear around you - sculpting into the shapes of people you once knew.</blockquote>\nIn player order, each investigator must test <willpower> (3). In your Campaign Log, for each investigator who fails, record that <i> (their investigator name) has been corrupted by the Earth.</i>",
+                "text": "::: blockquote\nYou have come to understand that whatever plague has struck upon Earth has been transmitted to the ship as well. Perhaps the ship was too close to Earth's atmosphere -- or perhaps a crew member had accidentally watched one too many of the undecipherable and corrupting transmissions from Earth. \nWhatever the invisible corruption is, it has begun to affect you as well -- for every time you blink, you see visions of the hell left behind on Earth. Masses of flesh appear around you - sculpting into the shapes of people you once knew.\n:::\nIn player order, each investigator must test <willpower> (3). In your Campaign Log, for each investigator who fails, record that <i> (their investigator name) has been corrupted by the Earth.</i>",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -3466,7 +3473,7 @@
             "back": {
                 "name": "Hunger",
                 "index": "3b",
-                "text": "<b>If there are still cards remaining in the scanning deck:</b>\n<blockquote>Another unintelligible scream sounds throughout the Nostalgia II, trembling your ears with force -- the abomination of Earth is closing upon its next prey.</blockquote>\nShuffle the scanning deck and remove the top card of the scanning deck from the game. If it is The Feaster from Afar, spawn it at the lead investigator's location instead.\nFlip this agenda back to agenda 3a.\n<b>If the scanning deck is empty but not the \"Evidence\" deck:</b>\nPut the top card of the \"Evidence\" deck under the scenario reference card. \nFlip this agenda back to agenda 3a.\n<b>If both the scanning deck and the \"Evidence\" deck are empty:</b>\nThe Entity reveals itself! Get ready for a fight! Advance to act 2b and agenda 4a.",
+                "text": "<b>If there are still cards remaining in the scanning deck:</b>\n::: blockquote\nAnother unintelligible scream sounds throughout the Nostalgia II, trembling your ears with force -- the abomination of Earth is closing upon its next prey.\n:::\nShuffle the scanning deck and remove the top card of the scanning deck from the game. If it is The Feaster from Afar, spawn it at the lead investigator's location instead.\nFlip this agenda back to agenda 3a.\n<b>If the scanning deck is empty but not the \"Evidence\" deck:</b>\nPut the top card of the \"Evidence\" deck under the scenario reference card. \nFlip this agenda back to agenda 3a.\n<b>If both the scanning deck and the \"Evidence\" deck are empty:</b>\nThe Entity reveals itself! Get ready for a fight! Advance to act 2b and agenda 4a.",
                 "type": "agenda_back"
             },
             "encounter_number": "4",
@@ -3492,7 +3499,7 @@
             "back": {
                 "name": "In Hiding",
                 "index": "1b",
-                "text": "<blockquote>One of the crew members stumbles out in fear. \"Thank god someone is here to help! I heard your calls but was too scared to answer. There's something else with us on the ship -- It's already taken some of the crew but not all of us. I don't know who to trust!\" \nThey describe an abomination that has been corrupting and consuming all biological and electronic mass on the ship. The entity is able to take on the form of the bodies and equipment it consumes, becoming a perfect imitation of the original. When it all went downhill, the Nostalgia II enacted a rudimentary quarantine procedure, and the crew have been hiding throughout the ship, waiting for help ever since.\nYou can lead the helpless crew member back to the safety of the Tatterdemalion -- but if it is true that this abomination is able to create perfect imitations, how would you know if they are truly human?</blockquote>\nReveal the Ship Mainframe location.",
+                "text": "::: blockquote\nOne of the crew members stumbles out in fear. \"Thank god someone is here to help! I heard your calls but was too scared to answer. There's something else with us on the ship -- It's already taken some of the crew but not all of us. I don't know who to trust!\" \nThey describe an abomination that has been corrupting and consuming all biological and electronic mass on the ship. The entity is able to take on the form of the bodies and equipment it consumes, becoming a perfect imitation of the original. When it all went downhill, the Nostalgia II enacted a rudimentary quarantine procedure, and the crew have been hiding throughout the ship, waiting for help ever since.\nYou can lead the helpless crew member back to the safety of the Tatterdemalion -- but if it is true that this abomination is able to create perfect imitations, how would you know if they are truly human?\n:::\nReveal the Ship Mainframe location.",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -3518,7 +3525,7 @@
             "back": {
                 "name": "Quarantine",
                 "index": "2b",
-                "text": "<b>If you advanced this act due to agenda 3b (it is the only way to get here):</b>\n<blockquote>You have isolated and confirmed the safety of as many crew members as you can. However, there are still a few that cannot be accounted for. \nBefore you figure out what to with the unconfirmed crew, the abomination reveals itself in a colony of molted flesh and metal, ready to use the corrupted mass it gathered to smother your existence. </blockquote>\nLook at the story cards that are under the scenario reference card but do not read them. For each of the story cards, reveal 1 random chaos token from the chaos bag. If you did not reveal an <elder_sign>, <blessing>, '+1', or '0' token, the <t>Crew</t> story asset corresponding to that story card is an imitation of the Entity!  \nIf any of the imitations are in the victory display, proceed to (<resolution><b>R2</b>). \nOtherwise, perform the following:\n<bullet>  Spawn the set aside The Entity enemy at the Ship Mainframe. \n<bullet>  Search for all <t>Crew</t> story assets removed from the game and attach \nthem facedown to the Entity.\n<bullet>  Search for all <t>Crew</t> story assets that are imitations of the Entity and attach them facedown to the Entity.",
+                "text": "<b>If you advanced this act due to agenda 3b (it is the only way to get here):</b>\n::: blockquote\nYou have isolated and confirmed the safety of as many crew members as you can. However, there are still a few that cannot be accounted for. \nBefore you figure out what to with the unconfirmed crew, the abomination reveals itself in a colony of molted flesh and metal, ready to use the corrupted mass it gathered to smother your existence. \n:::\nLook at the story cards that are under the scenario reference card but do not read them. For each of the story cards, reveal 1 random chaos token from the chaos bag. If you did not reveal an <elder_sign>, <blessing>, '+1', or '0' token, the <t>Crew</t> story asset corresponding to that story card is an imitation of the Entity!  \nIf any of the imitations are in the victory display, proceed to (<resolution><b>R2</b>). \nOtherwise, perform the following:\n<bullet>  Spawn the set aside The Entity enemy at the Ship Mainframe. \n<bullet>  Search for all <t>Crew</t> story assets removed from the game and attach \nthem facedown to the Entity.\n<bullet>  Search for all <t>Crew</t> story assets that are imitations of the Entity and attach them facedown to the Entity.",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -3544,7 +3551,7 @@
             "back": {
                 "name": "Final Farewell",
                 "index": "3b",
-                "text": "<blockquote>You hear the scream of a thousand dead -- when you arrive at its source, the amalgamation of body parts, biological processes and metallic wiring is dissolving into the floor's grating. The madness has finally been vanquished.</blockquote>\nRecord in your Campaign Log that <i>you witnessed the manifested madness.</i>\nAdd all <t>Crew</t> story assets you control and in the scanning deck to the victory display.\nProceed to (<resolution><b>R4</b>).",
+                "text": "::: blockquote\nYou hear the scream of a thousand dead -- when you arrive at its source, the amalgamation of body parts, biological processes and metallic wiring is dissolving into the floor's grating. The madness has finally been vanquished.\n:::\nRecord in your Campaign Log that <i>you witnessed the manifested madness.</i>\nAdd all <t>Crew</t> story assets you control and in the scanning deck to the victory display.\nProceed to (<resolution><b>R4</b>).",
                 "type": "act_back"
             },
             "encounter_number": "8",
@@ -3570,7 +3577,7 @@
             "back": {
                 "name": "Hunger",
                 "index": "4b",
-                "text": "<blockquote>The amalgamation catches you off guard -- disassembling into a thousand separate entities and reforming itself right behind you.</blockquote>\nThe Entity immediately moves to the nearest investigator's location and attacks each investigator at that location. \nFlip this agenda back to agenda 4a.",
+                "text": "::: blockquote\nThe amalgamation catches you off guard -- disassembling into a thousand separate entities and reforming itself right behind you.\n:::\nThe Entity immediately moves to the nearest investigator's location and attacks each investigator at that location. \nFlip this agenda back to agenda 4a.",
                 "type": "agenda_back"
             },
             "encounter_number": "5",
@@ -4179,7 +4186,7 @@
             "project_number": 118,
             "front": {
                 "level": "None",
-                "text": "<blockquote>You decipher a human heat signature that the Nostalgia II's computer mainframe was able to keep track during the events of the phenomenon. The heat signature corresponds to the astrobiologist on the ship, Adam Tanner. It appears that he was busy tending to the plants by himself when the quarantine was put into effect, and has not been in any physical contact with anyone else, proving his humanity.</blockquote>\nAdam Tanner is not an imitation.\nPut this card into play next to the act deck.\n<hr>\n<for> After you draw the Adam Tanner story asset from the scanning deck: Draw the top card of the encounter deck.\n<hr>",
+                "text": "::: blockquote\nYou decipher a human heat signature that the Nostalgia II's computer mainframe was able to keep track during the events of the phenomenon. The heat signature corresponds to the astrobiologist on the ship, Adam Tanner. It appears that he was busy tending to the plants by himself when the quarantine was put into effect, and has not been in any physical contact with anyone else, proving his humanity.\n:::\nAdam Tanner is not an imitation.\nPut this card into play next to the act deck.\n::: hr\n<for> After you draw the Adam Tanner story asset from the scanning deck: Draw the top card of the encounter deck.\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -4195,7 +4202,7 @@
             "project_number": 119,
             "front": {
                 "level": "None",
-                "text": "<blockquote>Exploration of the ship's logs determined that it was the captain of the Nostalgia II, Arnold Burr, who initiated the quarantine when the threat first emerged. Knowing that the Captain must have been at an access point when the orders were set, and that the hatches leading to the possible access points have not been opened since then, you deduce that the Captain must still be human.</blockquote>\nCaptain Burr is not an imitation.\nPut this card into play next to the act deck.\n<hr>\n<for> After you draw the Captain Burr story asset from the scanning deck: Draw the top card of the encounter deck.\n<hr>",
+                "text": "::: blockquote\nExploration of the ship's logs determined that it was the captain of the Nostalgia II, Arnold Burr, who initiated the quarantine when the threat first emerged. Knowing that the Captain must have been at an access point when the orders were set, and that the hatches leading to the possible access points have not been opened since then, you deduce that the Captain must still be human.\n:::\nCaptain Burr is not an imitation.\nPut this card into play next to the act deck.\n::: hr\n<for> After you draw the Captain Burr story asset from the scanning deck: Draw the top card of the encounter deck.\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -4211,7 +4218,7 @@
             "project_number": 120,
             "front": {
                 "level": "None",
-                "text": "<blockquote>When you are finally able to access the video recordings for the infirmary, you discover the gnarly events that led up to the quarantine. Doctor Feng had been treating an unknown eye infection in one of the technicians. He was the first to notice that the corruption also took root in some of the medical tools used to examine the poor technician. This proved that whatever was corrupting the ship could also affect electronic equipment as well. Thankfully, the video was able to confirm that the doctor was wearing protective gear and has been hiding in a nearby compartment ever since.</blockquote>\nDoctor Feng is not an imitation.\nPut this card into play next to the act deck.\n<hr>\n<for> After you draw the Doctor Feng story asset from the scanning deck: Draw the top card of the encounter deck.",
+                "text": "::: blockquote\nWhen you are finally able to access the video recordings for the infirmary, you discover the gnarly events that led up to the quarantine. Doctor Feng had been treating an unknown eye infection in one of the technicians. He was the first to notice that the corruption also took root in some of the medical tools used to examine the poor technician. This proved that whatever was corrupting the ship could also affect electronic equipment as well. Thankfully, the video was able to confirm that the doctor was wearing protective gear and has been hiding in a nearby compartment ever since.\n:::\nDoctor Feng is not an imitation.\nPut this card into play next to the act deck.\n::: hr\n<for> After you draw the Doctor Feng story asset from the scanning deck: Draw the top card of the encounter deck.",
                 "type": "story"
             },
             "back": {
@@ -4227,7 +4234,7 @@
             "project_number": 121,
             "front": {
                 "level": "None",
-                "text": "<blockquote>All firearms aboard the Nostalgia II are continuously monitored by the ship's mainframe. These high-tech weapons also provide biometric information on their wielders while they are in their hands. Without too much hassle, you were able to determine that the lieutenant of the ship has not been consumed and imitated by the Entity -- notably because they have been holding onto their handgun the entire time.</blockquote>\nLt. \"Archer\" Michaels is not an imitation.\nPut this card into play next to the act deck.\n<hr>\n<for> After you draw the Lt. \"Archer\" Michaels story asset from the scanning deck: Draw the top card of the encounter deck.\n<hr>",
+                "text": "::: blockquote\nAll firearms aboard the Nostalgia II are continuously monitored by the ship's mainframe. These high-tech weapons also provide biometric information on their wielders while they are in their hands. Without too much hassle, you were able to determine that the lieutenant of the ship has not been consumed and imitated by the Entity -- notably because they have been holding onto their handgun the entire time.\n:::\nLt. \"Archer\" Michaels is not an imitation.\nPut this card into play next to the act deck.\n::: hr\n<for> After you draw the Lt. \"Archer\" Michaels story asset from the scanning deck: Draw the top card of the encounter deck.\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -4243,7 +4250,7 @@
             "project_number": 122,
             "front": {
                 "level": "None",
-                "text": "<blockquote>Although the medical robot \"Mudbug\" is not fully sentient, whatever is corrupting the vessel could still have infected its systems and infiltrate aboard your ship. Thankfully, the Nostalgia II's central mainframe's anti-virus programs are able to confirm that none of the medical robot's systems have been corrupted </blockquote>\nMU-D12 \"Mudbug\" is not an imitation.\nPut this card into play next to the act deck.\n<hr>\n<for> After you draw the MU-D12 \"Mudbug\" story asset from the scanning deck: Draw the top card of the encounter deck.\n<hr>",
+                "text": "::: blockquote\nAlthough the medical robot \"Mudbug\" is not fully sentient, whatever is corrupting the vessel could still have infected its systems and infiltrate aboard your ship. Thankfully, the Nostalgia II's central mainframe's anti-virus programs are able to confirm that none of the medical robot's systems have been corrupted \n:::\nMU-D12 \"Mudbug\" is not an imitation.\nPut this card into play next to the act deck.\n::: hr\n<for> After you draw the MU-D12 \"Mudbug\" story asset from the scanning deck: Draw the top card of the encounter deck.\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -4259,7 +4266,7 @@
             "project_number": 123,
             "front": {
                 "level": "None",
-                "text": "<blockquote>With the mainframe's help, you track down the source of the ship's distress call -- an engineer that has been fixing ventilation problems and who has been stuck in the maintenance areas of the ship ever since her partner mysteriously disappeared during the initial outbreak. She was able to send out a distress beacon by hacking into the comms system. You note that it was impossible for the contagion to reach her while she was in the maintenance areas.</blockquote>\nSophie is not an imitation.\nPut this card into play next to the act deck.\n<hr>\n<for> After you draw the Sophie story asset from the scanning deck: Draw the top card of the encounter deck.\n<hr>",
+                "text": "::: blockquote\nWith the mainframe's help, you track down the source of the ship's distress call -- an engineer that has been fixing ventilation problems and who has been stuck in the maintenance areas of the ship ever since her partner mysteriously disappeared during the initial outbreak. She was able to send out a distress beacon by hacking into the comms system. You note that it was impossible for the contagion to reach her while she was in the maintenance areas.\n:::\nSophie is not an imitation.\nPut this card into play next to the act deck.\n::: hr\n<for> After you draw the Sophie story asset from the scanning deck: Draw the top card of the encounter deck.\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -4588,7 +4595,7 @@
             "project_number": 136,
             "front": {
                 "doom": "3",
-                "flavor_text": "\n<center>\"Titan! to whose immortal eyes,\nThe sufferings of mortality,\nSeen in their sad reality,\nWere not as things that gods despise...\"\n\n<right>-- Lord Byron, Prometheus",
+                "flavor_text": "\n::: center\n\"Titan! to whose immortal eyes,\nThe sufferings of mortality,\nSeen in their sad reality,\nWere not as things that gods despise...\"\n\n::: right\n-- Lord Byron, Prometheus",
                 "illustration": "./images/edited_images/titan julian baum.jpg",
                 "illustration_pan_x": -355.0,
                 "illustration_pan_y": -162.0,
@@ -4602,7 +4609,7 @@
             "back": {
                 "name": "Conspiracy Theory",
                 "index": "1b",
-                "text": "<blockquote>The thick atmospheric pressure of Titan crushes you down into the ground. The Grey alien waits patiently in the tunnel, observing your every move. You realize that the alien appears to be completely immobile -- as if it were a cardboard cut-out. \n</blockquote>\nAdd 1 tally mark under \"Impending Doom\" in your Campaign Log.\nFlip this agenda back to agenda 1a.",
+                "text": "::: blockquote\nThe thick atmospheric pressure of Titan crushes you down into the ground. The Grey alien waits patiently in the tunnel, observing your every move. You realize that the alien appears to be completely immobile -- as if it were a cardboard cut-out. \n:::\nAdd 1 tally mark under \"Impending Doom\" in your Campaign Log.\nFlip this agenda back to agenda 1a.",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -4629,7 +4636,7 @@
             "back": {
                 "name": "They Came from Above!",
                 "index": "2b",
-                "text": "<blockquote>A roar of no creature on Earth resounds throughout the facility. A myriad of flying wings blot out the sun, swooping towards the facility. The lights within the chambers take on a darker, blueish hue -- what you assume must be the Mi-Go's equivalent to an alarm. You realize now that you are in the midst of an interstellar assault. </blockquote>\nShuffle the set aside <i>Interstellar Predators</i> encounter set into the encounter deck, along with the encounter discard pile. This set is indicated by the following icon:\n<center><image \"project://icons/interstellar predators.png\" 1cm>\n<left>Discard cards from the top of the encounter deck until a <t>Byakhee</t> enemy is discarded. Spawn it at the Entrance Tunnel.",
+                "text": "::: blockquote\nA roar of no creature on Earth resounds throughout the facility. A myriad of flying wings blot out the sun, swooping towards the facility. The lights within the chambers take on a darker, blueish hue -- what you assume must be the Mi-Go's equivalent to an alarm. You realize now that you are in the midst of an interstellar assault. \n:::\nShuffle the set aside <i>Interstellar Predators</i> encounter set into the encounter deck, along with the encounter discard pile. This set is indicated by the following icon:\n::: center\n<image \"project://icons/interstellar predators.png\" 1cm>\n::: left\nDiscard cards from the top of the encounter deck until a <t>Byakhee</t> enemy is discarded. Spawn it at the Entrance Tunnel.",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -4698,7 +4705,7 @@
             "back": {
                 "name": "They are Everywhere!",
                 "index": "4b",
-                "text": "<blockquote>The alien forces do not stop. More and more they descend -- you can hear nothing other than the constant flattering of their hideous wings and the shrill of their beaks. It feels as though every time you fend off one of them, another two arrive in its place.</blockquote>\nShuffle the encounter discard pile into the encounter deck.\nDiscard cards from the top of the encounter deck until 1 <investigator> <t>Byakhee</t> enemies are discarded. Spawn them all at the Entrance Tunnel. \nFlip this agenda back to agenda 4a.",
+                "text": "::: blockquote\nThe alien forces do not stop. More and more they descend -- you can hear nothing other than the constant flattering of their hideous wings and the shrill of their beaks. It feels as though every time you fend off one of them, another two arrive in its place.\n:::\nShuffle the encounter discard pile into the encounter deck.\nDiscard cards from the top of the encounter deck until 1 <investigator> <t>Byakhee</t> enemies are discarded. Spawn them all at the Entrance Tunnel. \nFlip this agenda back to agenda 4a.",
                 "type": "agenda_back"
             },
             "encounter_number": "5",
@@ -4724,7 +4731,7 @@
             "back": {
                 "name": "The Fungi from Yuggoth",
                 "index": "1b",
-                "text": "<blockquote>The Grey alien suddenly dissolves into an array of light -- you realize now that it was only a hologram. A large crustacean-like entity crawls out of the shadows from behind it. You remember these aliens, the Mi-Go, who will often use manufactured disguises when dealing with humans, to appear less threatening. \nAnother hologram animates into life. It exhibits the shapes of several humans exchanging jars of brains for stacks of golden plates and other minerals. This must have been a recording of the cultists' \"negotiations\". \nWith its fungoid arms, the alien gestures towards the strange facility, as if inviting you in.</blockquote>\nFlip The Greys to its other side (transfer any damage tokens on it to its other side).\nEach investigator with 3 or fewer \"Memories\" takes 1 horror.\nAdvance to agenda 2a and act 2a. Do not remove doom from play. Move all doom from agenda 1 to agenda 2a.\nAdd 2 doom to agenda 2a for each tally mark under \"Impending Doom\" in your Campaign Log.",
+                "text": "::: blockquote\nThe Grey alien suddenly dissolves into an array of light -- you realize now that it was only a hologram. A large crustacean-like entity crawls out of the shadows from behind it. You remember these aliens, the Mi-Go, who will often use manufactured disguises when dealing with humans, to appear less threatening. \nAnother hologram animates into life. It exhibits the shapes of several humans exchanging jars of brains for stacks of golden plates and other minerals. This must have been a recording of the cultists' \"negotiations\". \nWith its fungoid arms, the alien gestures towards the strange facility, as if inviting you in.\n:::\nFlip The Greys to its other side (transfer any damage tokens on it to its other side).\nEach investigator with 3 or fewer \"Memories\" takes 1 horror.\nAdvance to agenda 2a and act 2a. Do not remove doom from play. Move all doom from agenda 1 to agenda 2a.\nAdd 2 doom to agenda 2a for each tally mark under \"Impending Doom\" in your Campaign Log.",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -4750,7 +4757,7 @@
             "back": {
                 "name": "Over the Moon",
                 "index": "2b",
-                "text": "<b>If the current agenda is agenda 3 or agenda 4:</b>\n<blockquote>You sneak out of the facility while the extraterrestrial swarm is distracted and return to your vessel. Behind you, a large translucent shield covers the entrance to the tunnel. Within moments, the Mi-Go facility begins its retaliation -- a spew of green gas releases into the facility, eradicating the remaining predators. </blockquote>\n (<resolution><b>R2</b>)\n<b>Otherwise:</b>\n<blockquote>With all the information you could attain from the alien facility, you scurry back into your landing vessel and return to the Tatterdemalion.</blockquote>\n (<resolution><b>R2</b>)",
+                "text": "<b>If the current agenda is agenda 3 or agenda 4:</b>\n::: blockquote\nYou sneak out of the facility while the extraterrestrial swarm is distracted and return to your vessel. Behind you, a large translucent shield covers the entrance to the tunnel. Within moments, the Mi-Go facility begins its retaliation -- a spew of green gas releases into the facility, eradicating the remaining predators. \n:::\n (<resolution><b>R2</b>)\n<b>Otherwise:</b>\n::: blockquote\nWith all the information you could attain from the alien facility, you scurry back into your landing vessel and return to the Tatterdemalion.\n:::\n (<resolution><b>R2</b>)",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -4773,7 +4780,7 @@
                 "illustration_scale": 2.7969,
                 "level": "None",
                 "sanity": "<dash>",
-                "text": "<center><image \"project://images/edited_images/square.png\" 0.59cm>",
+                "text": "::: center\n<image \"project://images/edited_images/square.png\" 0.59cm>",
                 "traits": "Brain.",
                 "type": "asset"
             },
@@ -4800,7 +4807,7 @@
                 "illustration_scale": 2.7969,
                 "level": "None",
                 "sanity": "<dash>",
-                "text": "<center><image \"project://images/edited_images/double slash.png\" 0.59cm>",
+                "text": "::: center\n<image \"project://images/edited_images/double slash.png\" 0.59cm>",
                 "traits": "Brain.",
                 "type": "asset"
             },
@@ -4827,7 +4834,7 @@
                 "illustration_scale": 2.7969,
                 "level": "None",
                 "sanity": "<dash>",
-                "text": "<center><image \"project://images/edited_images/diamond.png\" 0.59cm>",
+                "text": "::: center\n<image \"project://images/edited_images/diamond.png\" 0.59cm>",
                 "traits": "Brain.",
                 "type": "asset"
             },
@@ -5346,7 +5353,7 @@
             "project_number": 158,
             "front": {
                 "level": "None",
-                "text": "<blockquote>When the communicator crackles into life, it sounds the murmured hymns of a chant. You realize that this brain must have belonged to one of the cultists.</blockquote>\n<hr>\n<b>If you have 4 or more \"Memories\":</b>\n<blockquote>You try to remind the cultist of the sacred mission to awaken the royal princess of Carcosa. To your surprise, they denounce the existence of Tassilda -- they believe that only the inevitable Hastur could direct the great play that is the universe.</blockquote>\nAdd 1 tally mark under Impending Doom in your Campaign Log. \nAdd this card to the victory display.\n<hr>\n<b>Otherwise:</b>\n<blockquote>When you try to ask for information about Fragment, they only laugh at you, claiming that you are too late, for the King in Yellow has already arrived.</blockquote>\nShuffle this card back into the scanning deck.\n\n<center><b>Victory 1.</b>",
+                "text": "::: blockquote\nWhen the communicator crackles into life, it sounds the murmured hymns of a chant. You realize that this brain must have belonged to one of the cultists.\n:::\n::: hr\n<b>If you have 4 or more \"Memories\":</b>\n::: blockquote\nYou try to remind the cultist of the sacred mission to awaken the royal princess of Carcosa. To your surprise, they denounce the existence of Tassilda -- they believe that only the inevitable Hastur could direct the great play that is the universe.\n:::\nAdd 1 tally mark under Impending Doom in your Campaign Log. \nAdd this card to the victory display.\n::: hr\n<b>Otherwise:</b>\n::: blockquote\nWhen you try to ask for information about Fragment, they only laugh at you, claiming that you are too late, for the King in Yellow has already arrived.\n:::\nShuffle this card back into the scanning deck.\n\n::: center\n<b>Victory 1.</b>",
                 "type": "story"
             },
             "back": {
@@ -5370,7 +5377,7 @@
             "project_number": 159,
             "front": {
                 "level": "None",
-                "text": "<blockquote>When the communicator connects to the brain cylinder, all you hear is screaming. \"AHHHH! I'm falling! I'm falling!\" Perhaps the disembodiment was too much for the fragile human mind to grasp.</blockquote>\n<hr>\n<b>If Adrift in Space is in the victory display:</b>\n<blockquote>You gently convince them that they are no longer drifting through space -- that they are finally at rest. Somehow, the voice is relieved and sighs. When you ask about the cultists that abducted them, they tell you all that they remember.</blockquote>\nAdd this card to the victory display.\n<hr>\n<b>Otherwise:</b>\n<blockquote>You try to calm them down and ask them about the cultists, but they never stop screaming.</blockquote>\nTake 1 horror and shuffle this card back into the scanning deck.\n\n<center><b>Victory 1.</b>",
+                "text": "::: blockquote\nWhen the communicator connects to the brain cylinder, all you hear is screaming. \"AHHHH! I'm falling! I'm falling!\" Perhaps the disembodiment was too much for the fragile human mind to grasp.\n:::\n::: hr\n<b>If Adrift in Space is in the victory display:</b>\n::: blockquote\nYou gently convince them that they are no longer drifting through space -- that they are finally at rest. Somehow, the voice is relieved and sighs. When you ask about the cultists that abducted them, they tell you all that they remember.\n:::\nAdd this card to the victory display.\n::: hr\n<b>Otherwise:</b>\n::: blockquote\nYou try to calm them down and ask them about the cultists, but they never stop screaming.\n:::\nTake 1 horror and shuffle this card back into the scanning deck.\n\n::: center\n<b>Victory 1.</b>",
                 "type": "story"
             },
             "back": {
@@ -5394,7 +5401,7 @@
             "project_number": 160,
             "front": {
                 "level": "None",
-                "text": "<blockquote>A hazy voice sounds out of the machine and introduces themselves as an elementary school teacher -- they had been abducted by the cultists over a hundred years ago during the great cataclysm. </blockquote>\n<hr>\n<b>If A Hiding Place is in the victory display:</b>\n<blockquote>You jog their memory by recounting the events of their abduction. They describe hearing news of the cultists spreading biological agents of some sort throughout the streets during the riots.</blockquote>\nAdd this card to the victory display.\n<hr>\n<b>Otherwise:</b>\n<blockquote>They can't remember much of the events that happened so many years ago. In a dream-like daze, the voice wishes you the best of luck.</blockquote>\nHeal 1 horror and shuffle this card back into the scanning deck.\n\n<center><b>Victory 1.</b>",
+                "text": "::: blockquote\nA hazy voice sounds out of the machine and introduces themselves as an elementary school teacher -- they had been abducted by the cultists over a hundred years ago during the great cataclysm. \n:::\n::: hr\n<b>If A Hiding Place is in the victory display:</b>\n::: blockquote\nYou jog their memory by recounting the events of their abduction. They describe hearing news of the cultists spreading biological agents of some sort throughout the streets during the riots.\n:::\nAdd this card to the victory display.\n::: hr\n<b>Otherwise:</b>\n::: blockquote\nThey can't remember much of the events that happened so many years ago. In a dream-like daze, the voice wishes you the best of luck.\n:::\nHeal 1 horror and shuffle this card back into the scanning deck.\n\n::: center\n<b>Victory 1.</b>",
                 "type": "story"
             },
             "back": {
@@ -5743,7 +5750,7 @@
             "back": {
                 "name": "Personal Fears",
                 "index": "1b",
-                "text": "<blockquote>It doesn't surprise you to hear the voices of your distant friends, family members hum throughout the theatre. Flashes of your childhood and dreams glimmer between the crumbling walls of the theatre. Although your simulated mindscape contains all of your dear memories, it will also shelter your shortcomings and failures. All of your past enemies, accidents, and regrets blares sonorously from all around you.</blockquote>\nEach investigator may search their deck and discard pile for a player card and draw it.\nEach investigator must search their deck and discard pile for a weakness and draw it (signature if possible.)",
+                "text": "::: blockquote\nIt doesn't surprise you to hear the voices of your distant friends, family members hum throughout the theatre. Flashes of your childhood and dreams glimmer between the crumbling walls of the theatre. Although your simulated mindscape contains all of your dear memories, it will also shelter your shortcomings and failures. All of your past enemies, accidents, and regrets blares sonorously from all around you.\n:::\nEach investigator may search their deck and discard pile for a player card and draw it.\nEach investigator must search their deck and discard pile for a weakness and draw it (signature if possible.)",
                 "type": "agenda_back"
             },
             "encounter_number": "2",
@@ -5770,7 +5777,7 @@
             "back": {
                 "name": "It Returns",
                 "index": "2b",
-                "text": "<b>Check the Campaign Log. If <i>you fully restored the sanity of K2-PS187:</b>\n<blockquote>A giggling laughter echoes through the halls. It couldn't be... You thought you defeated the Boogeyman, but it appears that it had been hiding within your memories, waiting for the right time to strike. \"You've got nowhere to hide now! AHA-HA!\" The clown's laughter sears into your mind. Pain pounds in your forehead, and blood runs from your ears.</blockquote>\nSearch the collection for The Boogeyman (Virtual Nightmare) and spawn it at the location furthest from all investigators.\n<b>Otherwise:</b>\n<blockquote>Abruptly, the malformed body of an unnatural nightmare slams into the theatre, its slithering tendrils reaching into the halls. It opens its maw and lets out a shrill, piercing song. The melody is uncanny; the notes sear into your mind. Pain pounds in your forehead, and blood runs from your ears.</blockquote>\nSearch the collection for Royal Emissary (Messenger from Aldebaran) and spawn it at the location furthest from all investigators.",
+                "text": "<b>Check the Campaign Log. If <i>you fully restored the sanity of K2-PS187:</b>\n::: blockquote\nA giggling laughter echoes through the halls. It couldn't be... You thought you defeated the Boogeyman, but it appears that it had been hiding within your memories, waiting for the right time to strike. \"You've got nowhere to hide now! AHA-HA!\" The clown's laughter sears into your mind. Pain pounds in your forehead, and blood runs from your ears.\n:::\nSearch the collection for The Boogeyman (Virtual Nightmare) and spawn it at the location furthest from all investigators.\n<b>Otherwise:</b>\n::: blockquote\nAbruptly, the malformed body of an unnatural nightmare slams into the theatre, its slithering tendrils reaching into the halls. It opens its maw and lets out a shrill, piercing song. The melody is uncanny; the notes sear into your mind. Pain pounds in your forehead, and blood runs from your ears.\n:::\nSearch the collection for Royal Emissary (Messenger from Aldebaran) and spawn it at the location furthest from all investigators.",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -5862,7 +5869,7 @@
             "back": {
                 "name": "No Mask? No Mask!",
                 "index": "2b",
-                "text": "<blockquote>As you face off with the Stranger, you get the sense that he is grinning beneath his pale, faceless mask. \"Where is Fragment?\" you ask, but he does not respond. \"Who are you?\" He remains silent, but brings his gloved hand up and slowly removes his mask, revealing a mirror image of yourself.\n\"Who are <b>you</b>?\" the doppelgänger asks threateningly. You step back in shock -- and your other self steps back in accordance. You point towards it - and it responds in kind. The stranger appears to mimic your every move.</blockquote>\nPut a copy of the set aside Your Other Self into play in each investigator's threat area.\nCheck your Campaign Log. If <i>you have uncovered the cultists' inhuman methods,</i> each investigator may either (choose one):\n<bullet> Gain 1 clue from the token bank and heal up to 2 damage and 2 horror.\n<bullet> Add 1 tally mark next to their \"Memories\".",
+                "text": "::: blockquote\nAs you face off with the Stranger, you get the sense that he is grinning beneath his pale, faceless mask. \"Where is Fragment?\" you ask, but he does not respond. \"Who are you?\" He remains silent, but brings his gloved hand up and slowly removes his mask, revealing a mirror image of yourself.\n\"Who are <b>you</b>?\" the doppelgänger asks threateningly. You step back in shock -- and your other self steps back in accordance. You point towards it - and it responds in kind. The stranger appears to mimic your every move.\n:::\nPut a copy of the set aside Your Other Self into play in each investigator's threat area.\nCheck your Campaign Log. If <i>you have uncovered the cultists' inhuman methods,</i> each investigator may either (choose one):\n<bullet> Gain 1 clue from the token bank and heal up to 2 damage and 2 horror.\n<bullet> Add 1 tally mark next to their \"Memories\".",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -5888,7 +5895,7 @@
             "back": {
                 "name": "Stealing the Show",
                 "index": "3b",
-                "text": "<blockquote>The other you falls down to the ground in defeat. You have finally vanquished your demons. The doppelgänger cries out in defiance. \"You don't know what you are fighting. Within the palaces of Carcosa, after we freed the princess, we uncovered the true nature of Hastur, and it is greater than any one of us could have imagined... it is inevitable...\" \nYou watch as your other self disintegrates into ashen dust and dissipate into the air... </blockquote>\n(<resolution><b>R2</b>)",
+                "text": "::: blockquote\nThe other you falls down to the ground in defeat. You have finally vanquished your demons. The doppelgänger cries out in defiance. \"You don't know what you are fighting. Within the palaces of Carcosa, after we freed the princess, we uncovered the true nature of Hastur, and it is greater than any one of us could have imagined... it is inevitable...\" \nYou watch as your other self disintegrates into ashen dust and dissipate into the air... \n:::\n(<resolution><b>R2</b>)",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -6286,7 +6293,7 @@
             "back": {
                 "name": "Mad Carcosa",
                 "index": "2b",
-                "text": "<blockquote>You couldn't all make it out in time -- the vortex of the pocket dimension sucks you and your companions back into the yellow palace. \nWhen the trembling finally ends, you exit to the palace to find yourself in a warped, alien city. Its twisting streets and aberrant architecture have no semblance of order or structure. In the distance, a murky lake reflects the glare of two suns. You are trapped within Carcosa.</blockquote>\n(<resolution><b>R2</b>)",
+                "text": "::: blockquote\nYou couldn't all make it out in time -- the vortex of the pocket dimension sucks you and your companions back into the yellow palace. \nWhen the trembling finally ends, you exit to the palace to find yourself in a warped, alien city. Its twisting streets and aberrant architecture have no semblance of order or structure. In the distance, a murky lake reflects the glare of two suns. You are trapped within Carcosa.\n:::\n(<resolution><b>R2</b>)",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -6312,7 +6319,7 @@
             "back": {
                 "name": "Where All Is Lost",
                 "index": "1b",
-                "text": "<blockquote>Hidden within a compartment of the abandoned shuttle is a two-sided map of the asteroid created by the cultists during their initial exploration. On one side of the map, there are drawings of vast and tunneling caverns spreading throughout the interior of Fragment. When you flip it over to its other side, the map depicts something else instead -- a grand palace, with hallways replacing tunnels and majestic chambers in the place of subterranean cavities. It appears that there are certain weaknesses in the veil of reality that allow the explorers to temporarily shift certain places into the dimension known as Carcosa. </blockquote>\n<b>If <i>the investigators have watched Heir to Carcosa:</b>\n<blockquote>The rooms of the palace depicted on the map... they are the same ones that were portrayed in the virtual play. You take the map with you and head towards the entrance of the caverns - the entrance to the realm of Carcosa.</blockquote>\nEach investigator gains 1 clue from the token bank.\nPut all set aside two-sided locations into play, <t>Cave</t> side face up.\n<b>Otherwise:</b>\n<blockquote>Studying the map for a while does not register any memories. You take the map with you and begin the search for the caverns - the entrance to the realm of Carcosa.</blockquote>\nPut all set aside two-sided locations into play, <t>Cave</t> side face up.\nSpawn the set-aside Beast of Aldebaran enemy in the Cyclopean Caverns.",
+                "text": "::: blockquote\nHidden within a compartment of the abandoned shuttle is a two-sided map of the asteroid created by the cultists during their initial exploration. On one side of the map, there are drawings of vast and tunneling caverns spreading throughout the interior of Fragment. When you flip it over to its other side, the map depicts something else instead -- a grand palace, with hallways replacing tunnels and majestic chambers in the place of subterranean cavities. It appears that there are certain weaknesses in the veil of reality that allow the explorers to temporarily shift certain places into the dimension known as Carcosa. \n:::\n<b>If <i>the investigators have watched Heir to Carcosa:</b>\n::: blockquote\nThe rooms of the palace depicted on the map... they are the same ones that were portrayed in the virtual play. You take the map with you and head towards the entrance of the caverns - the entrance to the realm of Carcosa.\n:::\nEach investigator gains 1 clue from the token bank.\nPut all set aside two-sided locations into play, <t>Cave</t> side face up.\n<b>Otherwise:</b>\n::: blockquote\nStudying the map for a while does not register any memories. You take the map with you and begin the search for the caverns - the entrance to the realm of Carcosa.\n:::\nPut all set aside two-sided locations into play, <t>Cave</t> side face up.\nSpawn the set-aside Beast of Aldebaran enemy in the Cyclopean Caverns.",
                 "type": "act_back"
             },
             "encounter_number": "4",
@@ -6338,7 +6345,7 @@
             "back": {
                 "name": "The End",
                 "index": "2b",
-                "text": "<blockquote>You will never know if Tassilda was real -- but what you have learned from these cultists, is that the arcane ritual that supposedly released her has also accelerated the increasing entropy of the universe. In fact, K2-PS187 announced that with the new constants in play, the Sun itself will implode in just a few more years, and annihilate everything within a few light years. \nYou search the cultists for any methods to reverse this action, but find no solutions to this impossible puzzle. The only hope left is to try to survive the supernova and save as many as you can. \nAs you contemplate your next steps, the entire asteroid begins trembling, and an inhuman roar echoes through the halls and caverns behind you.</blockquote>\nAdvance to agenda 2a and act 3a. Do not remove doom from play. Move all doom from agenda 1 to agenda 2a.\nSpawn the set aside Cave Dweller enemy at the Abandoned Lander.",
+                "text": "::: blockquote\nYou will never know if Tassilda was real -- but what you have learned from these cultists, is that the arcane ritual that supposedly released her has also accelerated the increasing entropy of the universe. In fact, K2-PS187 announced that with the new constants in play, the Sun itself will implode in just a few more years, and annihilate everything within a few light years. \nYou search the cultists for any methods to reverse this action, but find no solutions to this impossible puzzle. The only hope left is to try to survive the supernova and save as many as you can. \nAs you contemplate your next steps, the entire asteroid begins trembling, and an inhuman roar echoes through the halls and caverns behind you.\n:::\nAdvance to agenda 2a and act 3a. Do not remove doom from play. Move all doom from agenda 1 to agenda 2a.\nSpawn the set aside Cave Dweller enemy at the Abandoned Lander.",
                 "type": "act_back"
             },
             "encounter_number": "5",
@@ -6364,7 +6371,7 @@
             "back": {
                 "name": "Back to Reality",
                 "index": "3b",
-                "text": "<b>If each undefeated investigator has resigned:</b>\n<blockquote>You hang on tight as the shuttle lifts off the asteroid moments before it crumbles into itself -- leaving only a puff of yellow dust in its wake.</blockquote>\n(<resolution><b>R3</b>)\n<b>Otherwise (if you were instructed to advance by a card other than act 3a):</b>\n<blockquote>Among the hieroglyphs of the caverns and paintings that adjourn the halls of the palace, you learn of an obscure ritual that will temporarily deny Tassilda's claim to the throne -- which may provide enough time for humanity to escape. However, you still need to get out of here first.</blockquote>\nRecord in your Campaign Log that <i>you know of the Abjuration of the Throne.</i>\nFlip this card back over to act 3a.",
+                "text": "<b>If each undefeated investigator has resigned:</b>\n::: blockquote\nYou hang on tight as the shuttle lifts off the asteroid moments before it crumbles into itself -- leaving only a puff of yellow dust in its wake.\n:::\n(<resolution><b>R3</b>)\n<b>Otherwise (if you were instructed to advance by a card other than act 3a):</b>\n::: blockquote\nAmong the hieroglyphs of the caverns and paintings that adjourn the halls of the palace, you learn of an obscure ritual that will temporarily deny Tassilda's claim to the throne -- which may provide enough time for humanity to escape. However, you still need to get out of here first.\n:::\nRecord in your Campaign Log that <i>you know of the Abjuration of the Throne.</i>\nFlip this card back over to act 3a.",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -6740,7 +6747,7 @@
             "project_number": 203,
             "front": {
                 "level": "None",
-                "text": "<blockquote>Standing and sitting in small groups around the ballroom, are statues of the inhabitants of the Palace. They are all gaily dressed for a masquerade, though they have all unmasked. \nOn closer inspection, you realize the statues are speaking in low, stunned tones, as if time here has slowed almost to a standstill. They share amongst each other the faintest rumors about the Royal Family of Carcosa. It is an echo of the moment the city of Yhtill -- wherein the Palace lay -- became Carcosa, and the royal family of the palace learned that they were inevitably doomed. They stand around now, morose and uncertain. The people of the Palace were truly lost in both mind and soul.</blockquote>\nEach investigator may cross out any amount of tally marks next to their \"Memories\". \nFor every 2 <investigator> tally marks just crossed out, you may cross out 1 tally mark under \"Impending Doom\" in your Campaign Log.\nAdd this card to the victory display.\n<center><b>Victory 1.</b>\n<hr>",
+                "text": "::: blockquote\nStanding and sitting in small groups around the ballroom, are statues of the inhabitants of the Palace. They are all gaily dressed for a masquerade, though they have all unmasked. \nOn closer inspection, you realize the statues are speaking in low, stunned tones, as if time here has slowed almost to a standstill. They share amongst each other the faintest rumors about the Royal Family of Carcosa. It is an echo of the moment the city of Yhtill -- wherein the Palace lay -- became Carcosa, and the royal family of the palace learned that they were inevitably doomed. They stand around now, morose and uncertain. The people of the Palace were truly lost in both mind and soul.\n:::\nEach investigator may cross out any amount of tally marks next to their \"Memories\". \nFor every 2 <investigator> tally marks just crossed out, you may cross out 1 tally mark under \"Impending Doom\" in your Campaign Log.\nAdd this card to the victory display.\n::: center\n<b>Victory 1.</b>\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -6756,7 +6763,7 @@
             "project_number": 204,
             "front": {
                 "level": "None",
-                "text": "<blockquote>Within the gardens are plants that bear no resemblance to anything natural of Earth. Fruits of unrecognizable chromatics populate the obsidian towers of web-like silk. The scene describes a fever dream of inconceivable shapes and smells that extends across the very limits of your mind.\nYou pick up one of the fruits that fell onto the floor to examine it, only to watch it rot and decay through your fingers. Time in the realm of Carcosa does not behave as it does in your dimension.\nWhen you finally exit the forbidden gardens, an air of relief overcomes you. Although you cannot describe the nature of what you experienced, it was nonetheless truly invigorating and you feel like you are finally in control of your own destiny.</blockquote>\nYou may choose and remove any non - <auto_fail> symbol token from the chaos bag for the remainder of the campaign.\nAdd this card to the victory display.\n<center><b>Victory 1.</b>\n<hr>",
+                "text": "::: blockquote\nWithin the gardens are plants that bear no resemblance to anything natural of Earth. Fruits of unrecognizable chromatics populate the obsidian towers of web-like silk. The scene describes a fever dream of inconceivable shapes and smells that extends across the very limits of your mind.\nYou pick up one of the fruits that fell onto the floor to examine it, only to watch it rot and decay through your fingers. Time in the realm of Carcosa does not behave as it does in your dimension.\nWhen you finally exit the forbidden gardens, an air of relief overcomes you. Although you cannot describe the nature of what you experienced, it was nonetheless truly invigorating and you feel like you are finally in control of your own destiny.\n:::\nYou may choose and remove any non - <auto_fail> symbol token from the chaos bag for the remainder of the campaign.\nAdd this card to the victory display.\n::: center\n<b>Victory 1.</b>\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -6772,7 +6779,7 @@
             "project_number": 205,
             "front": {
                 "level": "None",
-                "text": "<blockquote>The halls grow increasingly labyrinthine, the chambers, once brightly lit and spacious, grow dark and dusty and cramped. You further stray into the labyrinth until you reach a chamber with walls and columns covered in shelves.\nEach shelf has a glass bottle upon it, no two of which was alike in shape or design, and each bottle is inscribed with a name. There is an uncountable number of these flasks -- enough to account for every individual in the universe, human and non-human alike, past and future.\nEventually, you come across single dark container sitting in the corner, beckoning you to come closer. You flip it over and see your own name scrawled on the bottom. This is <b>your</b> bottle. It was meant for you.</blockquote>\nSearch for the set-aside Bottle of Whispers weakness and add it to any investigator's hand. This card is added to their deck and does not count towards that investigator's deck size.\nAdd this card to the victory display.\n<center><b>Victory 1.</b>\n<hr>",
+                "text": "::: blockquote\nThe halls grow increasingly labyrinthine, the chambers, once brightly lit and spacious, grow dark and dusty and cramped. You further stray into the labyrinth until you reach a chamber with walls and columns covered in shelves.\nEach shelf has a glass bottle upon it, no two of which was alike in shape or design, and each bottle is inscribed with a name. There is an uncountable number of these flasks -- enough to account for every individual in the universe, human and non-human alike, past and future.\nEventually, you come across single dark container sitting in the corner, beckoning you to come closer. You flip it over and see your own name scrawled on the bottom. This is <b>your</b> bottle. It was meant for you.\n:::\nSearch for the set-aside Bottle of Whispers weakness and add it to any investigator's hand. This card is added to their deck and does not count towards that investigator's deck size.\nAdd this card to the victory display.\n::: center\n<b>Victory 1.</b>\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -6788,7 +6795,7 @@
             "project_number": 206,
             "front": {
                 "level": "None",
-                "text": "<b>If this is the the first time you read this:</b>\n<blockquote>Eventually, you come across the bodies of several cultists -- the missing survey team. They have abandoned their helmets and died from sudden fatal decompression. When you scan their notes, your worst fears have been confirmed. Tassilda no longer exists in this dimension, but has elevated into godhood and now resides along with her father, between the fabric of space time -- and within the core of all stars. \nAnd yet, there is a greater complication, for the survey team's notes also unmask the true nature of the King in Yellow. \nOur destruction gives it form, our violence gives it name, our screams give it a voice. It is no more of a deity than gravity is, no matter how many people worship and ascribe it a personality and an intelligence. It is the thermodynamic concept of Entropy itself that you face -- the gradual and inevitable decline of any system into absolute chaos. And, by all understanding of physics, there is no stopping it.</blockquote>\n<hr>\n<b>Regardless of if this is the first time you read this:</b>\nAdvance the current act and set this card aside, out of play.\n<hr>",
+                "text": "<b>If this is the the first time you read this:</b>\n::: blockquote\nEventually, you come across the bodies of several cultists -- the missing survey team. They have abandoned their helmets and died from sudden fatal decompression. When you scan their notes, your worst fears have been confirmed. Tassilda no longer exists in this dimension, but has elevated into godhood and now resides along with her father, between the fabric of space time -- and within the core of all stars. \nAnd yet, there is a greater complication, for the survey team's notes also unmask the true nature of the King in Yellow. \nOur destruction gives it form, our violence gives it name, our screams give it a voice. It is no more of a deity than gravity is, no matter how many people worship and ascribe it a personality and an intelligence. It is the thermodynamic concept of Entropy itself that you face -- the gradual and inevitable decline of any system into absolute chaos. And, by all understanding of physics, there is no stopping it.\n:::\n::: hr\n<b>Regardless of if this is the first time you read this:</b>\nAdvance the current act and set this card aside, out of play.\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -7263,7 +7270,7 @@
             "back": {
                 "name": "Fall of Sol",
                 "index": "2b",
-                "text": "<blockquote>Months have passed since you've begun your mission to save the various colonies. You've travelled between the planets and met many strange and interesting people. Some have been helpful, helping you get accustomed to the technology of the future, or pointing you towards the right direction. Most, however, have regarded you with suspicion and wariness because of the past you must unfortunately wear on your sleeves. \nThe colonies of humanity scramble to survive the blast in any way possible. Many decide to launch their starships into deep space, hoping to escape the blast, even though the current generation of vessels do not have the speed necessary to escape the danger zone. The majority of colonists strive to make the most out of the last few years humanity has left.</blockquote>\nShuffle the set aside <i>Hastur's Gaze</i> encounter set into the encounter deck, along with the encounter discard pile. This set is indicated by the following icon:\n<center><image \"project://icons/hastur's gaze.png\" 1cm>",
+                "text": "::: blockquote\nMonths have passed since you've begun your mission to save the various colonies. You've travelled between the planets and met many strange and interesting people. Some have been helpful, helping you get accustomed to the technology of the future, or pointing you towards the right direction. Most, however, have regarded you with suspicion and wariness because of the past you must unfortunately wear on your sleeves. \nThe colonies of humanity scramble to survive the blast in any way possible. Many decide to launch their starships into deep space, hoping to escape the blast, even though the current generation of vessels do not have the speed necessary to escape the danger zone. The majority of colonists strive to make the most out of the last few years humanity has left.\n:::\nShuffle the set aside <i>Hastur's Gaze</i> encounter set into the encounter deck, along with the encounter discard pile. This set is indicated by the following icon:\n::: center\n<image \"project://icons/hastur's gaze.png\" 1cm>",
                 "type": "agenda_back"
             },
             "encounter_number": "3",
@@ -7319,7 +7326,7 @@
             "back": {
                 "name": "Shadows and Darkness",
                 "index": "1d",
-                "text": "<blockquote>A dark cloud covers all matter in the solar system, transforming the remaining colonies into madness and chaos. Without further interruptions, Tassilda returns to finish her work with Sol. A brilliant light shines over the solar system. The cataclysmic supernova radiates through the void, annihilating all unprotected life and stripping all the heavenly bodies of their precious atmosphere, leaving barren worlds in its wake.\nDespite all of your efforts, you could not redeem yourself and prevent the demise of humanity. In your finals moments, a figure in a tattered yellow dress materializes in the light. You kneel before her and grab onto her hand, as Tassilda welcomes you into the dark realm of Carcosa.</blockquote>\nEach investigator is <b>killed.</b> The investigators lose the campaign. There is no resolution.",
+                "text": "::: blockquote\nA dark cloud covers all matter in the solar system, transforming the remaining colonies into madness and chaos. Without further interruptions, Tassilda returns to finish her work with Sol. A brilliant light shines over the solar system. The cataclysmic supernova radiates through the void, annihilating all unprotected life and stripping all the heavenly bodies of their precious atmosphere, leaving barren worlds in its wake.\nDespite all of your efforts, you could not redeem yourself and prevent the demise of humanity. In your finals moments, a figure in a tattered yellow dress materializes in the light. You kneel before her and grab onto her hand, as Tassilda welcomes you into the dark realm of Carcosa.\n:::\nEach investigator is <b>killed.</b> The investigators lose the campaign. There is no resolution.",
                 "type": "agenda_back"
             },
             "encounter_number": "5",
@@ -7345,7 +7352,7 @@
             "back": {
                 "name": "The Wait...",
                 "index": "1b",
-                "text": "<blockquote>You gather with the citizens of the colonies inside the underground shelters and pray that whatever plans the officials have come up with to endure the blast will succeed.</blockquote>\n(<resolution><b>R1</b>)",
+                "text": "::: blockquote\nYou gather with the citizens of the colonies inside the underground shelters and pray that whatever plans the officials have come up with to endure the blast will succeed.\n:::\n(<resolution><b>R1</b>)",
                 "type": "act_back"
             },
             "encounter_number": "6",
@@ -7371,7 +7378,7 @@
             "back": {
                 "name": "Finale",
                 "index": "1d",
-                "text": "<b>If Hope, Yuggoth and New Brooklyn have been removed from the game:</b>\n<blockquote> You have finally vanquished the fabled princess of Carcosa -- but at what cost?</blockquote>\nAdvance to agenda 1d. (Proceed to the back of the Dark Matter agenda.)\n<b>Otherwise:</b>\n<blockquote>It is finally over... The dark veil covering the solar system left behind by Tassilda's wake dissipates into space as the sun shines once more...</blockquote>\nProceed to (<resolution><b>R2</b>).",
+                "text": "<b>If Hope, Yuggoth and New Brooklyn have been removed from the game:</b>\n::: blockquote\n You have finally vanquished the fabled princess of Carcosa -- but at what cost?\n:::\nAdvance to agenda 1d. (Proceed to the back of the Dark Matter agenda.)\n<b>Otherwise:</b>\n::: blockquote\nIt is finally over... The dark veil covering the solar system left behind by Tassilda's wake dissipates into space as the sun shines once more...\n:::\nProceed to (<resolution><b>R2</b>).",
                 "type": "act_back"
             },
             "encounter_number": "7",
@@ -7538,8 +7545,8 @@
                 "collection_total": "<esi> <esn> /<est>",
                 "damage": "3",
                 "evade": "3",
-                "flavor_text": "<size 54><margin 10>You will receive no such niceties or mercies from my sire.",
-                "flavor_text_format": "\n<center><i>{value}</i>",
+                "flavor_text": "::: margin 10\n<size 54>You will receive no such niceties or mercies from my sire.",
+                "flavor_text_format": "\n::: center\n<i>{value}</i>",
                 "health": "4<per>",
                 "horror": "3",
                 "illustration": "./images/edited_images/tassilda.png",
@@ -7944,7 +7951,7 @@
             "project_number": 251,
             "front": {
                 "level": "None",
-                "text": "<b>Check your Campaign Log. If <i>you know of the Abjuration of the Throne:</i></b>\n<blockquote>After months of searching, you have finally uncovered the ritual site -- the sun itself. If you are to give the entire solar system a chance to thrive for a few more millennia before having to retreat, this ritual must be done.</blockquote>\nAttach this card to Sol.\n<obj> Investigators at a connecting location must spend 9 <investigator> clues, as a group, to complete the ritual. If you do so, replace the agenda deck and act deck with the set aside Dark Matter agenda and Tassilda's Awakening act, and spawn the set aside Tassilda enemy at Sol.\nReduce the cost of the ritual by 2<investigator> for each of the following entries in your Campaign Log:\n<bullet> <i>You witnessed the primordial chaos.</i>\n<bullet> <i>You witnessed the unconscious pandemonium.</i>\n<bullet> <i>You witnessed the manifested madness.</i>\n<i>(Beware -- Challenging the throne is no simple task and may doom the solar system to a worse fate.)</i>\n<hr>\n<b>Otherwise:</b>\n<blockquote>Unfortunately, studying the sun does not yield any answers or promises as to how to prevent the supernova -- You must help humanity escape before it is too late.</blockquote>\nGain 1 <investigator> clues from the token bank.\nRemove this card from the game.\n<hr>",
+                "text": "<b>Check your Campaign Log. If <i>you know of the Abjuration of the Throne:</i></b>\n::: blockquote\nAfter months of searching, you have finally uncovered the ritual site -- the sun itself. If you are to give the entire solar system a chance to thrive for a few more millennia before having to retreat, this ritual must be done.\n:::\nAttach this card to Sol.\n<obj> Investigators at a connecting location must spend 9 <investigator> clues, as a group, to complete the ritual. If you do so, replace the agenda deck and act deck with the set aside Dark Matter agenda and Tassilda's Awakening act, and spawn the set aside Tassilda enemy at Sol.\nReduce the cost of the ritual by 2<investigator> for each of the following entries in your Campaign Log:\n<bullet> <i>You witnessed the primordial chaos.</i>\n<bullet> <i>You witnessed the unconscious pandemonium.</i>\n<bullet> <i>You witnessed the manifested madness.</i>\n<i>(Beware -- Challenging the throne is no simple task and may doom the solar system to a worse fate.)</i>\n::: hr\n<b>Otherwise:</b>\n::: blockquote\nUnfortunately, studying the sun does not yield any answers or promises as to how to prevent the supernova -- You must help humanity escape before it is too late.\n:::\nGain 1 <investigator> clues from the token bank.\nRemove this card from the game.\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -8239,7 +8246,7 @@
             "project_number": 255,
             "front": {
                 "level": "None",
-                "text": "<blockquote>Your extensive search on board reveals that the crew of the vessel vanished without a trace. There are no signs of forced entry and no corpses to be found. After rebooting the ship's AI, you learn that the starship was named the Cassilda, and served as an experimental spacecraft testing a new generation of anti-matter engines. The final logs before the blackout describe an unidentified bio-signature approaching the Cassilda at an alarming velocity.\nDespite the mysterious disappearances, the starship itself appears to be in pristine condition. You could try to take advantage of the situation and repurpose the vessel for your own needs.</blockquote>\nYou may either (choose one):\n<bullet>  <i>Assume command of the ship:</i> If there are no clues \non Derelict Ship, replace the Derelict Ship with \nthe set aside Cassilda location (keeping all \ntokens and attachments). Add this card to the\nvictory display.\n<bullet>  <i>Scavenge the ship for parts:</i> Draw 1 card and \ngain 1 resource. Shuffle this card back into the \nscanning deck.\n<center><b>Victory 1.</b>\n<hr>",
+                "text": "::: blockquote\nYour extensive search on board reveals that the crew of the vessel vanished without a trace. There are no signs of forced entry and no corpses to be found. After rebooting the ship's AI, you learn that the starship was named the Cassilda, and served as an experimental spacecraft testing a new generation of anti-matter engines. The final logs before the blackout describe an unidentified bio-signature approaching the Cassilda at an alarming velocity.\nDespite the mysterious disappearances, the starship itself appears to be in pristine condition. You could try to take advantage of the situation and repurpose the vessel for your own needs.\n:::\nYou may either (choose one):\n<bullet>  <i>Assume command of the ship:</i> If there are no clues \non Derelict Ship, replace the Derelict Ship with \nthe set aside Cassilda location (keeping all \ntokens and attachments). Add this card to the\nvictory display.\n<bullet>  <i>Scavenge the ship for parts:</i> Draw 1 card and \ngain 1 resource. Shuffle this card back into the \nscanning deck.\n::: center\n<b>Victory 1.</b>\n::: hr",
                 "type": "story"
             },
             "back": {
@@ -8686,7 +8693,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"C:/Users/jbalota/Downloads/return_to_curtain_call (1).svg\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "11",
                 "cost": "2",
                 "flavor_text": "",
@@ -8718,7 +8725,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "13",
                 "cost": "0",
                 "flavor_text": "",
@@ -8745,7 +8752,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "15",
                 "cost": "2",
                 "flavor_text": "",
@@ -8771,7 +8778,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "14",
                 "cost": "0",
                 "flavor_text": "",
@@ -8797,7 +8804,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "17",
                 "cost": "0",
                 "flavor_text": "",
@@ -8826,7 +8833,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "19",
                 "cost": "2",
                 "flavor_text": "",
@@ -8857,7 +8864,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "18",
                 "cost": "1",
                 "flavor_text": "",
@@ -8883,7 +8890,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "16",
                 "cost": "0",
                 "flavor_text": "",
@@ -8910,7 +8917,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "20",
                 "cost": "0",
                 "flavor_text": "",
@@ -8942,7 +8949,7 @@
                 "classes": [
                     "seeker"
                 ],
-                "collection_icon": "<image src=\"./icons/science.png\" color=\"inverted\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "3",
                 "cost": "2",
                 "flavor_text": "",
@@ -8971,7 +8978,7 @@
                 "classes": [
                     "seeker"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "2",
                 "flavor_text": "",
                 "illustration": "./images/xx/Kate Winthrop/Flux-Stabilizer-Front-Face.jpg",
@@ -9000,7 +9007,7 @@
                 "classes": [
                     "seeker"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "1",
                 "combat": "1",
                 "flavor_text": "\"Everything is simpler than it seems. The connection is there if you look for it.\"",
@@ -9061,9 +9068,9 @@
             "id": "4d23ab1f-efad-4620-ba1c-b4b84acb2fdb",
             "project_number": 304,
             "front": {
-                "collection_icon": "<image src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "6",
-                "text": "<blockquote>You come across a pristine hexagonal mirror - an old telescope that was used to observe the edges of the universe as we know it.\n\"The James Webb Space Telescope (JWST) is a space telescope designed primarily to conduct infrared astronomy. As the largest optical telescope in space, its high infrared resolution and sensitivity allow it to view objects too early, distant, or faint for the Hubble Space Telescope. This is expected to enable a broad range of investigations across the fields of astronomy and cosmology, such as observation of the first stars and the formation of the first galaxies, and detailed atmospheric characterization of potentially habitable exoplanets.\"\n<right>— Maja, Information Archives</blockquote>\n\n<left>If an investigator at your location controls or owns a<t> Science</t> card, attach this card to any location. Otherwise, remove this card from the game.<br>You may treat the text box of the attached location as if they were blank.",
+                "text": "::: blockquote\nYou come across a pristine hexagonal mirror - an old telescope that was used to observe the edges of the universe as we know it.\n\"The James Webb Space Telescope (JWST) is a space telescope designed primarily to conduct infrared astronomy. As the largest optical telescope in space, its high infrared resolution and sensitivity allow it to view objects too early, distant, or faint for the Hubble Space Telescope. This is expected to enable a broad range of investigations across the fields of astronomy and cosmology, such as observation of the first stars and the formation of the first galaxies, and detailed atmospheric characterization of potentially habitable exoplanets.\"\n::: right\n— Maja, Information Archives\n:::\n:::\n::: right\n\n::: left\nIf an investigator at your location controls or owns a<t> Science</t> card, attach this card to any location. Otherwise, remove this card from the game.<br>You may treat the text box of the attached location as if they were blank.",
                 "type": "story"
             },
             "back": {
@@ -9087,9 +9094,9 @@
             "id": "c56f776f-2c7b-46ab-a975-cf93fbc288e2",
             "project_number": 307,
             "front": {
-                "collection_icon": "<image src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "9",
-                "text": "<blockquote>A faint beeping noise can be heard from the far reaches of space.\n\"Voyager 1 is a space probe launched by NASA on September 5, 1977, as part of the Voyager program to study the outer Solar System and interstellar space beyond the Sun's heliosphere. Voyager 1 discovered a thin ring around Jupiter and two new Jovian moons: Thebe and Metis. At Saturn, Voyager 1 found five new moons and a new ring called the G-ring. Voyager 1 is the first human-made object to venture into interstellar space, and it is still the most distant human-made object from Earth.\"\n<right>— Maja, Information Archives</blockquote>\n\n<left>Each investigator gains 1 resource for each <t>Science</t> card they control or own.<br>Remove this card from the game.",
+                "text": "::: blockquote\nA faint beeping noise can be heard from the far reaches of space.\n\"Voyager 1 is a space probe launched by NASA on September 5, 1977, as part of the Voyager program to study the outer Solar System and interstellar space beyond the Sun's heliosphere. Voyager 1 discovered a thin ring around Jupiter and two new Jovian moons: Thebe and Metis. At Saturn, Voyager 1 found five new moons and a new ring called the G-ring. Voyager 1 is the first human-made object to venture into interstellar space, and it is still the most distant human-made object from Earth.\"\n::: right\n— Maja, Information Archives\n:::\n:::\n::: right\n\n::: left\nEach investigator gains 1 resource for each <t>Science</t> card they control or own.<br>Remove this card from the game.",
                 "type": "story"
             },
             "back": {
@@ -9113,9 +9120,9 @@
             "id": "0d81db58-6592-49c8-95fc-53469c42c8e6",
             "project_number": 305,
             "front": {
-                "collection_icon": "<image src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "7",
-                "text": "<blockquote>You come across a glass cube protecting one of the most valuable relics of the Martian colonies - an old Mars rover.\n\"Curiosity is a car-sized Mars rover designed to explore the Gale crater on Mars as part of NASA's Mars Science Laboratory (MSL) mission. Curiosity was launched from Cape Canaveral (CCAFS) in 2011 and landed on Aeolis Palus inside Gale crater on Mars in 2012. Mission goals include an investigation of the Martian climate and geology, assessment of whether the selected field site inside Gale has ever offered environmental conditions favorable for microbial life (including investigation of the role of water), and planetary habitability studies in preparation for human exploration.\"<br><right>— Maja, Information Archives</blockquote>\n\n<left>Each investigator draws 1 card for each <t>Science</t> card they control or own. (Max 3 cards per investigator)<br>Remove this card from the game.",
+                "text": "::: blockquote\nYou come across a glass cube protecting one of the most valuable relics of the Martian colonies - an old Mars rover.\n::: right\n\"Curiosity is a car-sized Mars rover designed to explore the Gale crater on Mars as part of NASA's Mars Science Laboratory (MSL) mission. Curiosity was launched from Cape Canaveral (CCAFS) in 2011 and landed on Aeolis Palus inside Gale crater on Mars in 2012. Mission goals include an investigation of the Martian climate and geology, assessment of whether the selected field site inside Gale has ever offered environmental conditions favorable for microbial life (including investigation of the role of water), and planetary habitability studies in preparation for human exploration.\"<br>— Maja, Information Archives\n:::\n:::\n::: right\n\n::: left\nEach investigator draws 1 card for each <t>Science</t> card they control or own. (Max 3 cards per investigator)<br>Remove this card from the game.",
                 "type": "story"
             },
             "back": {
@@ -9139,9 +9146,9 @@
             "id": "558b0dff-64c5-4bbd-b9b1-dc0f4f5f95b2",
             "project_number": 306,
             "front": {
-                "collection_icon": "<image src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "8",
-                "text": "<blockquote>The surface of the Earth is now a scattered wasteland of abominations and unspeakable designs. However, your scanning device detects a faint whisper of hope from beneath the rubble.\nThroughout the many years of prosperity that Earth has lived before the arrival of the Ancient Ones, humans have collaborated and constructed several underground laboratories in search for the truths of the universe. What are neutrinos? Can we detect the elusive dark matter? What are the fundamental forces that are holding the universe together?\nTheir collaborations and research have led to the discovery and overall advancement of scientific knowledge - such knowledge that is still being transmitted underneath the horrors above.</blockquote>\n\nEach investigator gains 1 clue from the token bank for each <t>Science</t> card they control or own. (Max 2 clues per investigator)<br>Remove this card from the game.",
+                "text": "::: blockquote\nThe surface of the Earth is now a scattered wasteland of abominations and unspeakable designs. However, your scanning device detects a faint whisper of hope from beneath the rubble.\nThroughout the many years of prosperity that Earth has lived before the arrival of the Ancient Ones, humans have collaborated and constructed several underground laboratories in search for the truths of the universe. What are neutrinos? Can we detect the elusive dark matter? What are the fundamental forces that are holding the universe together?\nTheir collaborations and research have led to the discovery and overall advancement of scientific knowledge - such knowledge that is still being transmitted underneath the horrors above.\n:::\n\nEach investigator gains 1 clue from the token bank for each <t>Science</t> card they control or own. (Max 2 clues per investigator)<br>Remove this card from the game.",
                 "type": "story"
             },
             "back": {
@@ -9168,7 +9175,7 @@
                 "classes": [
                     "weakness"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./images/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "4",
                 "combat": "2",
                 "damage": 1,
@@ -9196,7 +9203,7 @@
                 "classes": [
                     "weakness"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./images/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "5",
                 "flavor_text": "",
                 "illustration": "./images/edited_images/nele-diel-dreamworld.jpg",
@@ -9219,7 +9226,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "12",
                 "cost": "3",
                 "flavor_text": "",
@@ -9254,7 +9261,7 @@
                 "classes": [
                     "neutral"
                 ],
-                "collection_icon": "<image color=\"inverted\" src=\"./icons/science.png\">",
+                "collection_icon": "<image color=\"inverted\" src=\"./icons/flask.png\">",
                 "collection_number": "10",
                 "flavor_text": "The Mi-Go had saved her from the early inhumane scientific experimentation on animals. They hoped humanity would strive to become more kind to all living creatures, and their own planet.",
                 "health": "1",
@@ -9306,7 +9313,7 @@
             },
             "back": {
                 "collection_icon": "<image color=\"inverted\" src=\"./icons/Carcosa.svg\">",
-                "flavor_text": "<valign>Must have been one hell of an intermission.",
+                "flavor_text": "::: valign center\nMust have been one hell of an intermission.",
                 "illustration": "./images/Replacements Carcosa and Core/AHLCG_FAA_Carcosa_location_merge_geman_v08_art_only_1.png",
                 "illustration_pan_x": -20.0,
                 "illustration_pan_y": -109.0,
@@ -9342,7 +9349,7 @@
             },
             "back": {
                 "collection_icon": "<image color=\"inverted\" src=\"./icons/Carcosa.svg\">",
-                "flavor_text": "<valign>Through the tall glass doors leading into the lobby, you can see that this room isn’t nearly as dilapidated as the auditorium. Signs promoting The King in Yellow taunt you from inside.",
+                "flavor_text": "::: valign center\nThrough the tall glass doors leading into the lobby, you can see that this room isn’t nearly as dilapidated as the auditorium. Signs promoting The King in Yellow taunt you from inside.",
                 "illustrator": "Illus. Mark Molnar",
                 "type": "fullart_location_back"
             },
@@ -9375,7 +9382,7 @@
             },
             "back": {
                 "collection_icon": "<image color=\"inverted\" src=\"./icons/Carcosa.svg\">",
-                "flavor_text": "<valign>A carpeted staircase leads up into the balcony. Somehow, a hot draft is blowing down through the steep passageway.",
+                "flavor_text": "::: valign center\nA carpeted staircase leads up into the balcony. Somehow, a hot draft is blowing down through the steep passageway.",
                 "illustrator": "Illus. Mark Molnar",
                 "type": "fullart_location_back"
             },
@@ -9407,7 +9414,7 @@
             },
             "back": {
                 "collection_icon": "<image color=\"inverted\" src=\"./icons/Carcosa.svg\">",
-                "flavor_text": "<valign>The set is different from what you remember of the play’s first act, decorated with a backdrop of an unsettling sunset.",
+                "flavor_text": "::: valign center\nThe set is different from what you remember of the play’s first act, decorated with a backdrop of an unsettling sunset.",
                 "illustration_pan_y": -47.0,
                 "illustration_scale": 2.06,
                 "illustrator": "Illus. Mark Molnar",
@@ -9443,7 +9450,7 @@
             "back": {
                 "name": "Lobby Doorway",
                 "collection_icon": "<image color=\"inverted\" src=\"./icons/Carcosa.svg\">",
-                "flavor_text": "<valign>An ornate wooden door leads into one of the front areas of the theatre.",
+                "flavor_text": "::: valign center\nAn ornate wooden door leads into one of the front areas of the theatre.",
                 "illustration": "./images/Replacements Carcosa and Core/AHLCG_FAA_Carcosa_location_merge_geman_v08_art_only_20.png",
                 "illustration_pan_x": 13.0,
                 "illustration_pan_y": -113.0,
@@ -9479,7 +9486,7 @@
             "back": {
                 "name": "Lobby Doorway",
                 "collection_icon": "<image color=\"inverted\" src=\"./icons/Carcosa.svg\">",
-                "flavor_text": "<valign>An ornate wooden door leads into one of the front areas of the theatre.",
+                "flavor_text": "::: valign center\nAn ornate wooden door leads into one of the front areas of the theatre.",
                 "illustration": "./images/Replacements Carcosa and Core/AHLCG_FAA_Carcosa_location_merge_geman_v08_art_only_20.png",
                 "illustration_pan_x": 13.0,
                 "illustration_pan_y": -113.0,
@@ -9516,7 +9523,7 @@
             "back": {
                 "name": "Lobby Doorway",
                 "collection_icon": "<image color=\"inverted\" src=\"./icons/Carcosa.svg\">",
-                "flavor_text": "<valign>An ornate wooden door leads into one of the front areas of the theatre.",
+                "flavor_text": "::: valign center\nAn ornate wooden door leads into one of the front areas of the theatre.",
                 "illustration": "./images/Replacements Carcosa and Core/AHLCG_FAA_Carcosa_location_merge_geman_v08_art_only_20.png",
                 "illustrator": "Illus. Yoann Boissonnet",
                 "type": "fullart_location_back"
@@ -9550,7 +9557,7 @@
             "back": {
                 "name": "Backstage Doorway",
                 "collection_icon": "<image color=\"inverted\" src=\"./icons/Carcosa.svg\">",
-                "flavor_text": "<valign>A simple wooden door leads into the back of the theatre, far from the prying eyes of patrons.",
+                "flavor_text": "::: valign center\nA simple wooden door leads into the back of the theatre, far from the prying eyes of patrons.",
                 "illustration": "./images/Replacements Carcosa and Core/AHLCG_FAA_Carcosa_location_merge_geman_v08_art_only_20.png",
                 "illustration_pan_x": 13.0,
                 "illustration_pan_y": -113.0,
@@ -9587,7 +9594,7 @@
             "back": {
                 "name": "Backstage Doorway",
                 "collection_icon": "<image color=\"inverted\" src=\"./icons/Carcosa.svg\">",
-                "flavor_text": "<valign>A simple wooden door leads into the back of the theatre, far from the prying eyes of patrons.",
+                "flavor_text": "::: valign center\nA simple wooden door leads into the back of the theatre, far from the prying eyes of patrons.",
                 "illustration": "./images/Replacements Carcosa and Core/AHLCG_FAA_Carcosa_location_merge_geman_v08_art_only_20.png",
                 "illustration_pan_x": 13.0,
                 "illustration_pan_y": -113.0,
@@ -9624,7 +9631,7 @@
             "back": {
                 "name": "Backstage Doorway",
                 "collection_icon": "<image color=\"inverted\" src=\"./icons/Carcosa.svg\">",
-                "flavor_text": "<valign>A simple wooden door leads into the back of the theatre, far from the prying eyes of patrons.",
+                "flavor_text": "::: valign center\nA simple wooden door leads into the back of the theatre, far from the prying eyes of patrons.",
                 "illustration": "./images/Replacements Carcosa and Core/AHLCG_FAA_Carcosa_location_merge_geman_v08_art_only_20.png",
                 "illustration_pan_x": 13.0,
                 "illustration_pan_y": -113.0,
@@ -10029,28 +10036,13 @@
             },
             "encounter_number": "9",
             "encounter_set": "5f527d21-8110-4b71-aa99-d0e15cd9ca9f"
-        },
-        {
-            "name": "Prologue",
-            "id": "46f6e564-d315-4fea-ad68-a6601f6c33f6",
-            "amount": 0,
-            "project_number": "0",
-            "front": {
-                "type": "chaos"
-            },
-            "back": {
-                "type": "chaos"
-            },
-            "encounter_number": "0",
-            "encounter_set": "6829efb8-f09f-4c94-b0f5-8069d767be9a",
-            "enumerated": "manual"
         }
     ],
     "encounter_sets": [
         {
             "name": "The Tatterdemalion",
             "id": "9a89917a-ef9e-45d6-929c-6dc5f6f02010",
-            "icon": "./images/The Tatterdemalion.png",
+            "icon": "./icons/The Tatterdemalion.png",
             "meta": {
                 "location_active_layout": "cca59b74-909c-4804-bfd0-67a6e140bf98",
                 "location_layouts": [
@@ -10115,7 +10107,7 @@
         {
             "name": "Electric Nightmare",
             "id": "0af7e611-4ded-4a60-a2ee-3c47bfa213ef",
-            "icon": "./images/Electric Nightmare.png",
+            "icon": "./icons/Electric Nightmare.png",
             "meta": {
                 "location_active_layout": "19ccb3e2-9f2f-4425-b16c-f0de7f010b7b",
                 "location_layouts": [
@@ -10184,7 +10176,7 @@
         {
             "name": "In the Shadow of Earth",
             "id": "e9e196a6-d621-4204-98ae-896e91f2ad9a",
-            "icon": "./images/In the Shadow of Earth.png",
+            "icon": "./icons/In the Shadow of Earth.png",
             "meta": {
                 "tts": {}
             },
@@ -10194,7 +10186,7 @@
         {
             "name": "Strange Moons",
             "id": "cd6a55bc-745a-4db8-a9c1-0bdf14b6c56b",
-            "icon": "./images/Strange Moons.png",
+            "icon": "./icons/Strange Moons.png",
             "meta": {
                 "tts": {}
             },
@@ -10204,7 +10196,7 @@
         {
             "name": "The Machine in Yellow",
             "id": "65954efd-8669-4b1c-8967-71a49fd1e532",
-            "icon": "./images/The Machine in Yellow.png",
+            "icon": "./icons/The Machine in Yellow.png",
             "meta": {
                 "location_active_layout": "397282a9-64a7-44fa-a688-82194ebeb3d6",
                 "location_layouts": [
@@ -10226,7 +10218,7 @@
         {
             "name": "Fragment of Carcosa",
             "id": "f4245623-a4c2-4b39-a73c-38df0d03609d",
-            "icon": "./images/Fragment of Carcosa.png",
+            "icon": "./icons/Fragment of Carcosa.png",
             "meta": {
                 "tts": {}
             },
@@ -10236,7 +10228,7 @@
         {
             "name": "Starfall",
             "id": "a3193336-a0df-450c-b50e-0d5af119f3b9",
-            "icon": "./images/Starfall.png",
+            "icon": "./icons/Starfall.png",
             "meta": {
                 "location_active_layout": "2317b510-5787-4297-8953-14cdeda2583b",
                 "location_layouts": [
@@ -10325,7 +10317,7 @@
         {
             "name": "Anachronism",
             "id": "419f481a-a8c8-42f9-b156-de44ed9744a2",
-            "icon": "./images/Anachronism.png",
+            "icon": "./icons/Anachronism.png",
             "meta": {
                 "tts": {}
             },
@@ -10335,7 +10327,7 @@
         {
             "name": "Artificial Intelligence",
             "id": "33908696-cd4f-4c0f-9437-2480775bb974",
-            "icon": "./images/Artificial Intelligence.png",
+            "icon": "./icons/Artificial Intelligence.png",
             "meta": {
                 "tts": {}
             },
@@ -10345,7 +10337,7 @@
         {
             "name": "The Boogeyman",
             "id": "30c58f46-80f3-49d6-9197-22462f787280",
-            "icon": "./images/The Boogeyman.png",
+            "icon": "./icons/The Boogeyman.png",
             "meta": {
                 "tts": {}
             },
@@ -10355,7 +10347,7 @@
         {
             "name": "Dark Past",
             "id": "06635cfd-27a7-4a05-9983-c64504907725",
-            "icon": "./images/Dark Past.png",
+            "icon": "./icons/Dark Past.png",
             "meta": {
                 "tts": {}
             },
@@ -10365,7 +10357,7 @@
         {
             "name": "Deep Space",
             "id": "882c3820-bb7a-47b0-bc0e-0fc9c69d904e",
-            "icon": "./images/Deep Space.png",
+            "icon": "./icons/Deep Space.png",
             "meta": {
                 "tts": {}
             },
@@ -10375,7 +10367,7 @@
         {
             "name": "Endtimes",
             "id": "f7459a59-20e7-476c-b547-80e98446e299",
-            "icon": "./images/Endtimes.png",
+            "icon": "./icons/Endtimes.png",
             "meta": {
                 "tts": {}
             },
@@ -10385,7 +10377,7 @@
         {
             "name": "Hastur's Gaze",
             "id": "3fac3933-589a-4fdd-a6d0-f1cc2349f370",
-            "icon": "./images/Hastur_s Gaze.png",
+            "icon": "./icons/Hasturs Gaze.png",
             "meta": {
                 "tts": {}
             },
@@ -10395,7 +10387,7 @@
         {
             "name": "Interstellar Predators",
             "id": "8f315147-2290-4fb3-a347-221dd6a34049",
-            "icon": "./images/Interstellar Predators.png",
+            "icon": "./icons/Interstellar Predators.png",
             "meta": {
                 "tts": {}
             },
@@ -10405,7 +10397,7 @@
         {
             "name": "Future Technology",
             "id": "ac1147f3-f651-4436-b2e1-830ad8fe2d91",
-            "icon": "./icons/Flask.png",
+            "icon": "./icons/science.png",
             "meta": {
                 "location_active_layout": "58bf37d1-24d6-452c-a983-3632defe2c03",
                 "location_layouts": [
@@ -10428,7 +10420,7 @@
         {
             "name": "Discoveries in Space",
             "id": "33387e63-1376-4315-90ca-b3480de1dce4",
-            "icon": "./icons/flask.png",
+            "icon": "./icons/telescope.png",
             "meta": {
                 "location_graph": {
                     "0d81db58-6592-49c8-95fc-53469c42c8e6_front": {
@@ -10465,7 +10457,7 @@
         {
             "name": "Curtain Call",
             "id": "5f527d21-8110-4b71-aa99-d0e15cd9ca9f",
-            "icon": "./images/curtain.png",
+            "icon": "./icons/curtain.png",
             "meta": {
                 "location_active_layout": "afa6dba2-0f9d-4853-b6d6-368debced3d6",
                 "location_layouts": [
@@ -10549,7 +10541,7 @@
         {
             "name": "Delusions",
             "id": "4fb0482a-feda-4c9d-96a2-3ea2c801c8e0",
-            "icon": "./images/delusions.png",
+            "icon": "./icons/delusions.png",
             "meta": {
                 "tts": {}
             },
@@ -10560,7 +10552,7 @@
         {
             "name": "Rats",
             "id": "b246fd07-38bb-4326-b459-0b08be0fa282",
-            "icon": "./images/rats.png",
+            "icon": "./icons/rats.png",
             "meta": {
                 "tts": {}
             },
@@ -10571,7 +10563,7 @@
         {
             "name": "Maddening Delusions",
             "id": "e60b0554-920a-4c7d-8b9f-9a634e7c7ec7",
-            "icon": "./images/maddening.png",
+            "icon": "./icons/maddening.png",
             "meta": {
                 "tts": {}
             },
@@ -10582,7 +10574,7 @@
         {
             "name": "Inhabitants of Carcosa",
             "id": "13aafa01-0b60-4c98-b6e5-02d99485ecde",
-            "icon": "./images/inhabitants.png",
+            "icon": "./icons/inhabitants.png",
             "meta": {
                 "tts": {}
             },
@@ -10593,22 +10585,13 @@
         {
             "name": "Agents of Yog‑Sothoth",
             "id": "50658ed6-c84e-4498-be4e-1df4309d5bc9",
-            "icon": "./images/agents.png",
+            "icon": "./icons/agents.png",
             "meta": {
                 "tts": {}
             },
             "cards": [],
             "card_amount": 4,
             "order": 24
-        },
-        {
-            "name": "Prologue",
-            "id": "6829efb8-f09f-4c94-b0f5-8069d767be9a",
-            "icon": "",
-            "meta": {
-                "tts": {}
-            },
-            "cards": []
         }
     ],
     "guides": [

@@ -1,5 +1,6 @@
 {
     "id": "41fbe15e-00af-4f49-80ba-f9002eaa13f1",
+    "version": 1,
     "cards": {
         "00b2bb4d-8118-4a89-b7fa-0419db4e8056": {
             "name": "Der dritte Akt",
@@ -59,7 +60,7 @@
             "name": "Freuden",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>In diesem Garten wachsen Pflanzen, die sich von allen unterscheiden, die natürlich auf der Erde vorkommen. Früchte in unbegreiflichen Farbkombinationen bevölkern die obsidianfarbenen Säulen aus netzartiger Seide. Dieser Anblick beschreibt einen Fiebertraum aus unvorstellbaren Formen und Düften, die die Grenzen deines Verstandes sprengen.\nDu hebst eine Frucht vom Boden auf, um sie näher zu betrachten, doch in deinen Fingern verfault und zerfällt sie sofort. Die Zeit im Reich Carcosa verläuft anders als in deiner Dimension.\nAls du den verbotenen Garten endlich verlässt, überkommt dich ein Gefühl von Erleichterung. Du kannst zwar nicht beschreiben, was du gerade erlebt hast, aber es hat dir eindeutig neue Kraft gegeben. Du hast jetzt endlich das Gefühl, dein Schicksal selbst zu kontrollieren.</blockquote>\nDu darfst einen beliebigen Nicht-<auto_fail>-Marker im Chaosbeutel wählen und ihn für den Rest der Kampagne aus dem Chaosbeutel entfernen.\nFüge diese Karte dem Siegpunktestapel hinzu.",
+                "text": "::: blockquote\nIn diesem Garten wachsen Pflanzen, die sich von allen unterscheiden, die natürlich auf der Erde vorkommen. Früchte in unbegreiflichen Farbkombinationen bevölkern die obsidianfarbenen Säulen aus netzartiger Seide. Dieser Anblick beschreibt einen Fiebertraum aus unvorstellbaren Formen und Düften, die die Grenzen deines Verstandes sprengen.\nDu hebst eine Frucht vom Boden auf, um sie näher zu betrachten, doch in deinen Fingern verfault und zerfällt sie sofort. Die Zeit im Reich Carcosa verläuft anders als in deiner Dimension.\nAls du den verbotenen Garten endlich verlässt, überkommt dich ein Gefühl von Erleichterung. Du kannst zwar nicht beschreiben, was du gerade erlebt hast, aber es hat dir eindeutig neue Kraft gegeben. Du hast jetzt endlich das Gefühl, dein Schicksal selbst zu kontrollieren.\n:::\nDu darfst einen beliebigen Nicht-<auto_fail>-Marker im Chaosbeutel wählen und ihn für den Rest der Kampagne aus dem Chaosbeutel entfernen.\nFüge diese Karte dem Siegpunktestapel hinzu.",
                 "victory": "Sieg 1."
             },
             "back": {
@@ -74,7 +75,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Das muss eine höllische Pause gewesen sein. "
+                "flavor_text": "::: valign center\nDas muss eine höllische Pause gewesen sein. "
             }
         },
         "03050": {
@@ -86,7 +87,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Durch die hohe Glastür zum Foyer kannst du erkennen, dass der Raum bei weitem nicht so schlimm verwüstet ist wie der Zuschauerraum. Werbeplakate für </i>Der König in Gelb<i> hängen an den Wänden des Raumes und scheinen dich zu verspotten. "
+                "flavor_text": "::: valign center\nDurch die hohe Glastür zum Foyer kannst du erkennen, dass der Raum bei weitem nicht so schlimm verwüstet ist wie der Zuschauerraum. Werbeplakate für </i>Der König in Gelb<i> hängen an den Wänden des Raumes und scheinen dich zu verspotten. "
             }
         },
         "03051": {
@@ -99,7 +100,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Mit Teppich ausgelegte Stufen führen zur Empore hinauf. Aber durch den steilen Aufgang weht dir ein heißer Luftzug entgegen."
+                "flavor_text": "::: valign center\nMit Teppich ausgelegte Stufen führen zur Empore hinauf. Aber durch den steilen Aufgang weht dir ein heißer Luftzug entgegen."
             }
         },
         "03053": {
@@ -113,7 +114,7 @@
             },
             "back": {
                 "name": "Personalzugang",
-                "flavor_text": "<valign>Eine verzierte Holztür führt in einen der vorderen Bereiche des Theaters. ",
+                "flavor_text": "::: valign center\nEine verzierte Holztür führt in einen der vorderen Bereiche des Theaters. ",
                 "traits": "Privat."
             }
         },
@@ -127,7 +128,7 @@
             },
             "back": {
                 "name": "Personalzugang",
-                "flavor_text": "<valign>Eine verzierte Holztür führt in einen der vorderen Bereiche des Theaters. ",
+                "flavor_text": "::: valign center\nEine verzierte Holztür führt in einen der vorderen Bereiche des Theaters. ",
                 "traits": "Privat."
             }
         },
@@ -141,7 +142,7 @@
             },
             "back": {
                 "name": "<size 82>Zugang zum hinteren Teil des Theaters",
-                "flavor_text": "<valign>Eine einfache Holztür führt zum hinteren Teil des Theaters, gut versteckt vor den neugierigen Augen der Gäste. ",
+                "flavor_text": "::: valign center\nEine einfache Holztür führt zum hinteren Teil des Theaters, gut versteckt vor den neugierigen Augen der Gäste. ",
                 "traits": "Privat."
             }
         },
@@ -156,7 +157,7 @@
             },
             "back": {
                 "name": "<size 82>Zugang zum hinteren Teil des Theaters",
-                "flavor_text": "<valign>Eine einfache Holztür führt zum hinteren Teil des Theaters, gut versteckt vor den neugierigen Augen der Gäste. ",
+                "flavor_text": "::: valign center\nEine einfache Holztür führt zum hinteren Teil des Theaters, gut versteckt vor den neugierigen Augen der Gäste. ",
                 "traits": "Privat."
             }
         },
@@ -171,7 +172,7 @@
             },
             "back": {
                 "name": "<size 82>Zugang zum hinteren Teil des Theaters",
-                "flavor_text": "<valign>Eine einfache Holztür führt zum hinteren Teil des Theaters, gut versteckt vor den neugierigen Augen der Gäste. "
+                "flavor_text": "::: valign center\nEine einfache Holztür führt zum hinteren Teil des Theaters, gut versteckt vor den neugierigen Augen der Gäste. "
             }
         },
         "03060": {
@@ -244,7 +245,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Das Bühnenbild unterscheidet sich von dem, an das du dich aus dem ersten Akt erinnerst. Die Kulisse zeigt einen verstörend wirkenden Sonnenuntergang."
+                "flavor_text": "::: valign center\nDas Bühnenbild unterscheidet sich von dem, an das du dich aus dem ersten Akt erinnerst. Die Kulisse zeigt einen verstörend wirkenden Sonnenuntergang."
             }
         },
         "03db2cea-d280-4881-a6a6-775550a068a5": {
@@ -276,7 +277,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Die schiefen Felsen und staubigen Krater haben nichts Künstliches an sich. Allem Anschein nach ist dieser Asteroid rein natürlichen Ursprungs.",
+                "flavor_text": "::: valign center\nDie schiefen Felsen und staubigen Krater haben nichts Künstliches an sich. Allem Anschein nach ist dieser Asteroid rein natürlichen Ursprungs.",
                 "text": "",
                 "traits": "Oberfläche."
             }
@@ -324,7 +325,7 @@
             "front": {
                 "name": "Reintegriert",
                 "subtitle": "Antrieb und Energieversorgung",
-                "text": "\n<blockquote>Du beruhigst den Jungen, der sich unter dem Tisch versteckt, und überzeugst ihn, dass der Butzemann gegen eure gemeinsame Stärke und Selbstsicherheit keine Chance hat. Er steht auf und brüllt das teuflische Monstrum an: „Wir haben keine Angst vor dir. Du bist doch nur ein Clown!“ Die Abscheulichkeit schreit vor Schmerz und seine Spritzenklauen schrumpfen und werden zu labbrigen roten Handschuhen.\nDer Junge stellt sich als David vor. „Ich bin für den Antrieb und die Energieversorgung verantwortlich. In letzter Zeit war ich sehr krank, aber jetzt habe ich zum Glück keine Bauchschmerzen mehr.“ Du sagst David, dass er vor der Schule warten soll, und er rennt rasch davon.</blockquote>\nFüge diese Karte dem Siegpunktestapel hinzu und platziere 1 Horror aus dem Markervorrat auf den Butzemann. \nWenn 4 Horror auf dem Butzemann liegen, ist er besiegt.",
+                "text": "\n::: blockquote\nDu beruhigst den Jungen, der sich unter dem Tisch versteckt, und überzeugst ihn, dass der Butzemann gegen eure gemeinsame Stärke und Selbstsicherheit keine Chance hat. Er steht auf und brüllt das teuflische Monstrum an: „Wir haben keine Angst vor dir. Du bist doch nur ein Clown!“ Die Abscheulichkeit schreit vor Schmerz und seine Spritzenklauen schrumpfen und werden zu labbrigen roten Handschuhen.\nDer Junge stellt sich als David vor. „Ich bin für den Antrieb und die Energieversorgung verantwortlich. In letzter Zeit war ich sehr krank, aber jetzt habe ich zum Glück keine Bauchschmerzen mehr.“ Du sagst David, dass er vor der Schule warten soll, und er rennt rasch davon.\n:::\nFüge diese Karte dem Siegpunktestapel hinzu und platziere 1 Horror aus dem Markervorrat auf den Butzemann. \nWenn 4 Horror auf dem Butzemann liegen, ist er besiegt.",
                 "traits": "Avatar.",
                 "victory": "Sieg 1"
             },
@@ -381,7 +382,7 @@
             "name": "Neugieriger Entdecker",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Du findest eine gläserne Vitrine, die eines der wertvollsten Relikte der Mars-Kolonien enthält - einen alten Marsrover.\n„Curiosity ist ein automobilgroßer Marsrover, der entwickelt wurde, um als Teil der Mars Science Laboratoty (MSL)-Mission der NASA den Gale-Krater auf dem Mars zu erkunden. Curiosity wurde im Jahr 2011 von der CCAFS am Cape Canaveral ins All geschossen und landete 2012 im Aeolis Palus innerhalb des Gale-Kraters auf dem Mars. Zu seinen Missionszielen zählen die Untersuchung des Klimas und der Geologie auf dem Mars, die Prüfung, ob Gale jemals günstige Bedingungen für mikrobielles Leben bot (und welche Rolle Wasser bei der Enstehung solchen Lebens spielt) und die Einschätzung der Bewohnbarkeit des Planeten zur Vorbereitung späterer bemannter Missionen.“\n<right>-Maja, Informationsarchiv</blockquote>\n\n<left>Jeder Ermittler zieht für jede <t>Wissenschaft</t>-Karte im Spiel, die er kontrolliert oder besitzt, 1 Karte. (Max. 3 Karten für jeden Ermittler.)\nEntferne <name> aus dem Spiel."
+                "text": "::: blockquote\nDu findest eine gläserne Vitrine, die eines der wertvollsten Relikte der Mars-Kolonien enthält - einen alten Marsrover.\n„Curiosity ist ein automobilgroßer Marsrover, der entwickelt wurde, um als Teil der Mars Science Laboratoty (MSL)-Mission der NASA den Gale-Krater auf dem Mars zu erkunden. Curiosity wurde im Jahr 2011 von der CCAFS am Cape Canaveral ins All geschossen und landete 2012 im Aeolis Palus innerhalb des Gale-Kraters auf dem Mars. Zu seinen Missionszielen zählen die Untersuchung des Klimas und der Geologie auf dem Mars, die Prüfung, ob Gale jemals günstige Bedingungen für mikrobielles Leben bot (und welche Rolle Wasser bei der Enstehung solchen Lebens spielt) und die Einschätzung der Bewohnbarkeit des Planeten zur Vorbereitung späterer bemannter Missionen.“\n::: right\n-Maja, Informationsarchiv\n:::\n:::\n::: right\n\n::: left\nJeder Ermittler zieht für jede <t>Wissenschaft</t>-Karte im Spiel, die er kontrolliert oder besitzt, 1 Karte. (Max. 3 Karten für jeden Ermittler.)\nEntferne <name> aus dem Spiel."
             },
             "back": {
                 "illustration": "./images/scanningBack.png"
@@ -455,7 +456,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Interstellare Reisen wurden für Menschen erst durch die Erfindung der Kälteschlafkapseln möglich, die die Körperfunktionen außerkraftsetzen und gleichzeitig jede einzelne Zelle in Stase am Leben halten. ",
+                "flavor_text": "::: valign center\nInterstellare Reisen wurden für Menschen erst durch die Erfindung der Kälteschlafkapseln möglich, die die Körperfunktionen außerkraftsetzen und gleichzeitig jede einzelne Zelle in Stase am Leben halten. ",
                 "text": ""
             }
         },
@@ -585,7 +586,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Ein Raum mit hoher Decke, dessen Wände mit dunklen Gittern bedeckt sind. Ein gespenstisches Licht durchsiebt die staubige Luft und taucht die Atmosphäre in ein Blutrot.",
+                "flavor_text": "::: valign center\nEin Raum mit hoher Decke, dessen Wände mit dunklen Gittern bedeckt sind. Ein gespenstisches Licht durchsiebt die staubige Luft und taucht die Atmosphäre in ein Blutrot.",
                 "text": ""
             }
         },
@@ -599,7 +600,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Du entdeckst ein einzelnes Objekt. Bei näherer Betrachtung erkennst du es als Landeshuttle. Hier müssen die Kultisten ihr Basislager errichtet haben.",
+                "flavor_text": "::: valign center\nDu entdeckst ein einzelnes Objekt. Bei näherer Betrachtung erkennst du es als Landeshuttle. Hier müssen die Kultisten ihr Basislager errichtet haben.",
                 "text": "",
                 "traits": "Oberfläche."
             }
@@ -623,7 +624,7 @@
             },
             "back": {
                 "name": "Fremdartige Kammer",
-                "flavor_text": "<valign>Ein Raum mit hoher Decke, dessen Wände mit dunklen Gittern bedeckt sind. Ein gespenstisches Licht durchsiebt die staubige Luft und taucht die Atmosphäre in ein Blutrot.",
+                "flavor_text": "::: valign center\nEin Raum mit hoher Decke, dessen Wände mit dunklen Gittern bedeckt sind. Ein gespenstisches Licht durchsiebt die staubige Luft und taucht die Atmosphäre in ein Blutrot.",
                 "text": ""
             }
         },
@@ -724,7 +725,7 @@
             "name": "Endziel",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Du untersuchst die Konsole der Tatterdemalion und findest ihre Flugroute. Vor über einem Jahr ist das Schiff aufgebrochen, um einen extrasolaren transsaturnischen Asteroiden zu suchen, der „das Bruchstück“ genannt wird. Irgendwann hat die Besatzung dieses geheimnisvolle Objekt gefunden und mehrere Untersuchungs- und Ausgrabungsteams zu unbekannten Zwecken dorthin geschickt. Die Missionen verliefen reibungslos, bis die Tatterdemalion plötzlich den Kontakt zu einem Forschungsteam tief in den Höhlen unter der Oberfläche des Asteroiden verloren hat. Trotz dieses Verschwindens galt die Mission scheinbar als Erfolg, und das Schiff sollte nach Hause zurückkehren. Du erinnerst dich vage daran, aus einem Shuttle gestiegen zu sein und die felsige Oberfläche eines goldenen Asteroiden betreten zu haben. Die Sterne funkelten hell und rot. Du musst zu den Forschungsteams der Tatterdemalion gehört haben.</blockquote>\nJeder Ermittler an deinem Ort notiert einen Zählstrich bei seinen „Erinnerungen“. Du darfst bis zu 3 Ressourcen erhalten. Füge diese Karte dem Siegpunktestapel hinzu.",
+                "text": "::: blockquote\nDu untersuchst die Konsole der Tatterdemalion und findest ihre Flugroute. Vor über einem Jahr ist das Schiff aufgebrochen, um einen extrasolaren transsaturnischen Asteroiden zu suchen, der „das Bruchstück“ genannt wird. Irgendwann hat die Besatzung dieses geheimnisvolle Objekt gefunden und mehrere Untersuchungs- und Ausgrabungsteams zu unbekannten Zwecken dorthin geschickt. Die Missionen verliefen reibungslos, bis die Tatterdemalion plötzlich den Kontakt zu einem Forschungsteam tief in den Höhlen unter der Oberfläche des Asteroiden verloren hat. Trotz dieses Verschwindens galt die Mission scheinbar als Erfolg, und das Schiff sollte nach Hause zurückkehren. Du erinnerst dich vage daran, aus einem Shuttle gestiegen zu sein und die felsige Oberfläche eines goldenen Asteroiden betreten zu haben. Die Sterne funkelten hell und rot. Du musst zu den Forschungsteams der Tatterdemalion gehört haben.\n:::\nJeder Ermittler an deinem Ort notiert einen Zählstrich bei seinen „Erinnerungen“. Du darfst bis zu 3 Ressourcen erhalten. Füge diese Karte dem Siegpunktestapel hinzu.",
                 "victory": "Sieg 1."
             },
             "back": {
@@ -783,7 +784,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Hier hört die Nostalgia II die letzten Schreie der Erde.",
+                "flavor_text": "::: valign center\nHier hört die Nostalgia II die letzten Schreie der Erde.",
                 "text": ""
             }
         },
@@ -868,7 +869,7 @@
                 "text": "<act>: <b>Scannen.</b> Durchsuche das Scan-Deck nach der obersten Karte, die das Symbol deines Ortes besitzt, und ziehe sie. Mische das Scan-Deck.\n<act>: Platziere 1 deiner Hinweise auf den Ort mit den meisten Hinweisen: <b>Verhandlung.</b> Du bittest die Kolonien um Hilfe. Füge Tassilda X Schaden zu. X ist die Anzahl der Storyvorteilskarten im Siegpunktestapel.\n<obj> Wenn Tassilda besiegt wurde, rücke vor."
             },
             "back": {
-                "text": "<b>Falls Hope, Yuggoth und New Brooklyn aus dem Spiel entfernt wurden:</b>\n<blockquote>Du hast die sagenumwobene Prinzessin von Carcosa endlich bezwungen – aber zu welchem Preis?</blockquote>\nRücke zu Agenda 1d vor (die Rückseite der Agenda „Dunkle Materie“).\n<hr>\n <b>Ansonsten:</b>\n<blockquote>Es ist endlich vorbei. Der dunkle Schleier, der von Tassilda über das Sonnensystem gelegt wurde, verflüchtigt sich im Weltall, und die Sonne scheint wieder.</blockquote>\n(<resolution><b>A2</b>)"
+                "text": "<b>Falls Hope, Yuggoth und New Brooklyn aus dem Spiel entfernt wurden:</b>\n::: blockquote\nDu hast die sagenumwobene Prinzessin von Carcosa endlich bezwungen – aber zu welchem Preis?\n:::\nRücke zu Agenda 1d vor (die Rückseite der Agenda „Dunkle Materie“).\n::: hr\n <b>Ansonsten:</b>\n::: blockquote\nEs ist endlich vorbei. Der dunkle Schleier, der von Tassilda über das Sonnensystem gelegt wurde, verflüchtigt sich im Weltall, und die Sonne scheint wieder.\n:::\n(<resolution><b>A2</b>)"
             }
         },
         "28e2fe5a-4568-42a7-9d38-64ae330fa3ab": {
@@ -881,7 +882,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Der richtige Ort für Navigatoren und für jene, die die Pracht der Erde mit eigenen Augen sehen wollen.",
+                "flavor_text": "::: valign center\nDer richtige Ort für Navigatoren und für jene, die die Pracht der Erde mit eigenen Augen sehen wollen.",
                 "text": ""
             }
         },
@@ -894,7 +895,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Die Messe ist das Zentrum des Schiffs, sowohl räumlich als auch seelisch. Ohne soziale Kontakte würde die Isolation im Weltraum jeden zermürben.",
+                "flavor_text": "::: valign center\nDie Messe ist das Zentrum des Schiffs, sowohl räumlich als auch seelisch. Ohne soziale Kontakte würde die Isolation im Weltraum jeden zermürben.",
                 "text": ""
             }
         },
@@ -928,7 +929,7 @@
             "back": {
                 "name": "Zerstreute Geister",
                 "flavor_text": "Du merkst schnell, dass hier etwas völlig falsch ist. Die Flure sind zu einem unmöglichen Labyrinth verflochten und führen in alle möglichen und unmöglichen Richtungen. Die Simulation der Schule ist vollkommen fehlerhaft. Du wirst die Kinder erst finden können, wenn du den Aufbau der Schule wiederhergestellt hast, ein Codestück nach dem anderen.",
-                "text": "Bringe alle beiseitegelegten Kopien von Undefinierter Raum ins Spiel. Ordne sie dabei nach folgendem Muster um die Eingangshalle herum an:\n\n<center><size 120><image src=\".\\images\\xx\\svg\\connection_cross.svg\"></size> <center><size 120><image src=\".\\images\\xx\\svg\\connection_crescent.svg\"></size> <center><size 120><image src=\".\\images\\xx\\svg\\connection_triangle.svg\"></size><size 50></size><br>\n<center><size 120><image src=\".\\images\\xx\\svg\\connection_Square.svg\"></size> <center><size 120><image src=\".\\images\\xx\\svg\\connection_slash.svg\"></size> <center><size 120><image src=\".\\images\\xx\\svg\\connection_circle.svg\"></size></center>\n\n<left><size 80> <image src=\".\\images\\xx\\svg\\connection_slash.svg\"></size>  ist die Eingangshalle.\n\n"
+                "text": "Bringe alle beiseitegelegten Kopien von Undefinierter Raum ins Spiel. Ordne sie dabei nach folgendem Muster um die Eingangshalle herum an:\n\n::: center, center, center\n<size 120><image src=\".\\images\\xx\\svg\\connection_cross.svg\"></size> <size 120><image src=\".\\images\\xx\\svg\\connection_crescent.svg\"></size> <size 120><image src=\".\\images\\xx\\svg\\connection_triangle.svg\"></size><size 50></size><br>\n::: center, center\n<size 120><image src=\".\\images\\xx\\svg\\connection_Square.svg\"></size> <size 120><image src=\".\\images\\xx\\svg\\connection_slash.svg\"></size> <size 120><image src=\".\\images\\xx\\svg\\connection_circle.svg\"></size>\n\n::: left\n<size 80> <image src=\".\\images\\xx\\svg\\connection_slash.svg\"></size>  ist die Eingangshalle.\n\n"
             }
         },
         "2e7e4412-4fee-4815-ad00-09c8b4eae3b4": {
@@ -1000,7 +1001,7 @@
             "name": "Beweis (Sophie)",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Mit der Hilfe des Hauptcomputers findest du heraus, wer das Notsignal gesendet hat: eine Technikerin, die gerade Probleme im Belüftungssystem behoben hatte und in den Wartungsbereichen des Schiffs festsitzt, seit ihr Partner während des Ausbruchs plötzlich verschwunden ist. Sie konnte sich in das Kommunikationssystem hacken und so einen Notruf senden. Du bemerkst, dass die Verseuchung sie im Wartungsbereich unmöglich erreicht haben kann.</blockquote>\nSophie ist keine Nachbildung.\nBringe diese Karte neben dem Szenendeck ins Spiel.\n<hr>\n<for> Nachdem du die Storyvorteilskarte Sophie vom Scan-Deck gezogen hast: Ziehe die oberste Karte des Begegnungsdecks."
+                "text": "::: blockquote\nMit der Hilfe des Hauptcomputers findest du heraus, wer das Notsignal gesendet hat: eine Technikerin, die gerade Probleme im Belüftungssystem behoben hatte und in den Wartungsbereichen des Schiffs festsitzt, seit ihr Partner während des Ausbruchs plötzlich verschwunden ist. Sie konnte sich in das Kommunikationssystem hacken und so einen Notruf senden. Du bemerkst, dass die Verseuchung sie im Wartungsbereich unmöglich erreicht haben kann.\n:::\nSophie ist keine Nachbildung.\nBringe diese Karte neben dem Szenendeck ins Spiel.\n::: hr\n<for> Nachdem du die Storyvorteilskarte Sophie vom Scan-Deck gezogen hast: Ziehe die oberste Karte des Begegnungsdecks."
             },
             "back": {
                 "text": "\n\n\n\n"
@@ -1017,7 +1018,7 @@
             },
             "back": {
                 "name": "Pluto?",
-                "flavor_text": "<valign>Auf bestimmten Frequenzen kann man seltsame Klickgeräusche empfangen, die von der kahlen Oberfläche dieses Zwergplaneten stammen. Manche Wissenschaftler glauben deshalb, dass es hier Leben geben könnte.",
+                "flavor_text": "::: valign center\nAuf bestimmten Frequenzen kann man seltsame Klickgeräusche empfangen, die von der kahlen Oberfläche dieses Zwergplaneten stammen. Manche Wissenschaftler glauben deshalb, dass es hier Leben geben könnte.",
                 "subtitle": "Geheimnisvolle Signale",
                 "text": ""
             }
@@ -1027,7 +1028,7 @@
             "front": {
                 "name": "Reintegriert",
                 "subtitle": "Intrasolare Navigation",
-                "text": "<blockquote>Du holst den Jungen ein, der panisch umherrennt, und beruhigst ihn, indem du ihm sagst, dass der Butzemann ihn nie verletzen wird, weil er ihm nur Angst machen will. Als der Albtraum genau vor euch einfach stehen bleibt, atmet der Junge erleichtert auf. Ohne die Kraft aus der Angst des Kindes schrumpfen die abartig großen Arme und Beine der Kreatur auf eine sehr viel normalere Größe.\n„Nenn‘ mich Will. Ich bin für die Navigationssysteme und die Andockprozeduren des Schiffs verantwortlich.“ Du sagst ihm, dass er draußen warten soll, und er hört ohne zu zögern auf dich.</blockquote>\nFüge diese Karte dem Siegpunktestapel hinzu und platziere 1 Horror aus dem Markervorrat auf den Butzemann. \nWenn 4 Horror auf dem Butzemann liegen, ist er besiegt.",
+                "text": "::: blockquote\nDu holst den Jungen ein, der panisch umherrennt, und beruhigst ihn, indem du ihm sagst, dass der Butzemann ihn nie verletzen wird, weil er ihm nur Angst machen will. Als der Albtraum genau vor euch einfach stehen bleibt, atmet der Junge erleichtert auf. Ohne die Kraft aus der Angst des Kindes schrumpfen die abartig großen Arme und Beine der Kreatur auf eine sehr viel normalere Größe.\n„Nenn‘ mich Will. Ich bin für die Navigationssysteme und die Andockprozeduren des Schiffs verantwortlich.“ Du sagst ihm, dass er draußen warten soll, und er hört ohne zu zögern auf dich.\n:::\nFüge diese Karte dem Siegpunktestapel hinzu und platziere 1 Horror aus dem Markervorrat auf den Butzemann. \nWenn 4 Horror auf dem Butzemann liegen, ist er besiegt.",
                 "traits": "Avatar.",
                 "victory": "Sieg 1"
             },
@@ -1093,7 +1094,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Der heruntergekommene und verlassene Schulhof ist unheimlich ruhig. Um das ganze Gebäude herum liegen Bücher, Butterbrotdosen und verschlissene Schulranzen auf dem Boden.",
+                "flavor_text": "::: valign center\nDer heruntergekommene und verlassene Schulhof ist unheimlich ruhig. Um das ganze Gebäude herum liegen Bücher, Butterbrotdosen und verschlissene Schulranzen auf dem Boden.",
                 "text": ""
             }
         },
@@ -1116,7 +1117,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Es gibt praktisch keine akuten Verletzungen, die die Medizin dieses Jahrhunderts nicht heilen kann. Ein Heilmittel für chronische Traumata dagegen ist leider ein heiliger Gral, der noch nicht entdeckt wurde.",
+                "flavor_text": "::: valign center\nEs gibt praktisch keine akuten Verletzungen, die die Medizin dieses Jahrhunderts nicht heilen kann. Ein Heilmittel für chronische Traumata dagegen ist leider ein heiliger Gral, der noch nicht entdeckt wurde.",
                 "text": ""
             }
         },
@@ -1220,7 +1221,7 @@
                 "text": "<act>: Falls die oberste Karte des Scan-Decks das Symbol deines Ortes besitzt, geben die Ermittler als Gruppe 1<per_large> Hinweise aus: <b>Scannen.</b> Ziehe die oberste Karte des Scan-Decks.\n<for> Sobald eine <t>Crew</t>-Story-<br>vorteilskarte besiegt oder aus dem Spiel abgelegt werden würde: Entferne jene Karte stattdessen aus dem Spiel."
             },
             "back": {
-                "text": "<b>Falls sich noch mindestens 1 Karte im Scan-Deck befindet:</b>\n<blockquote>Ein weiterer kaum hörbarer Schrei ertönt auf der Nostalgia II und lässt deine Ohren zittern – die Abscheulichkeit von der Erde hat ihr nächstes Opfer gefunden.</blockquote>\nMische das Scan-Deck und entferne danach die oberste Karte des Scan-Decks aus dem Spiel. Falls dadurch Der Verschlinger aus der Ferne aus dem Spiel entfernt werden würde, erscheint er stattdessen am Ort des Ermittlungsleiters. Drehe diese Agenda zurück auf ihre andere Seite.\n<hr>\n<b>Falls das Scan-Deck leer ist, sich aber noch mindestens 1 Karte im „Beweise“-Deck befindet:</b>\nLege die oberste Karte des „Beweise“-Decks verdeckt unter die Szenario-Übersichtskarte.\nDrehe diese Agenda zurück auf ihre andere Seite.\n<hr>\n <b>Falls das Scan-Deck und das „Beweise“-Deck leer sind:</b>\nDas Wesen zeigt sich! Mach dich kampfbereit! Rücke zu Szene 2b und zu Agenda 4a vor.\n"
+                "text": "<b>Falls sich noch mindestens 1 Karte im Scan-Deck befindet:</b>\n::: blockquote\nEin weiterer kaum hörbarer Schrei ertönt auf der Nostalgia II und lässt deine Ohren zittern – die Abscheulichkeit von der Erde hat ihr nächstes Opfer gefunden.\n:::\nMische das Scan-Deck und entferne danach die oberste Karte des Scan-Decks aus dem Spiel. Falls dadurch Der Verschlinger aus der Ferne aus dem Spiel entfernt werden würde, erscheint er stattdessen am Ort des Ermittlungsleiters. Drehe diese Agenda zurück auf ihre andere Seite.\n::: hr\n<b>Falls das Scan-Deck leer ist, sich aber noch mindestens 1 Karte im „Beweise“-Deck befindet:</b>\nLege die oberste Karte des „Beweise“-Decks verdeckt unter die Szenario-Übersichtskarte.\nDrehe diese Agenda zurück auf ihre andere Seite.\n::: hr\n <b>Falls das Scan-Deck und das „Beweise“-Deck leer sind:</b>\nDas Wesen zeigt sich! Mach dich kampfbereit! Rücke zu Szene 2b und zu Agenda 4a vor.\n"
             }
         },
         "3d8c90ec-930a-48fc-9720-3ca5f4727aa1": {
@@ -1247,8 +1248,8 @@
             "name": "Der Quantenstrudel",
             "front": {
                 "name": "<name>",
-                "flavor_text": "<center>„Ich denke, man kann sicher sagen, dass <br>niemand die Quantenmechanik <center>verstanden hat.“</center> \n</center><right>-Richard Feynman\n</right>",
-                "text": "<left><act>: <b>Scannen.</b> Durchsuche das Scan-Deck nach der obersten Karte, die das Symbol deines Ortes besitzt, und ziehe sie. Falls du dabei einen Ort ziehst, bringe ihn ins Spiel und bewege dich dorthin. Mische das Scan-Deck."
+                "flavor_text": "::: center\n„Ich denke, man kann sicher sagen, dass <br>niemand die Quantenmechanik verstanden hat.“ \n:::\n::: right\n-Richard Feynman\n:::",
+                "text": "::: left\n<act>: <b>Scannen.</b> Durchsuche das Scan-Deck nach der obersten Karte, die das Symbol deines Ortes besitzt, und ziehe sie. Falls du dabei einen Ort ziehst, bringe ihn ins Spiel und bewege dich dorthin. Mische das Scan-Deck."
             },
             "back": {
                 "name": "Unsicherheitsprinzip",
@@ -1330,7 +1331,7 @@
             "name": "Das Sonnenritual",
             "front": {
                 "name": "<name>",
-                "text": "<b>Überprüfe das Kampagnenlogbuch. Falls <i>die Ermittler von der Abschwörung des Throns wissen</i>:</b>\n<blockquote>Nach Monaten der Suche hast du endlich den Ort des Rituals gefunden – es ist die Sonne selbst. Wenn du dem ganzen Sonnensystem die Chance geben möchtest, noch ein paar Jahrtausende zu gedeihen, bevor es verlassen werden muss, musst du dieses Ritual vollziehen.</blockquote>\nHänge diese Karte an Sol an.\n<obj> Nur Ermittler an verbundenen Orten können als Gruppe 9<per_large> Hinweise ausgeben, um das Ritual zu vollziehen. Wenn das Ritual vollzogen wurde, entferne das Agendadeck und das Szenendeck aus dem Spiel, bringe die beiseitegelegten Agenda- und Szenenkarten „Dunkle Materie“ und „Tassildas Erwachen“ ins Spiel, und der beiseitegelegte Gegner Tassilda erscheint auf Sol.\nDie Kosten für das Ritual werden für jeden der folgenden Einträge im Kampagnenlogbuch um 2<per_large> Hinweise gesenkt:\n<bullet> <i>Die Ermittler haben das Urchaos gesehen.</i>\n<bullet> <i>Die Ermittler haben das unterbewusste Pandämonium gesehen.</i>\n<bullet> <i>Die Ermittler haben die Verkörperung des Wahnsinns gesehen.</i>\n<i>(Warnung: Die Prinzessin direkt herauszufordern ist nicht leicht und könnte das Sonnensystem zu einem noch schlimmeren Schicksal verdammen.)</i>\n<hr>\n <b>Ansonsten:</b>\n<blockquote>Leider liefert das Studium der Sonne keine neuen Erkenntnisse oder Ideen dafür, wie die Supernova aufgehalten werden kann. Du musst der Menschheit bei der Flucht helfen, bevor es zu spät ist.</blockquote>\nDu erhältst 1<per_large> Hinweise aus dem Markervorrat.\nEntferne diese Karte aus dem Spiel."
+                "text": "<b>Überprüfe das Kampagnenlogbuch. Falls <i>die Ermittler von der Abschwörung des Throns wissen</i>:</b>\n::: blockquote\nNach Monaten der Suche hast du endlich den Ort des Rituals gefunden – es ist die Sonne selbst. Wenn du dem ganzen Sonnensystem die Chance geben möchtest, noch ein paar Jahrtausende zu gedeihen, bevor es verlassen werden muss, musst du dieses Ritual vollziehen.\n:::\nHänge diese Karte an Sol an.\n<obj> Nur Ermittler an verbundenen Orten können als Gruppe 9<per_large> Hinweise ausgeben, um das Ritual zu vollziehen. Wenn das Ritual vollzogen wurde, entferne das Agendadeck und das Szenendeck aus dem Spiel, bringe die beiseitegelegten Agenda- und Szenenkarten „Dunkle Materie“ und „Tassildas Erwachen“ ins Spiel, und der beiseitegelegte Gegner Tassilda erscheint auf Sol.\nDie Kosten für das Ritual werden für jeden der folgenden Einträge im Kampagnenlogbuch um 2<per_large> Hinweise gesenkt:\n<bullet> <i>Die Ermittler haben das Urchaos gesehen.</i>\n<bullet> <i>Die Ermittler haben das unterbewusste Pandämonium gesehen.</i>\n<bullet> <i>Die Ermittler haben die Verkörperung des Wahnsinns gesehen.</i>\n<i>(Warnung: Die Prinzessin direkt herauszufordern ist nicht leicht und könnte das Sonnensystem zu einem noch schlimmeren Schicksal verdammen.)</i>\n::: hr\n <b>Ansonsten:</b>\n::: blockquote\nLeider liefert das Studium der Sonne keine neuen Erkenntnisse oder Ideen dafür, wie die Supernova aufgehalten werden kann. Du musst der Menschheit bei der Flucht helfen, bevor es zu spät ist.\n:::\nDu erhältst 1<per_large> Hinweise aus dem Markervorrat.\nEntferne diese Karte aus dem Spiel."
             },
             "back": {
                 "text": "\n\n\n\n"
@@ -1350,7 +1351,7 @@
             "name": "Der Quantenstrudel",
             "front": {
                 "name": "<name>",
-                "flavor_text": "<center>„Ich denke, man kann sicher sagen, dass <br>niemand die Quantenmechanik <center>verstanden hat.“</center> \n</center><right>-Richard Feynman\n</right>",
+                "flavor_text": "::: center\n„Ich denke, man kann sicher sagen, dass <br>niemand die Quantenmechanik verstanden hat.“ \n:::\n::: right\n-Richard Feynman\n:::",
                 "text": "<act>: <b>Scannen.</b> Durchsuche das Scan-Deck nach der obersten Karte, die das Symbol deines Ortes besitzt, und ziehe sie. Falls du dabei einen Ort ziehst, bringe ihn ins Spiel und bewege dich dorthin. Mische das Scan-Deck.\n"
             },
             "back": {
@@ -1378,7 +1379,7 @@
             },
             "back": {
                 "name": "Fremdartige Kammer",
-                "flavor_text": "<valign>Ein Raum mit hoher Decke, dessen Wände mit dunklen Gittern bedeckt sind. Ein gespenstisches Licht durchsiebt die staubige Luft und taucht die Atmosphäre in ein Blutrot.",
+                "flavor_text": "::: valign center\nEin Raum mit hoher Decke, dessen Wände mit dunklen Gittern bedeckt sind. Ein gespenstisches Licht durchsiebt die staubige Luft und taucht die Atmosphäre in ein Blutrot.",
                 "text": ""
             }
         },
@@ -1396,7 +1397,7 @@
             "name": "Der Bergarbeiter",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Als du den Kommunikator mit dem Gehirnzylinder verbindest, hörst du nur einen Schrei: „Aaaahhh! Ich falle! Ich falle!“ Vielleicht war die Entkörperung zu viel für diesen zerbrechlichen menschlichen Verstand.</blockquote>\n<hr>\n<b>Falls sich Im Weltall treibend im Siegpunktestapel befindet:</b>\n<blockquote>Du überzeugst den Bergarbeiter behutsam davon, dass er nicht mehr durch das Weltall treibt – er kann endlich ruhen. Er wirkt tatsächlich erleichtert und seufzt. Als du ihn nach den Kultisten fragst, die ihn entführt haben, erzählt er dir alles, woran er sich erinnert.</blockquote>\nFüge diese Karte dem Siegpunktestapel hinzu. \n<hr>\n<b>Ansonsten:</b>\n<blockquote>Du versuchst, ihn zu beruhigen und nach den Kultisten zu befragen, aber er hört nicht auf zu schreien.</blockquote>\nNimm 1 Horror. Mische diese Karte in das Scan-Deck zurück.",
+                "text": "::: blockquote\nAls du den Kommunikator mit dem Gehirnzylinder verbindest, hörst du nur einen Schrei: „Aaaahhh! Ich falle! Ich falle!“ Vielleicht war die Entkörperung zu viel für diesen zerbrechlichen menschlichen Verstand.\n:::\n::: hr\n<b>Falls sich Im Weltall treibend im Siegpunktestapel befindet:</b>\n::: blockquote\nDu überzeugst den Bergarbeiter behutsam davon, dass er nicht mehr durch das Weltall treibt – er kann endlich ruhen. Er wirkt tatsächlich erleichtert und seufzt. Als du ihn nach den Kultisten fragst, die ihn entführt haben, erzählt er dir alles, woran er sich erinnert.\n:::\nFüge diese Karte dem Siegpunktestapel hinzu. \n::: hr\n<b>Ansonsten:</b>\n::: blockquote\nDu versuchst, ihn zu beruhigen und nach den Kultisten zu befragen, aber er hört nicht auf zu schreien.\n:::\nNimm 1 Horror. Mische diese Karte in das Scan-Deck zurück.",
                 "victory": "Sieg 1."
             }
         },
@@ -1404,7 +1405,7 @@
             "name": "Beweis (Doktor Feng)",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Als du endlich auf die Videoüberwachungsbänder der Krankenstation zugreifen kannst, wirst du Zeuge der üblen Ereignisse, die zu der Quarantäne geführt haben. Doktor Feng hat einen Techniker behandelt, der sich mit einer unbekannten Augenkrankheit infiziert hatte. Er war der erste, dem auffiel, dass sich die Infektion auch auf einige der Werkzeuge ausbreitete, mit denen er den armen Techniker untersuchte. Damit war klar, dass das, was auch immer das Schiff befallen hatte, sich auch auf die elektronische Ausrüstung auswirkte. Glücklicherweise zeigt das Video auch, dass der Doktor während der Untersuchung Schutzkleidung trug und sich seitdem in einer kleinen Abstellkammer versteckt.</blockquote>\nDoktor Feng ist keine Nachbildung.\nBringe diese Karte neben dem Szenendeck ins Spiel.\n<hr>\n<for> Nachdem du die Storyvorteilskarte Doktor Feng vom Scan-Deck gezogen hast: Ziehe die oberste Karte des Begegnungsdecks."
+                "text": "::: blockquote\nAls du endlich auf die Videoüberwachungsbänder der Krankenstation zugreifen kannst, wirst du Zeuge der üblen Ereignisse, die zu der Quarantäne geführt haben. Doktor Feng hat einen Techniker behandelt, der sich mit einer unbekannten Augenkrankheit infiziert hatte. Er war der erste, dem auffiel, dass sich die Infektion auch auf einige der Werkzeuge ausbreitete, mit denen er den armen Techniker untersuchte. Damit war klar, dass das, was auch immer das Schiff befallen hatte, sich auch auf die elektronische Ausrüstung auswirkte. Glücklicherweise zeigt das Video auch, dass der Doktor während der Untersuchung Schutzkleidung trug und sich seitdem in einer kleinen Abstellkammer versteckt.\n:::\nDoktor Feng ist keine Nachbildung.\nBringe diese Karte neben dem Szenendeck ins Spiel.\n::: hr\n<for> Nachdem du die Storyvorteilskarte Doktor Feng vom Scan-Deck gezogen hast: Ziehe die oberste Karte des Begegnungsdecks."
             },
             "back": {
                 "text": "\n\n\n\n"
@@ -1428,7 +1429,7 @@
                 "traits": "Kolonie. Mars."
             },
             "back": {
-                "flavor_text": "<valign>Viele sind auf Schiffen der Arche-Klasse auf den Mars geflohen, als die Großen Alten die Erde zerstörten. Heute leben die meisten überlebenden Menschen hier.",
+                "flavor_text": "::: valign center\nViele sind auf Schiffen der Arche-Klasse auf den Mars geflohen, als die Großen Alten die Erde zerstörten. Heute leben die meisten überlebenden Menschen hier.",
                 "subtitle": "Ein Hoffnungsschimmer",
                 "text": ""
             }
@@ -1437,7 +1438,7 @@
             "name": "Was ist das hier für ein Schiff?",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Nahe dem Heck des Schiffs findest du eine große Konstruktion aus menschlichen Knochen und Schädeln. Auf dieser Konstruktion steht eine Wachsfigur mit weiblichem Körperbau und einem gelben Kleid. Die Figur selbst muss über hundert Jahre alt sein. Das wirkt alles so unwirklich und traurig. Vor diesem seltsamen Altar liegt eine Schriftrolle, auf die jemand den ersten Entwurf für ein neues Gebet an „Tassilda, die Kronprinzessin von Carcosa“ geschrieben hat. Du bist dir sicher, dass du diesen Namen schon mal gehört hast, weißt aber nicht, wo.</blockquote>\nJeder Ermittler an deinem Ort notiert einen Zählstrich bei seinen „Erinnerungen“.\nDu musst entweder (wähle eins):\n<bullet> Platziere 1 Verderben auf die aktuelle Agenda und füge diese Karte dem Siegpunktestapel hinzu. Durch diesen Effekt kann die aktuelle Agenda vorrücken.\n<bullet> Entferne diese Karte aus dem Spiel.",
+                "text": "::: blockquote\nNahe dem Heck des Schiffs findest du eine große Konstruktion aus menschlichen Knochen und Schädeln. Auf dieser Konstruktion steht eine Wachsfigur mit weiblichem Körperbau und einem gelben Kleid. Die Figur selbst muss über hundert Jahre alt sein. Das wirkt alles so unwirklich und traurig. Vor diesem seltsamen Altar liegt eine Schriftrolle, auf die jemand den ersten Entwurf für ein neues Gebet an „Tassilda, die Kronprinzessin von Carcosa“ geschrieben hat. Du bist dir sicher, dass du diesen Namen schon mal gehört hast, weißt aber nicht, wo.\n:::\nJeder Ermittler an deinem Ort notiert einen Zählstrich bei seinen „Erinnerungen“.\nDu musst entweder (wähle eins):\n<bullet> Platziere 1 Verderben auf die aktuelle Agenda und füge diese Karte dem Siegpunktestapel hinzu. Durch diesen Effekt kann die aktuelle Agenda vorrücken.\n<bullet> Entferne diese Karte aus dem Spiel.",
                 "victory": "Sieg 2."
             },
             "back": {
@@ -1453,7 +1454,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Mit dem Ionenantrieb sind Reisen innerhalb des Sonnensystems relativ sicher möglich. Der Reaktor produziert genug Energie, um alle Systeme eines Raumschiffs der Kepler-Klasse zu versorgen, neigt aber auch zu Überhitzung.",
+                "flavor_text": "::: valign center\nMit dem Ionenantrieb sind Reisen innerhalb des Sonnensystems relativ sicher möglich. Der Reaktor produziert genug Energie, um alle Systeme eines Raumschiffs der Kepler-Klasse zu versorgen, neigt aber auch zu Überhitzung.",
                 "text": ""
             }
         },
@@ -1463,7 +1464,7 @@
                 "name": "<name>",
                 "cost": "---",
                 "flavor_text": "",
-                "text": "<rev> Du darfst diese Karte unter der Kontrolle eines beliebigen Ermittlers ins Spiel bringen.\n<act><act> Falls du dich an einem <t>Zugangspunkt</t>-Ort befindest: Bewege dich an einen anderen <t>Zugangspunkt</t>-Ort. <b>Scannen.</b> Durchsuche das Scan-Deck nach der obersten Karte, die das unten stehende Symbol besitzt, und ziehe sie. Mische das Scan-Deck.\n\n<center><size 120><image src=\".\\images\\xx\\svg\\connection_star.svg\"></size>",
+                "text": "<rev> Du darfst diese Karte unter der Kontrolle eines beliebigen Ermittlers ins Spiel bringen.\n<act><act> Falls du dich an einem <t>Zugangspunkt</t>-Ort befindest: Bewege dich an einen anderen <t>Zugangspunkt</t>-Ort. <b>Scannen.</b> Durchsuche das Scan-Deck nach der obersten Karte, die das unten stehende Symbol besitzt, und ziehe sie. Mische das Scan-Deck.\n\n::: center\n<size 120><image src=\".\\images\\xx\\svg\\connection_star.svg\"></size>",
                 "traits": "Gegenstand. Rüstung."
             }
         },
@@ -1495,7 +1496,7 @@
             },
             "back": {
                 "name": "Wo alles verloren ist",
-                "text": "<blockquote>Verborgen in einem Fach des verlassenen Shuttles liegt eine beidseitig beschriftete Karte des Asteroiden, die von den Kultisten während ihrer Erkundungen angefertigt wurde. Auf die eine Seite der Karte wurde ein weitläufiges Netz aus Höhlen und Tunneln gezeichnet, das sich durch das ganze Bruchstück zieht. Als du die Karte umdrehst, siehst du auf ihrer Rückseite etwas ganz anderes – einen großen Palast, der anstelle der Tunnel prunkvolle Flure besitzt, und majestätische Kammern, wo vorher unterirdische Höhlen waren. Scheinbar gibt es dünne Stellen im Schleier der Realität, durch die die Entdecker zeitweise in die Paralleldimension Carcosa reisen konnten.</blockquote>\n\n<b>Überprüfe das Kampagnenlogbuch. Falls <i>du die Aufführung von Carcosas Erbin angesehen hast</i>:</b>\n<blockquote>Die Palasträume, die auf der Karte eingezeichnet sind… es sind dieselben, die auch im virtuellen Theaterstück vorkamen. Du nimmst die Karte mit und machst dich auf den Weg zum Höhleneingang – dem Eingang ins Reich Carcosa.</blockquote>\nJeder Ermittler erhält 1 Hinweis aus dem Markervorrat.\nBringe alle beiseitegelegten Orte mit der <t>Höhle</t>-Seite nach oben ins Spiel.<br><hr> \n<b>Ansonsten:</b>\n<blockquote>Die Untersuchung der Karte weckt keine Erinnerungen in dir. Du nimmst die Karte mit und beginnst, die Höhlen zu durchsuchen – irgendwo hier muss der Eingang ins Reich Carcosa sein.</blockquote>\nBringe alle beiseitegelegten Orte mit der <i><b>Höhle</b></i>-Seite nach oben ins Spiel.\nDer beiseitegelegte Gegner Bestie von Aldebaran erscheint in der Zyklopischen Höhle."
+                "text": "::: blockquote\nVerborgen in einem Fach des verlassenen Shuttles liegt eine beidseitig beschriftete Karte des Asteroiden, die von den Kultisten während ihrer Erkundungen angefertigt wurde. Auf die eine Seite der Karte wurde ein weitläufiges Netz aus Höhlen und Tunneln gezeichnet, das sich durch das ganze Bruchstück zieht. Als du die Karte umdrehst, siehst du auf ihrer Rückseite etwas ganz anderes – einen großen Palast, der anstelle der Tunnel prunkvolle Flure besitzt, und majestätische Kammern, wo vorher unterirdische Höhlen waren. Scheinbar gibt es dünne Stellen im Schleier der Realität, durch die die Entdecker zeitweise in die Paralleldimension Carcosa reisen konnten.\n:::\n\n<b>Überprüfe das Kampagnenlogbuch. Falls <i>du die Aufführung von Carcosas Erbin angesehen hast</i>:</b>\n::: blockquote\nDie Palasträume, die auf der Karte eingezeichnet sind… es sind dieselben, die auch im virtuellen Theaterstück vorkamen. Du nimmst die Karte mit und machst dich auf den Weg zum Höhleneingang – dem Eingang ins Reich Carcosa.\n:::\nJeder Ermittler erhält 1 Hinweis aus dem Markervorrat.\nBringe alle beiseitegelegten Orte mit der <t>Höhle</t>-Seite nach oben ins Spiel.<br>\n::: hr\n<b>Ansonsten:</b>\n::: blockquote\nDie Untersuchung der Karte weckt keine Erinnerungen in dir. Du nimmst die Karte mit und beginnst, die Höhlen zu durchsuchen – irgendwo hier muss der Eingang ins Reich Carcosa sein.\n:::\nBringe alle beiseitegelegten Orte mit der <i><b>Höhle</b></i>-Seite nach oben ins Spiel.\nDer beiseitegelegte Gegner Bestie von Aldebaran erscheint in der Zyklopischen Höhle."
             }
         },
         "4c7386bc-6147-45d3-a682-4ce775956f67": {
@@ -1508,7 +1509,7 @@
             "back": {
                 "name": "<font \"./fonts/Bonechiller.ttf\">NACHTANGST",
                 "flavor_text": "Ein Kichern hallt durch die virtuellen Traumlande. Du hörst, wie Schritte irgendwo in deiner Nähe immer lauter werden. Ein albtraumhafter Teufel kriecht aus den Schatten. Er ist über zwei Meter groß, und mit seinem weiß geschminkten Gesicht, den rot umrandeten Augen und den unnatürlich gelben Locken wirkt das Ding fast wie ein Clown. Aber kein echter Clown würde jemals dieses zerfetzte, schimmlige, gelb-schwarze Kostüm tragen. Kein Clown strahlt mit seinem Blick diese wahnwitzige Gefahr aus. Sein Grinsen ist unnatürlich breit. Auf seinem Kopf trägt es einen ärztlichen Rundspiegel, und um seinen Hals hängt ein Stethoskop. Es hebt die Hand, und jeder Finger endet in einer altmodischen Injektionsspritze. Es ist der schlimmste Albtraum jedes Kindes, und du weiß sofort, fast instinktiv, was dieses Wesen sein muss. Es ist der Butzemann.",
-                "text": "Falls Szene 1 aktiv ist, erscheint der beiseitegelegte Gegner Der Butzemann erschöpft auf dem Schulhof.\nFalls Szene 2 aktiv ist, erscheint der beiseitegelegte Gegner Der Butzemann erschöpft in der Eingangshalle.\nMische danach in jedem Fall alle übrigen Karten aus dem Begegnungsset <i>Der Butzemann</i> zusammen mit dem Begegnungs-Ablagestapel in das Begegnungsdeck. Dieses Begegnungsset kann an folgendem Symbol erkannt werden:\n\n<center><size 120><image src=\".\\images\\The Boogeyman.png\"></size>"
+                "text": "Falls Szene 1 aktiv ist, erscheint der beiseitegelegte Gegner Der Butzemann erschöpft auf dem Schulhof.\nFalls Szene 2 aktiv ist, erscheint der beiseitegelegte Gegner Der Butzemann erschöpft in der Eingangshalle.\nMische danach in jedem Fall alle übrigen Karten aus dem Begegnungsset <i>Der Butzemann</i> zusammen mit dem Begegnungs-Ablagestapel in das Begegnungsdeck. Dieses Begegnungsset kann an folgendem Symbol erkannt werden:\n\n::: center\n<size 120><image src=\".\\images\\The Boogeyman.png\"></size>"
             }
         },
         "4c79239f-a65d-4058-aecd-11dc02657bae": {
@@ -1529,7 +1530,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Du bekommst keine Antworten, als du um Unterstützung bittest – du hörst nur dein Echo, das dich verspottet.",
+                "flavor_text": "::: valign center\nDu bekommst keine Antworten, als du um Unterstützung bittest – du hörst nur dein Echo, das dich verspottet.",
                 "text": ""
             }
         },
@@ -1537,7 +1538,7 @@
             "name": "Der Blick in die Unendlichkeit",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Du findest ein Objekt, das aus mehreren makellos glänzenden Sechsecken besteht. Es ist ein altes Teleskop, mit dem die Grenzen des bekannten Universums beobachtet wurden.\n„Das James Webb-Weltraumteleskop (JWST) ist ein Weltraumteleskop, das hauptsächlich für die Infrarotastronomie entwickelt wurde. Es ist das größte optische Teleskop im Weltraum, und seine hohe Infrarotauflösung und Empfindlichkeit machen es möglich, Objekte zu sehen, die zu alt, zu weit entfernt oder zu blass für das Hubble-Weltraumteleskop sind. Dadurch ermöglicht es eine große Bandbreite an Untersuchungen auf den Gebieten der Astronomie und Kosmologie, wie z.B. die Beobachtung der ersten Sterne und der Entstehung der ersten Galaxien, und die genaue Beschreibung der Atmosphären potenziell bewohnbarer Exoplaneten.“\n<right>-Maja, Informationsarchiv</blockquote>\n\n<left>Falls ein Ermittler an deinem Ort eine <t>Wissenschaft</t>-<br>Karte im Spiel kontrolliert oder besitzt, hänge <name> an einen beliebigen Ort an. Entferne diese Karte ansonsten aus dem Spiel. Ermittler dürfen den Ort mit dieser Verstärkung behandeln, als ob sein aufgedrucktes Textfeld leer wäre."
+                "text": "::: blockquote\nDu findest ein Objekt, das aus mehreren makellos glänzenden Sechsecken besteht. Es ist ein altes Teleskop, mit dem die Grenzen des bekannten Universums beobachtet wurden.\n„Das James Webb-Weltraumteleskop (JWST) ist ein Weltraumteleskop, das hauptsächlich für die Infrarotastronomie entwickelt wurde. Es ist das größte optische Teleskop im Weltraum, und seine hohe Infrarotauflösung und Empfindlichkeit machen es möglich, Objekte zu sehen, die zu alt, zu weit entfernt oder zu blass für das Hubble-Weltraumteleskop sind. Dadurch ermöglicht es eine große Bandbreite an Untersuchungen auf den Gebieten der Astronomie und Kosmologie, wie z.B. die Beobachtung der ersten Sterne und der Entstehung der ersten Galaxien, und die genaue Beschreibung der Atmosphären potenziell bewohnbarer Exoplaneten.“\n::: right\n-Maja, Informationsarchiv\n:::\n:::\n::: right\n\n::: left\nFalls ein Ermittler an deinem Ort eine <t>Wissenschaft</t>-<br>Karte im Spiel kontrolliert oder besitzt, hänge <name> an einen beliebigen Ort an. Entferne diese Karte ansonsten aus dem Spiel. Ermittler dürfen den Ort mit dieser Verstärkung behandeln, als ob sein aufgedrucktes Textfeld leer wäre."
             },
             "back": {
                 "illustration": "./images/scanningBack.png"
@@ -1553,7 +1554,7 @@
             },
             "back": {
                 "name": "Asteroidengürtel",
-                "flavor_text": "<valign>Der Vereinte Kolonienbund bewohnt den Asteroidengürtel zwischen Mars und Jupiter. Hier wurde die Tatterdemalion gebaut, bevor sie von den Kultisten übernommen wurde.",
+                "flavor_text": "::: valign center\nDer Vereinte Kolonienbund bewohnt den Asteroidengürtel zwischen Mars und Jupiter. Hier wurde die Tatterdemalion gebaut, bevor sie von den Kultisten übernommen wurde.",
                 "subtitle": "Eine Wohltat für schmerzende Augen",
                 "text": "",
                 "traits": "Asteroidengürtel."
@@ -1564,7 +1565,7 @@
             "front": {
                 "name": "<name>",
                 "flavor_text": "Du musst eine Möglichkeit finden, die Kälteschlaf-<br>kapseln so umzuprogrammieren, dass sie sich mit 2C-OES187s virtueller Traumwelt verbinden und du die kybernetische KI beruhigen kannst.",
-                "text": "<obj> Nachdem ein Ermittler im Kälteschlafquartier einen Scan nach dem unten stehenden Symbol durchgeführt hat, darfst du vorrücken (egal, ob der Scan erfolgreich war oder nicht).\n\n<center><size 120><image src=\".\\images\\xx\\svg\\connection_clover.svg\"></size>\n\n<left><i>(Tipp: Vergiss nicht, vorher so viele Erinnerungen wie möglich zu sammeln.)</i>"
+                "text": "<obj> Nachdem ein Ermittler im Kälteschlafquartier einen Scan nach dem unten stehenden Symbol durchgeführt hat, darfst du vorrücken (egal, ob der Scan erfolgreich war oder nicht).\n\n::: center\n<size 120><image src=\".\\images\\xx\\svg\\connection_clover.svg\"></size>\n\n::: left\n<i>(Tipp: Vergiss nicht, vorher so viele Erinnerungen wie möglich zu sammeln.)</i>"
             },
             "back": {
                 "name": " Durch die Tore der virtuellen Traumlande",
@@ -1589,7 +1590,7 @@
             "name": "Angriff aus dem All",
             "front": {
                 "name": "<name>",
-                "flavor_text": "„Aus der unvorstellbaren Schwärze flatterte rhythmisch eine Horde zahmer, abgerichteter, Schwingen schlagender Mischwesen heran. Sie waren weder Krähen, noch Bussarde, noch Insekten, sondern etwas, das ich mir weder in Erinnerung rufen kann, noch darf.“\n<right>-H.P. Lovecraft, Das Fest</i> </right>  ",
+                "flavor_text": "„Aus der unvorstellbaren Schwärze flatterte rhythmisch eine Horde zahmer, abgerichteter, Schwingen schlagender Mischwesen heran. Sie waren weder Krähen, noch Bussarde, noch Insekten, sondern etwas, das ich mir weder in Erinnerung rufen kann, noch darf.“\n-H.P. Lovecraft, Das Fest</i>   ",
                 "text": "<rev> Lege eine <agi>-Probe (6) ab. Für jeden Punkt, um den die Probe misslingt, lege die oberste Karte des Begegnungsdecks ab. Ziehe jede Gegnerkarte, die durch diesen Effekt abgelegt wurde.",
                 "traits": "Pakt."
             }
@@ -1671,7 +1672,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Die Tatterdemalion ist groß, klobig und langsam. Ihre Navigation und die meisten internen Systeme werden vom kybernetischen Supercomputer 2C-OES187 kontrolliert.",
+                "flavor_text": "::: valign center\nDie Tatterdemalion ist groß, klobig und langsam. Ihre Navigation und die meisten internen Systeme werden vom kybernetischen Supercomputer 2C-OES187 kontrolliert.",
                 "text": "",
                 "traits": "Raumschiff."
             }
@@ -1702,7 +1703,7 @@
             "name": "Verborgene Signale",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Die Oberfläche der Erde ist nur noch ein zerstörtes Ödland voller abscheulicher Wesen und unaussprechlicher Schöpfungen. Dein Sensor empfängt jedoch ein leises Hoffnungsflüstern aus den Trümmern.\nWährend der vielen Jahre des Wohlstands, die die Menschheit vor dem Erscheinen der Großen Alten durchlebte, haben die Menschen zusammengearbeitet und gemeinsam mehrere unterirdische Labore gebaut, um die Wahrheiten des Universums zu ergründen. Was sind Neutrinos? Können wir die ungreifbare Dunkle Materie finden? Was sind die grundlegenden Kräfte, die das Universum zusammenhalten?\nDiese gemeinsamen Forschungsprojekte führten zu neuen Entdeckungen und haben das Wissen der ganzen Menschheit erweitert. Trotz der Schrecken, die über ihnen lauern, senden die Labore dieses Wissen immer noch ins All.</blockquote>\nJeder Ermittler erhält für jede <t>Wissenschaft</t>-Karte im Spiel, die er kontrolliert oder besitzt, 1 Hinweis aus dem Markervorrat. (Max. 2 Hinweise für jeden Ermittler.)\nEntferne <name> aus dem Spiel."
+                "text": "::: blockquote\nDie Oberfläche der Erde ist nur noch ein zerstörtes Ödland voller abscheulicher Wesen und unaussprechlicher Schöpfungen. Dein Sensor empfängt jedoch ein leises Hoffnungsflüstern aus den Trümmern.\nWährend der vielen Jahre des Wohlstands, die die Menschheit vor dem Erscheinen der Großen Alten durchlebte, haben die Menschen zusammengearbeitet und gemeinsam mehrere unterirdische Labore gebaut, um die Wahrheiten des Universums zu ergründen. Was sind Neutrinos? Können wir die ungreifbare Dunkle Materie finden? Was sind die grundlegenden Kräfte, die das Universum zusammenhalten?\nDiese gemeinsamen Forschungsprojekte führten zu neuen Entdeckungen und haben das Wissen der ganzen Menschheit erweitert. Trotz der Schrecken, die über ihnen lauern, senden die Labore dieses Wissen immer noch ins All.\n:::\nJeder Ermittler erhält für jede <t>Wissenschaft</t>-Karte im Spiel, die er kontrolliert oder besitzt, 1 Hinweis aus dem Markervorrat. (Max. 2 Hinweise für jeden Ermittler.)\nEntferne <name> aus dem Spiel."
             },
             "back": {
                 "illustration": "./images/scanningBack.png"
@@ -1728,7 +1729,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Rettungskapseln sind ein unentbehrlicher Teil jedes Raumschiffs. Obwohl die Chancen, eine durchs endlose All treibende Kapsel zu finden, praktisch gleich Null sind, bieten sie den Reisenden trotzdem Seelenruhe und Hoffnung.",
+                "flavor_text": "::: valign center\nRettungskapseln sind ein unentbehrlicher Teil jedes Raumschiffs. Obwohl die Chancen, eine durchs endlose All treibende Kapsel zu finden, praktisch gleich Null sind, bieten sie den Reisenden trotzdem Seelenruhe und Hoffnung.",
                 "text": "",
                 "traits": "Tatterdemalion. Zugangspunkt."
             }
@@ -1849,8 +1850,8 @@
             "name": "Notfall-Prozedur",
             "front": {
                 "name": "<name>",
-                "flavor_text": "Du versuchst noch, die Situation, in der du dich befindest, ganz zu verstehen, als ein dröhnender Alarm deine Gedanken unterbricht:\n<font \"./fonts/AgencyFB Bold Italic.ttf\"><center>WARNUNG.\nANTRIEBSSTABILITÄT BEI 7%.\nENERGIEVERSORGUNG SCHWER BESCHÄDIGT.\nSOFORTIGE MAßNAHMEN ERFORDERLICH.</i>",
-                "text": "<left>Du kannst nicht aufgeben.\n<i>(Achtung: Wenn diese Agenda vorrückt, explodiert das Schiff und alle an Bord sterben.)</i>"
+                "flavor_text": "Du versuchst noch, die Situation, in der du dich befindest, ganz zu verstehen, als ein dröhnender Alarm deine Gedanken unterbricht:\n::: center\n<font \"./fonts/AgencyFB Bold Italic.ttf\">WARNUNG.\nANTRIEBSSTABILITÄT BEI 7%.\nENERGIEVERSORGUNG SCHWER BESCHÄDIGT.\nSOFORTIGE MAßNAHMEN ERFORDERLICH.</i>",
+                "text": "::: left\nDu kannst nicht aufgeben.\n<i>(Achtung: Wenn diese Agenda vorrückt, explodiert das Schiff und alle an Bord sterben.)</i>"
             },
             "back": {
                 "name": "Reaktor-Überladung",
@@ -1861,7 +1862,7 @@
             "name": "Wer bin ich?",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Jetzt, da die Energieversorgung des Schiffs wiederhergestellt ist und die unmittelbare Gefahr abgewendet wurde, kannst du die Protokolle der Kälteschlafkapsel, in der du eingefroren warst, genauer untersuchen. In der Datenbank findest du Namen und Daten, von denen du noch nie gehört hast, von denen du aber instinktiv weißt, dass sie zu deiner wahren Geschichte gehören. Laut der Kontrolltafel warst du ein Bürger des Vereinten Kolonienbundes und wurdest im Jahr 2127 in einer Stadt namens New Brooklyn geboren. Weitere Details deuten darauf hin, dass die KI des Schiffs mehrere der schlafenden Besatzungs-<br>mitglieder in eine Simulation eingebunden hat. Du versuchst, noch mehr herauszufinden, aber der Computer schaltet deine Kontrolltafel aus, als er merkt, was du vorhast.</blockquote>\nJeder Ermittler an deinem Ort notiert einen Zählstrich bei seinen „Erinnerungen“.\nDu darfst die obersten 6 Karten deines Decks nach einer Karte durchsuchen und sie ziehen. Mische dein Deck. Füge diese Karte dem Siegpunkte-<br>stapel hinzu.",
+                "text": "::: blockquote\nJetzt, da die Energieversorgung des Schiffs wiederhergestellt ist und die unmittelbare Gefahr abgewendet wurde, kannst du die Protokolle der Kälteschlafkapsel, in der du eingefroren warst, genauer untersuchen. In der Datenbank findest du Namen und Daten, von denen du noch nie gehört hast, von denen du aber instinktiv weißt, dass sie zu deiner wahren Geschichte gehören. Laut der Kontrolltafel warst du ein Bürger des Vereinten Kolonienbundes und wurdest im Jahr 2127 in einer Stadt namens New Brooklyn geboren. Weitere Details deuten darauf hin, dass die KI des Schiffs mehrere der schlafenden Besatzungs-<br>mitglieder in eine Simulation eingebunden hat. Du versuchst, noch mehr herauszufinden, aber der Computer schaltet deine Kontrolltafel aus, als er merkt, was du vorhast.\n:::\nJeder Ermittler an deinem Ort notiert einen Zählstrich bei seinen „Erinnerungen“.\nDu darfst die obersten 6 Karten deines Decks nach einer Karte durchsuchen und sie ziehen. Mische dein Deck. Füge diese Karte dem Siegpunkte-<br>stapel hinzu.",
                 "victory": "Sieg 1."
             },
             "back": {
@@ -1900,7 +1901,7 @@
             "front": {
                 "name": "<name>",
                 "flavor_text": "Wenn deine grobe Übersetzung der außerirdischen Beschriftung richtig ist, ist dieses Gehirn „unbrauchbar“. Du fragst dich, was damit gemeint ist.",
-                "text": "\n<center><size 120><image src=\".\\images\\xx\\svg\\connection_double_slash.svg\"></size>",
+                "text": "\n::: center\n<size 120><image src=\".\\images\\xx\\svg\\connection_double_slash.svg\"></size>",
                 "traits": "Gehirn."
             }
         },
@@ -1914,7 +1915,7 @@
             },
             "back": {
                 "name": "Personalzugang",
-                "flavor_text": "<valign>Eine verzierte Holztür führt in einen der vorderen Bereiche des Theaters. ",
+                "flavor_text": "::: valign center\nEine verzierte Holztür führt in einen der vorderen Bereiche des Theaters. ",
                 "traits": "Privat."
             }
         },
@@ -1938,7 +1939,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Ein selbsterhaltendes Ökosystem, das auf ewig genug Nahrungsmittel produzieren kann.",
+                "flavor_text": "::: valign center\nEin selbsterhaltendes Ökosystem, das auf ewig genug Nahrungsmittel produzieren kann.",
                 "text": ""
             }
         },
@@ -1954,7 +1955,7 @@
             "name": "Seltsam ist die Nacht",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Du legst den Raumanzug an, verlässt die unter Luftdruck stehende Atmosphäre des Schiffs und kletterst auf die Außenseite. Von außen wirkt die Tatterdemalion viel größer – du kannst den Zugangspunkt auf der anderen Seite kaum erkennen. Du wirst einige Zeit brauchen, um das Schiff zu überqueren. Während du vorwärtsgleitest, fängt ein Funkeln über dir deinen Blick. Grün-gelbe Feuerwellen schwimmen auf der Leinwand des Weltraums. Sie tanzen am Himmel und verbinden sich zu einem Muster – Ringe aus konzentrischen Halbkreisen mit seltsamen Runen dazwischen, und in der Mitte zwei geschwungene Linien. Du hast dieses Symbol schon mal gesehen, während der Aufführung von Der König in Gelb. Aber nicht im Ward-Theater, sondern bei einer Amateurtheaterauf-<br>führung in den engen, technischen Räumen der Tatter-<br>demalion. Nachdem die seltsamen Lichter verblasst sind, stellst du fest, dass du deine Sicherungsleine losgelassen hast und nun langsam ins All treibst. Mit einem kurzen Stoß aus dem Reaktionskontrollsystem deines Anzugs kannst du das Schiff wieder erreichen und kletterst mit festerem Griff eilig in die nächste Luftschleuse.</blockquote>\nNotiere zwei Zählstriche bei deinen „Erinnerungen“. Füge diese Karte dem Siegpunktestapel hinzu.\n",
+                "text": "::: blockquote\nDu legst den Raumanzug an, verlässt die unter Luftdruck stehende Atmosphäre des Schiffs und kletterst auf die Außenseite. Von außen wirkt die Tatterdemalion viel größer – du kannst den Zugangspunkt auf der anderen Seite kaum erkennen. Du wirst einige Zeit brauchen, um das Schiff zu überqueren. Während du vorwärtsgleitest, fängt ein Funkeln über dir deinen Blick. Grün-gelbe Feuerwellen schwimmen auf der Leinwand des Weltraums. Sie tanzen am Himmel und verbinden sich zu einem Muster – Ringe aus konzentrischen Halbkreisen mit seltsamen Runen dazwischen, und in der Mitte zwei geschwungene Linien. Du hast dieses Symbol schon mal gesehen, während der Aufführung von Der König in Gelb. Aber nicht im Ward-Theater, sondern bei einer Amateurtheaterauf-<br>führung in den engen, technischen Räumen der Tatter-<br>demalion. Nachdem die seltsamen Lichter verblasst sind, stellst du fest, dass du deine Sicherungsleine losgelassen hast und nun langsam ins All treibst. Mit einem kurzen Stoß aus dem Reaktionskontrollsystem deines Anzugs kannst du das Schiff wieder erreichen und kletterst mit festerem Griff eilig in die nächste Luftschleuse.\n:::\nNotiere zwei Zählstriche bei deinen „Erinnerungen“. Füge diese Karte dem Siegpunktestapel hinzu.\n",
                 "victory": "Sieg 1."
             }
         },
@@ -1967,7 +1968,7 @@
             },
             "back": {
                 "name": "Quarantäne",
-                "text": "<b>Falls du durch den Kartentext von Agenda 3b vorgerückt bist (das ist die einzige Möglichkeit, hierher zu kommen):</b>\n<blockquote>Du hast so viele Crewmitglieder wie möglich isoliert und in Sicherheit gebracht. Einige fehlen dir allerdings noch.\nBevor du dir überlegen kannst, wie du mit den übrigen Crewmitgliedern verfährst, offenbart sich die Abscheulichkeit in einem Schwarm aus Fleisch und Metall, bereit, mit seiner gesammelten Masse deine Existenz zu ersticken.</blockquote>\nSieh dir die Titel der Handlungskarten unter der Szenario-Übersichtskarte an (lies aber nicht den restlichen Text auf diesen Karten). Enthülle für jede dieser Karten einen zufälligen Marker aus dem Chaosbeutel. Falls du <b>keinen</b> <elder_sign>-, <blessing>-, +1- oder 0-Marker enthüllt hast, ist die <t>Crew</t>-Storyvorteilskarte, die zu dieser Handlungskarte gehört, in Wahrheit eine Nachbildung des Wesens! Falls mindestens eine Nachbildung im Siegpunktestapel liegt, gehe direkt zu (<resolution><b>A2</b>). \n<hr>\n<b>Ansonsten fahre hier fort:</b>\nDer beiseitegelegte Gegner Das Wesen erscheint am Hauptcomputer des Schiffs.\nHänge alle <t>Crew</t>-Storyvorteilskarten, die aus dem Spiel entfernt wurden, verdeckt an das Wesen an.\nHänge alle <t>Crew</t>-Storyvorteilskarten im Spiel, die Nachbildungen des Wesens sind, verdeckt an das Wesen an."
+                "text": "<b>Falls du durch den Kartentext von Agenda 3b vorgerückt bist (das ist die einzige Möglichkeit, hierher zu kommen):</b>\n::: blockquote\nDu hast so viele Crewmitglieder wie möglich isoliert und in Sicherheit gebracht. Einige fehlen dir allerdings noch.\nBevor du dir überlegen kannst, wie du mit den übrigen Crewmitgliedern verfährst, offenbart sich die Abscheulichkeit in einem Schwarm aus Fleisch und Metall, bereit, mit seiner gesammelten Masse deine Existenz zu ersticken.\n:::\nSieh dir die Titel der Handlungskarten unter der Szenario-Übersichtskarte an (lies aber nicht den restlichen Text auf diesen Karten). Enthülle für jede dieser Karten einen zufälligen Marker aus dem Chaosbeutel. Falls du <b>keinen</b> <elder_sign>-, <blessing>-, +1- oder 0-Marker enthüllt hast, ist die <t>Crew</t>-Storyvorteilskarte, die zu dieser Handlungskarte gehört, in Wahrheit eine Nachbildung des Wesens! Falls mindestens eine Nachbildung im Siegpunktestapel liegt, gehe direkt zu (<resolution><b>A2</b>). \n::: hr\n<b>Ansonsten fahre hier fort:</b>\nDer beiseitegelegte Gegner Das Wesen erscheint am Hauptcomputer des Schiffs.\nHänge alle <t>Crew</t>-Storyvorteilskarten, die aus dem Spiel entfernt wurden, verdeckt an das Wesen an.\nHänge alle <t>Crew</t>-Storyvorteilskarten im Spiel, die Nachbildungen des Wesens sind, verdeckt an das Wesen an."
             }
         },
         "63657568-e65f-4a01-b870-6b774418eefc": {
@@ -2020,7 +2021,7 @@
             "name": "Spurlos",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Bei der gründlichen Durchsuchung des Schiffs stellt sich heraus, dass seine Besatzung spurlos verschwunden ist. Es gibt keine Hinweise auf einen Angriff und keine Leichen. Nachdem du die KI des Schiffs neugestartet hast, erfährst du, dass dieses Raumschiff Cassilda heißt und eine neue Generation von Antimaterieantrieben testen sollte. Die letzten Logbucheinträge vor dem Verschwinden der Crew beschreiben eine nicht identifizierte Biosignatur, die sich der Cassilda mit beängstigender Geschwindigkeit näherte.\nTrotz des seltsamen Verschwindens der Crew scheint das Raumschiff in tadellosem Zustand zu sein. Das könntest du nutzen und das Schiff für deine eigenen Ziele verwenden.</blockquote>\nDu darfst entweder (wähle eins):\n<bullet> <i>Die Kontrolle über das Schiff übernehmen:</i> Falls sich keine Hinweise auf dem Raumschiffwrack befinden, ersetze das Raumschiffwrack durch den beiseitegelegten Ort Die Cassilda. (Alle Karten und Marker bleiben dabei an diesem Ort.) Füge diese Karte dem Siegpunktestapel hinzu.\n<bullet> <i>Auf dem Schiff nach Ersatzteilen suchen:</i> Du ziehst 1 Karte und erhältst 1 Ressource. Mische diese Karte zurück in das Scan-Deck.",
+                "text": "::: blockquote\nBei der gründlichen Durchsuchung des Schiffs stellt sich heraus, dass seine Besatzung spurlos verschwunden ist. Es gibt keine Hinweise auf einen Angriff und keine Leichen. Nachdem du die KI des Schiffs neugestartet hast, erfährst du, dass dieses Raumschiff Cassilda heißt und eine neue Generation von Antimaterieantrieben testen sollte. Die letzten Logbucheinträge vor dem Verschwinden der Crew beschreiben eine nicht identifizierte Biosignatur, die sich der Cassilda mit beängstigender Geschwindigkeit näherte.\nTrotz des seltsamen Verschwindens der Crew scheint das Raumschiff in tadellosem Zustand zu sein. Das könntest du nutzen und das Schiff für deine eigenen Ziele verwenden.\n:::\nDu darfst entweder (wähle eins):\n<bullet> <i>Die Kontrolle über das Schiff übernehmen:</i> Falls sich keine Hinweise auf dem Raumschiffwrack befinden, ersetze das Raumschiffwrack durch den beiseitegelegten Ort Die Cassilda. (Alle Karten und Marker bleiben dabei an diesem Ort.) Füge diese Karte dem Siegpunktestapel hinzu.\n<bullet> <i>Auf dem Schiff nach Ersatzteilen suchen:</i> Du ziehst 1 Karte und erhältst 1 Ressource. Mische diese Karte zurück in das Scan-Deck.",
                 "victory": "Sieg 1."
             },
             "back": {
@@ -2092,7 +2093,7 @@
             "name": "Beweis (Captain Burr)",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Aus den Logbüchern des Schiffs wird klar, dass es Arnold Burr, der Captain der Nostalgia II, war, der die Quarantäne verhängt hat. Da du nun weißt, dass der Captain an einem Zugriffspunkt war, als die Quarantäne verhängt wurde, und dass alle Luken, die zu Zugriffspunkten führen, seit der Quarantäne nicht mehr geöffnet wurden, folgerst du, dass der Captain ein Mensch sein muss.</blockquote>\nCaptain Burr ist keine Nachbildung.\nBringe diese Karte neben dem Szenendeck ins Spiel.\n<hr>\n<for> Nachdem du die Storyvorteilskarte Captain Burr vom Scan-Deck gezogen hast: Ziehe die oberste Karte des Begegnungsdecks."
+                "text": "::: blockquote\nAus den Logbüchern des Schiffs wird klar, dass es Arnold Burr, der Captain der Nostalgia II, war, der die Quarantäne verhängt hat. Da du nun weißt, dass der Captain an einem Zugriffspunkt war, als die Quarantäne verhängt wurde, und dass alle Luken, die zu Zugriffspunkten führen, seit der Quarantäne nicht mehr geöffnet wurden, folgerst du, dass der Captain ein Mensch sein muss.\n:::\nCaptain Burr ist keine Nachbildung.\nBringe diese Karte neben dem Szenendeck ins Spiel.\n::: hr\n<for> Nachdem du die Storyvorteilskarte Captain Burr vom Scan-Deck gezogen hast: Ziehe die oberste Karte des Begegnungsdecks."
             },
             "back": {
                 "text": "\n\n\n\n"
@@ -2163,7 +2164,7 @@
                 "name": "<name>",
                 "flavor_text": "",
                 "name_unique": "<unique>",
-                "text": "<for> Nachdem du LR-02 „Hali“ besiegt hast: <b>Scannen.</b> Durchsuche das Scan-Deck nach der obersten Karte, die das unten stehende Symbol besitzt, und ziehe sie. Mische das Scan-Deck.\n\n<center><size 120>  <image src=\".\\images\\xx\\svg\\connection_clover.svg\"></size>",
+                "text": "<for> Nachdem du LR-02 „Hali“ besiegt hast: <b>Scannen.</b> Durchsuche das Scan-Deck nach der obersten Karte, die das unten stehende Symbol besitzt, und ziehe sie. Mische das Scan-Deck.\n\n::: center\n<size 120>  <image src=\".\\images\\xx\\svg\\connection_clover.svg\"></size>",
                 "traits": "Humanoid. KI. Maschine.",
                 "victory": "Sieg 1."
             }
@@ -2173,7 +2174,7 @@
             "front": {
                 "name": "<name>",
                 "flavor_text": "",
-                "text": "<rev> Du darfst diese Karte unter der Kontrolle eines beliebigen Ermittlers ins Spiel bringen.\n<act> Die Ermittler geben als Gruppe 2<per_large> Hinweise aus: <b>Scannen.</b> Durchsuche das Scan-Deck nach der obersten Karte, die das unten stehende Symbol besitzt, und ziehe sie. Mische das Scan-Deck.\n</size><center><size 120><image src=\".\\images\\xx\\svg\\connection_clover.svg\"></size><size 20>\n",
+                "text": "<rev> Du darfst diese Karte unter der Kontrolle eines beliebigen Ermittlers ins Spiel bringen.\n<act> Die Ermittler geben als Gruppe 2<per_large> Hinweise aus: <b>Scannen.</b> Durchsuche das Scan-Deck nach der obersten Karte, die das unten stehende Symbol besitzt, und ziehe sie. Mische das Scan-Deck.\n::: center\n</size><size 120><image src=\".\\images\\xx\\svg\\connection_clover.svg\"></size><size 20>\n",
                 "traits": "Gerät."
             }
         },
@@ -2188,7 +2189,7 @@
             },
             "back": {
                 "name": "Undefinierter Raum",
-                "flavor_text": "<valign>In den leeren Gängen hallt jedes deiner Geräusche wider und kündigt den Schrecken, die hier lauern, dein Kommen an. Du bist in diesem riesigen Puzzle verloren.",
+                "flavor_text": "::: valign center\nIn den leeren Gängen hallt jedes deiner Geräusche wider und kündigt den Schrecken, die hier lauern, dein Kommen an. Du bist in diesem riesigen Puzzle verloren.",
                 "text": "",
                 "traits": "Schule."
             }
@@ -2220,7 +2221,7 @@
             "name": "Der Kultist",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Nach kurzem Knistern hörst du aus dem Kommunikator einen gemurmelten hymnischen Choral. Dieses Gehirn muss einem der Kultisten gehört haben.</blockquote>\n<hr>\n<b>Falls du 4 oder mehr „Erinnerungen“ hast:</b>\n<blockquote>Du versuchst, den Kultisten an seine heilige Mission zu erinnern, die Kronprinzessin von Carcosa zu erwecken. Zu deiner Überraschung verkündet er, dass Tassilda nicht existiert – er glaubt, dass nur der unentrinnbare Hastur das große Theaterstück inszenieren kann, das wir unser Universum nennen.</blockquote>\nNotiere im Kampagnenlogbuch 1 Zählstrich unter „Drohendes Unheil“.\nFüge diese Karte dem Siegpunktestapel hinzu. \n<hr>\n<b>Ansonsten:</b>\n<blockquote>Als du ihn nach Informationen über das Bruchstück fragst, lacht der Kultist dich aus. Er sagt, dass du zu spät bist, denn der König in Gelb sei längst hier.</blockquote>\nMische diese Karte in das Scan-Deck zurück.",
+                "text": "::: blockquote\nNach kurzem Knistern hörst du aus dem Kommunikator einen gemurmelten hymnischen Choral. Dieses Gehirn muss einem der Kultisten gehört haben.\n:::\n::: hr\n<b>Falls du 4 oder mehr „Erinnerungen“ hast:</b>\n::: blockquote\nDu versuchst, den Kultisten an seine heilige Mission zu erinnern, die Kronprinzessin von Carcosa zu erwecken. Zu deiner Überraschung verkündet er, dass Tassilda nicht existiert – er glaubt, dass nur der unentrinnbare Hastur das große Theaterstück inszenieren kann, das wir unser Universum nennen.\n:::\nNotiere im Kampagnenlogbuch 1 Zählstrich unter „Drohendes Unheil“.\nFüge diese Karte dem Siegpunktestapel hinzu. \n::: hr\n<b>Ansonsten:</b>\n::: blockquote\nAls du ihn nach Informationen über das Bruchstück fragst, lacht der Kultist dich aus. Er sagt, dass du zu spät bist, denn der König in Gelb sei längst hier.\n:::\nMische diese Karte in das Scan-Deck zurück.",
                 "victory": "Sieg 1."
             }
         },
@@ -2256,11 +2257,11 @@
             "front": {
                 "name": "<font \"./fonts/Bonechiller.ttf\"><name>",
                 "flavor_text": "",
-                "text": "<center><font \"./fonts/Bonechiller.ttf\">Ha-HA! Ha-HA! Ha-HA!\nWollt ihr nicht mit mir spielen?</font></center>\n<left>Jeder Ort ist mit jedem benachbarten Ort verbunden.\n<for> Zu Beginn der Gegnerphase: Platziere 1 Verderben auf jede <t>Avatar</t>-Storyvorteilskarte, die sich am selben Ort wie Der Butzemann befindet."
+                "text": "::: center\n<font \"./fonts/Bonechiller.ttf\">Ha-HA! Ha-HA! Ha-HA!\n:::\nWollt ihr nicht mit mir spielen?</font>\n::: left\nJeder Ort ist mit jedem benachbarten Ort verbunden.\n<for> Zu Beginn der Gegnerphase: Platziere 1 Verderben auf jede <t>Avatar</t>-Storyvorteilskarte, die sich am selben Ort wie Der Butzemann befindet."
             },
             "back": {
                 "name": "<font \"./fonts/Bonechiller.ttf\">FURCHT",
-                "text": "<center><font \"./fonts/Bonechiller.ttf\">\nWieso habt           ihr so lange\n  gebraucht?            Jetzt können\nwir für                   immer\n\nzusammen\nspielen.</size>\n\nJeder                       verbliebene\nErmittler             ist\n     besiegt.\n"
+                "text": "::: center\n<font \"./fonts/Bonechiller.ttf\">\nWieso habt           ihr so lange\n  gebraucht?            Jetzt können\nwir für                   immer\n\nzusammen\nspielen.</size>\n\nJeder                       verbliebene\nErmittler             ist\n     besiegt.\n"
             }
         },
         "7940d9b8-5d19-48ff-a9b6-64fe3226e18f": {
@@ -2282,7 +2283,7 @@
             },
             "back": {
                 "name": "Undefinierter Raum",
-                "flavor_text": "<valign>In den leeren Gängen hallt jedes deiner Geräusche wider und kündigt den Schrecken, die hier lauern, dein Kommen an. Du bist in diesem riesigen Puzzle verloren.",
+                "flavor_text": "::: valign center\nIn den leeren Gängen hallt jedes deiner Geräusche wider und kündigt den Schrecken, die hier lauern, dein Kommen an. Du bist in diesem riesigen Puzzle verloren.",
                 "illustration_scale": 1.032,
                 "text": "",
                 "traits": "Schule."
@@ -2408,7 +2409,7 @@
             "name": "Der Quantenstrudel",
             "front": {
                 "name": "<name>",
-                "flavor_text": "<center>„Ich denke, man kann sicher sagen, dass <br>niemand die Quantenmechanik <center>verstanden hat.“</center> \n</center><right>-Richard Feynman\n</right>",
+                "flavor_text": "::: center\n„Ich denke, man kann sicher sagen, dass <br>niemand die Quantenmechanik verstanden hat.“ \n:::\n::: right\n-Richard Feynman\n:::",
                 "text": "<act>: <b>Scannen.</b> Durchsuche das Scan-Deck nach der obersten Karte, die das Symbol deines Ortes besitzt, und ziehe sie. Falls du dabei einen Ort ziehst, bringe ihn ins Spiel und bewege dich dorthin. Mische das Scan-Deck."
             },
             "back": {
@@ -2430,7 +2431,7 @@
             "name": "Beweis (Lt. „Archer“ Michaels)",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Alle Feuerwaffen auf der Nostalgia II werden ununterbrochen vom Hauptcomputer des Schiffs überwacht. Solange diese High-Tech-Waffen von jemandem in den Händen gehalten werden, senden sie biometrische Informationen über ihren Träger. Ohne große Probleme kannst du deshalb herausfinden, dass die Sicherheitschefin des Schiffs nicht von dem Wesen verschlungen und nachgebildet wurde – sie hat ihre Waffe seit der Quarantäne keine einzige Sekunde lang aus der Hand gelegt.</blockquote>\nLt. „Archer“ Michaels ist keine Nachbildung.\nBringe diese Karte neben dem Szenendeck ins Spiel.\n<hr>\n<for> Nachdem du die Storyvorteilskarte Lt. „Archer“ Michaels vom Scan-Deck gezogen hast: Ziehe die oberste Karte des Begegnungsdecks."
+                "text": "::: blockquote\nAlle Feuerwaffen auf der Nostalgia II werden ununterbrochen vom Hauptcomputer des Schiffs überwacht. Solange diese High-Tech-Waffen von jemandem in den Händen gehalten werden, senden sie biometrische Informationen über ihren Träger. Ohne große Probleme kannst du deshalb herausfinden, dass die Sicherheitschefin des Schiffs nicht von dem Wesen verschlungen und nachgebildet wurde – sie hat ihre Waffe seit der Quarantäne keine einzige Sekunde lang aus der Hand gelegt.\n:::\nLt. „Archer“ Michaels ist keine Nachbildung.\nBringe diese Karte neben dem Szenendeck ins Spiel.\n::: hr\n<for> Nachdem du die Storyvorteilskarte Lt. „Archer“ Michaels vom Scan-Deck gezogen hast: Ziehe die oberste Karte des Begegnungsdecks."
             },
             "back": {
                 "text": "\n\n\n\n"
@@ -2515,7 +2516,7 @@
             },
             "back": {
                 "name": "Unsicherheit",
-                "text": "<b>Falls ein Ermittler mit Erwin Simmons unter seiner Kontrolle aufgegeben hat:</b>\n<blockquote>Das Shuttle hebt mit einem Durcheinander an lauten Geräuschen ab und schafft es gerade eben, dem kollabierenden Quantenfeld zu entkommen. Erwin blickt betrübt auf die Einrichtung zurück. Jahre seiner Forschung sind jetzt in dieser Unrealität verloren. Trotz dieses Verlusts ist er dir für deine Anstrengungen dankbar.</blockquote>\n(<resolution><b>A3</b>)\n<hr>\n<b>Ansonsten:</b>\n<blockquote>Das Shuttle hebt ohne Probleme ab und entkommt dem Quantenfeld. Euer Funkgerät knistert erneut und lässt euch Erwin Simmons' letzte Worte hören: „Macht es gut, meine Freunde! Ich hoffe, ihr habt euren Aufenthalt hier genossen! Sagt der Welt –“ Der Rest ist verrauscht.</blockquote>\n(<resolution><b>A1</b>)"
+                "text": "<b>Falls ein Ermittler mit Erwin Simmons unter seiner Kontrolle aufgegeben hat:</b>\n::: blockquote\nDas Shuttle hebt mit einem Durcheinander an lauten Geräuschen ab und schafft es gerade eben, dem kollabierenden Quantenfeld zu entkommen. Erwin blickt betrübt auf die Einrichtung zurück. Jahre seiner Forschung sind jetzt in dieser Unrealität verloren. Trotz dieses Verlusts ist er dir für deine Anstrengungen dankbar.\n:::\n(<resolution><b>A3</b>)\n::: hr\n<b>Ansonsten:</b>\n::: blockquote\nDas Shuttle hebt ohne Probleme ab und entkommt dem Quantenfeld. Euer Funkgerät knistert erneut und lässt euch Erwin Simmons' letzte Worte hören: „Macht es gut, meine Freunde! Ich hoffe, ihr habt euren Aufenthalt hier genossen! Sagt der Welt –“ Der Rest ist verrauscht.\n:::\n(<resolution><b>A1</b>)"
             }
         },
         "90d73fec-747a-48a9-8f07-8a576a727c57": {
@@ -2536,7 +2537,7 @@
             },
             "back": {
                 "name": "Er ist wieder da",
-                "text": "<b>Überprüfe das Kampagnenlogbuch. Falls <i>2C-OES187s Verstand vollständig wiederhergestellt wurde</i>:</b>\n<blockquote>Ein kicherndes Lachen hallt durch die Gänge. Das kann nicht sein… du dachtest, dass du den Butzemann besiegt hättest, aber scheinbar hat er sich in deinem Gedächtnis versteckt und nur auf den richtigen Moment zum Angriff gewartet. „Jetzt kannst du dich nirgendwo mehr verstecken. Ha-HA! Ha-HA!“ Das Lachen des Clowns scheint sich durch deinen Verstand zu schneiden. Du spürst einen pochenden Schmerz hinter deiner Stirn und aus deinen Ohren fließt Blut.</blockquote>\nDurchsuche die Sammlung nach dem Butzemann (Virtueller Albtraum). Er erscheint an dem Ort, der am weitesten von allen Ermittlern entfernt ist.\n<hr>\n <b>Ansonsten:</b>\n<blockquote>Wie aus dem Nichts erscheint der verformt wirkende Körper der Kreatur wie aus einem übernatürlichen Albtraum im Theater und lässt Tentakel zwischen die Gänge gleiten. Dann öffnet sie ihr Maul und gibt ein schrilles, durchdringendes Lied von sich. Die Melodie ist unheimlich, die Töne scheinen durch deinen Verstand zu schneiden. Du spürst einen pochenden Schmerz hinter deiner Stirn und aus deinen Ohren fließt Blut.</blockquote>\nDurchsuche die Sammlung nach dem Königlichen Sendboten (Bote von Aldebaran). Er erscheint an dem Ort, der am weitesten von allen Ermittlern entfernt ist."
+                "text": "<b>Überprüfe das Kampagnenlogbuch. Falls <i>2C-OES187s Verstand vollständig wiederhergestellt wurde</i>:</b>\n::: blockquote\nEin kicherndes Lachen hallt durch die Gänge. Das kann nicht sein… du dachtest, dass du den Butzemann besiegt hättest, aber scheinbar hat er sich in deinem Gedächtnis versteckt und nur auf den richtigen Moment zum Angriff gewartet. „Jetzt kannst du dich nirgendwo mehr verstecken. Ha-HA! Ha-HA!“ Das Lachen des Clowns scheint sich durch deinen Verstand zu schneiden. Du spürst einen pochenden Schmerz hinter deiner Stirn und aus deinen Ohren fließt Blut.\n:::\nDurchsuche die Sammlung nach dem Butzemann (Virtueller Albtraum). Er erscheint an dem Ort, der am weitesten von allen Ermittlern entfernt ist.\n::: hr\n <b>Ansonsten:</b>\n::: blockquote\nWie aus dem Nichts erscheint der verformt wirkende Körper der Kreatur wie aus einem übernatürlichen Albtraum im Theater und lässt Tentakel zwischen die Gänge gleiten. Dann öffnet sie ihr Maul und gibt ein schrilles, durchdringendes Lied von sich. Die Melodie ist unheimlich, die Töne scheinen durch deinen Verstand zu schneiden. Du spürst einen pochenden Schmerz hinter deiner Stirn und aus deinen Ohren fließt Blut.\n:::\nDurchsuche die Sammlung nach dem Königlichen Sendboten (Bote von Aldebaran). Er erscheint an dem Ort, der am weitesten von allen Ermittlern entfernt ist."
             }
         },
         "916ac63b-5879-43c3-ace7-901e441676d8": {
@@ -2579,7 +2580,7 @@
             "name": "Beweis (Adam Tanner)",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Du entschlüsselst eine menschliche Wärmesignatur, die der Hauptcomputer der Nostalgia II während der jüngsten Ereignisse verfolgen konnte. Diese Wärmesignatur gehört zu Adam Tanner, dem Astrobiologen des Schiffs. Er scheint damit beschäftigt gewesen zu sein, sich um die Pflanzen zu kümmern, als die Quarantäne verhängt wurde, und hat seitdem mit niemandem mehr Kontakt gehabt. Das beweist, dass er ein Mensch ist.</blockquote>\nAdam Tanner ist keine Nachbildung.\nBringe diese Karte neben dem Szenendeck ins Spiel.\n<hr>\n<for> Nachdem du die Storyvorteilskarte Adam Tanner vom Scan-Deck gezogen hast: Ziehe die oberste Karte des Begegnungsdecks."
+                "text": "::: blockquote\nDu entschlüsselst eine menschliche Wärmesignatur, die der Hauptcomputer der Nostalgia II während der jüngsten Ereignisse verfolgen konnte. Diese Wärmesignatur gehört zu Adam Tanner, dem Astrobiologen des Schiffs. Er scheint damit beschäftigt gewesen zu sein, sich um die Pflanzen zu kümmern, als die Quarantäne verhängt wurde, und hat seitdem mit niemandem mehr Kontakt gehabt. Das beweist, dass er ein Mensch ist.\n:::\nAdam Tanner ist keine Nachbildung.\nBringe diese Karte neben dem Szenendeck ins Spiel.\n::: hr\n<for> Nachdem du die Storyvorteilskarte Adam Tanner vom Scan-Deck gezogen hast: Ziehe die oberste Karte des Begegnungsdecks."
             },
             "back": {
                 "text": "\n\n\n\n"
@@ -2613,7 +2614,7 @@
             },
             "back": {
                 "name": "Nach dem Mond gegriffen",
-                "text": "<b>Falls Agenda 3 oder Agenda 4 aktiv ist:</b>\n<blockquote>Du schleichst dich aus der Anlage, als der außerirdische Schwarm abgelenkt ist, und erreichst dein Shuttle. Hinter dir verschließt ein durchsichtiges Kraftfeld den Eingangstunnel. Nach wenigen Sekunden führen die Mi-Go den Gegenschlag aus: Grünes Gas wird in der ganzen Anlage freigesetzt und löscht die verbliebenen Angreifer aus.</blockquote>\n(<resolution><b>A2</b>)\n<hr>\n <b>Ansonsten:</b>\n<blockquote>Mit den Informationen, die du in der außerirdischen Anlage finden konntest, eilst du zurück zum Shuttle und kehrst auf die Tatterdemalion zurück.</blockquote>\n(<resolution><b>A2</b>)"
+                "text": "<b>Falls Agenda 3 oder Agenda 4 aktiv ist:</b>\n::: blockquote\nDu schleichst dich aus der Anlage, als der außerirdische Schwarm abgelenkt ist, und erreichst dein Shuttle. Hinter dir verschließt ein durchsichtiges Kraftfeld den Eingangstunnel. Nach wenigen Sekunden führen die Mi-Go den Gegenschlag aus: Grünes Gas wird in der ganzen Anlage freigesetzt und löscht die verbliebenen Angreifer aus.\n:::\n(<resolution><b>A2</b>)\n::: hr\n <b>Ansonsten:</b>\n::: blockquote\nMit den Informationen, die du in der außerirdischen Anlage finden konntest, eilst du zurück zum Shuttle und kehrst auf die Tatterdemalion zurück.\n:::\n(<resolution><b>A2</b>)"
             }
         },
         "93fa93d3-78ce-4f05-9cc1-d16026fdd89e": {
@@ -2712,7 +2713,7 @@
             "name": "Virtueller Zugangsschlüssel",
             "front": {
                 "name": "<name>",
-                "flavor_text": "„Im Inneren lag in ein vergilbtes Pergament eingewickelt ein großer mit rätselhaften Arabesken bedeckter Schlüssel aus angelaufenem Silber. Eine weitere Erklärung war jedoch nicht beigefügt.“\n<center>-H.P. Lovecraft, Der silberne Schlüssel</i> ",
+                "flavor_text": "„Im Inneren lag in ein vergilbtes Pergament eingewickelt ein großer mit rätselhaften Arabesken bedeckter Schlüssel aus angelaufenem Silber. Eine weitere Erklärung war jedoch nicht beigefügt.“\n::: center\n-H.P. Lovecraft, Der silberne Schlüssel</i> ",
                 "name_unique": "<unique>",
                 "subtitle": "<size 50>Schlüssel für die Pforte der Träume",
                 "text": "<reaction> Sobald dir Horror zugefügt wird, erschöpfe den virtuellen Zugangsschlüssel: Hebe 1 Horror davon auf.",
@@ -2825,7 +2826,7 @@
             },
             "back": {
                 "name": "Fremdartige Kammer",
-                "flavor_text": "<valign>Ein Raum mit hoher Decke, dessen Wände mit dunklen Gittern bedeckt sind. Ein gespenstisches Licht durchsiebt die staubige Luft und taucht die Atmosphäre in ein Blutrot.",
+                "flavor_text": "::: valign center\nEin Raum mit hoher Decke, dessen Wände mit dunklen Gittern bedeckt sind. Ein gespenstisches Licht durchsiebt die staubige Luft und taucht die Atmosphäre in ein Blutrot.",
                 "text": ""
             }
         },
@@ -2847,7 +2848,7 @@
             },
             "back": {
                 "name": "Zurück in die Wirklichkeit",
-                "text": "<b>Falls jeder unbesiegte Ermittler aufgegeben hat:</b>\n<blockquote>Du hältst dich gut fest, als das Shuttle den Asteroiden nur Sekunden verlässt, bevor er in sich zusammenbricht. An seiner Stelle bleibt nichts außer einem gelben Nebelhauch.</blockquote>\n(<resolution><b>A3</b>)\n<hr>\n<b>Ansonsten (falls du von einer anderen Karte als Szene 3a angewiesen wurdest, vorzurücken):</b>\n<blockquote>Du liest die Hieroglyphen in den Höhlen und betrachtest die Gemälde, die die Palasträume zieren, und erfährst so von einem geheimen Ritual, mit dem man Tassilda zumindest zeitweise daran hindern könnte, den Thron zu besteigen. Mit diesem Ritual könntest du der Menschheit genug Zeit zur Flucht verschaffen. Allerdings musst du immer noch aus diesen Höhlen entkommen.</blockquote>\nIm Kampagnenlogbuch wird notiert: <i>Die Ermittler wissen von der Abschwörung des Throns.</i>\nDrehe diese Szene zurück auf ihre andere Seite."
+                "text": "<b>Falls jeder unbesiegte Ermittler aufgegeben hat:</b>\n::: blockquote\nDu hältst dich gut fest, als das Shuttle den Asteroiden nur Sekunden verlässt, bevor er in sich zusammenbricht. An seiner Stelle bleibt nichts außer einem gelben Nebelhauch.\n:::\n(<resolution><b>A3</b>)\n::: hr\n<b>Ansonsten (falls du von einer anderen Karte als Szene 3a angewiesen wurdest, vorzurücken):</b>\n::: blockquote\nDu liest die Hieroglyphen in den Höhlen und betrachtest die Gemälde, die die Palasträume zieren, und erfährst so von einem geheimen Ritual, mit dem man Tassilda zumindest zeitweise daran hindern könnte, den Thron zu besteigen. Mit diesem Ritual könntest du der Menschheit genug Zeit zur Flucht verschaffen. Allerdings musst du immer noch aus diesen Höhlen entkommen.\n:::\nIm Kampagnenlogbuch wird notiert: <i>Die Ermittler wissen von der Abschwörung des Throns.</i>\nDrehe diese Szene zurück auf ihre andere Seite."
             }
         },
         "a4978ad4-7d96-489e-b2b6-e22a9f5e13e2": {
@@ -2860,7 +2861,7 @@
             },
             "back": {
                 "name": "Fremdartige Kammer",
-                "flavor_text": "<valign>Ein Raum mit hoher Decke, dessen Wände mit dunklen Gittern bedeckt sind. Ein gespenstisches Licht durchsiebt die staubige Luft und taucht die Atmosphäre in ein Blutrot.",
+                "flavor_text": "::: valign center\nEin Raum mit hoher Decke, dessen Wände mit dunklen Gittern bedeckt sind. Ein gespenstisches Licht durchsiebt die staubige Luft und taucht die Atmosphäre in ein Blutrot.",
                 "text": ""
             }
         },
@@ -2876,7 +2877,7 @@
             },
             "back": {
                 "name": "Undefinierter Raum",
-                "flavor_text": "<valign>In den leeren Gängen hallt jedes deiner Geräusche wider und kündigt den Schrecken, die hier lauern, dein Kommen an. Du bist in diesem riesigen Puzzle verloren.",
+                "flavor_text": "In den leeren Gängen hallt jedes deiner Geräusche wider und kündigt den Schrecken, die hier lauern, dein Kommen an. Du bist in diesem riesigen Puzzle verloren.",
                 "text": "",
                 "traits": "Schule."
             }
@@ -2886,7 +2887,7 @@
             "front": {
                 "name": "Reintegriert",
                 "subtitle": "Umweltkontrollen",
-                "text": "\n<blockquote>Mit Geduld und Umsicht beruhigst du Alma und überzeugst sie, ihre Augen zu öffnen und den simulierten Albtraum genau zu untersuchen. Durch ihre Finger erspäht sie irgendwann winzige Fehler, die nur aus bestimmten Winkeln sichtbar sind, und durchbricht so die Illusion des furchterregenden Monsters. Ohne die Kraft aus Almas Angst fallen die tausend gelben Zähne aus dem klaffenden Maul des Butzemanns und zerbrechen auf dem Keramikboden.\n„Danke, dass du uns hilfst! Ich bin Alma und ich bin für die Umweltkontrollen auf dem Schiff verantwortlich. Es ist so kalt hier… ich muss mir eine Jacke holen.“ Das kleine Mädchen schlendert ganz ohne Angst aus der Schule.</blockquote>\nFüge diese Karte dem Siegpunktestapel hinzu und platziere 1 Horror aus dem Markervorrat auf den Butzemann.\nWenn 4 Horror auf dem Butzemann liegen, ist er besiegt.\n",
+                "text": "\n::: blockquote\nMit Geduld und Umsicht beruhigst du Alma und überzeugst sie, ihre Augen zu öffnen und den simulierten Albtraum genau zu untersuchen. Durch ihre Finger erspäht sie irgendwann winzige Fehler, die nur aus bestimmten Winkeln sichtbar sind, und durchbricht so die Illusion des furchterregenden Monsters. Ohne die Kraft aus Almas Angst fallen die tausend gelben Zähne aus dem klaffenden Maul des Butzemanns und zerbrechen auf dem Keramikboden.\n„Danke, dass du uns hilfst! Ich bin Alma und ich bin für die Umweltkontrollen auf dem Schiff verantwortlich. Es ist so kalt hier… ich muss mir eine Jacke holen.“ Das kleine Mädchen schlendert ganz ohne Angst aus der Schule.\n:::\nFüge diese Karte dem Siegpunktestapel hinzu und platziere 1 Horror aus dem Markervorrat auf den Butzemann.\nWenn 4 Horror auf dem Butzemann liegen, ist er besiegt.\n",
                 "traits": "Avatar.",
                 "victory": "Sieg 1"
             },
@@ -2942,8 +2943,8 @@
             "name": "Monde des Saturn",
             "front": {
                 "name": "<name>",
-                "flavor_text": "<center><i>„Titan, unsterblicher! Dir ging\nes auf: Was ist Realität?\nErtragen, trist, von früh bis spät;\ndie Götter achten es gering…“\n<right>-Lord Byron, </i>Prometheus\n",
-                "text": "<left>Überspringe den Schritt „Jeder Ermittler zieht 1 Begegnungskarte“ in der Mythosphase."
+                "flavor_text": "::: center\n<i>„Titan, unsterblicher! Dir ging\nes auf: Was ist Realität?\nErtragen, trist, von früh bis spät;\ndie Götter achten es gering…“\n::: right\n-Lord Byron, </i>Prometheus\n",
+                "text": "::: left\nÜberspringe den Schritt „Jeder Ermittler zieht 1 Begegnungskarte“ in der Mythosphase."
             },
             "back": {
                 "name": "Verschwörungstheorie",
@@ -2979,7 +2980,7 @@
             },
             "back": {
                 "name": "Fremdartige Kammer",
-                "flavor_text": "<valign>Ein Raum mit hoher Decke, dessen Wände mit dunklen Gittern bedeckt sind. Ein gespenstisches Licht durchsiebt die staubige Luft und taucht die Atmosphäre in ein Blutrot.",
+                "flavor_text": "::: valign center\nEin Raum mit hoher Decke, dessen Wände mit dunklen Gittern bedeckt sind. Ein gespenstisches Licht durchsiebt die staubige Luft und taucht die Atmosphäre in ein Blutrot.",
                 "text": ""
             }
         },
@@ -2993,7 +2994,7 @@
             "back": {
                 "name": "Sols Untergang",
                 "flavor_text": "Monate sind vergangen, seit du aufgebrochen bist, um die Kolonien zu retten. Du bist zwischen den Planeten gereist und hast dabei viele seltsame und interessante Leute kennengelernt. Manche von ihnen waren hilfreich und haben dir dabei geholfen, mit der Technologie der Zukunft zurechtzukommen. Manche haben dir den richtigen Weg gewiesen. Die meisten allerdings waren misstrauisch und vorsichtig, weil man dir deine Vergangenheit leider immer noch deutlich ansieht.\nDie Kolonien der Menschheit suchen eilig nach einer Möglichkeit, die Explosion irgendwie zu überleben. Viele haben beschlossen, ihre Raumschiffe in den interstellaren Raum zu schicken, obwohl die aktuellen Antriebe bei weitem nicht genug Energie besitzen, um der Gefahr rechtzeitig zu entkommen. Die meisten Kolonisten aber haben sich mit dem Ende abgefunden und beschlossen, das Beste aus den letzten Jahren der Menschheit zu machen.",
-                "text": "Mische das beiseitegelegt Begegnungsset <i>Hasturs Blick</i> zusammen mit dem Begegnungs-Ablagestapel in das Begegnungsdeck. Dieses Begegnungsset kann an folgendem Symbol erkannt werden:\n\n<center><size 120><image src=\".\\images\\Hastur's Gaze.png\"></size>\n"
+                "text": "Mische das beiseitegelegt Begegnungsset <i>Hasturs Blick</i> zusammen mit dem Begegnungs-Ablagestapel in das Begegnungsdeck. Dieses Begegnungsset kann an folgendem Symbol erkannt werden:\n\n::: center\n<size 120><image src=\".\\images\\Hastur's Gaze.png\"></size>\n"
             }
         },
         "aeb30414-b05f-4257-8689-85ced9dfb6fe": {
@@ -3011,7 +3012,7 @@
             "front": {
                 "name": "Reintegriert",
                 "subtitle": "Hauptserver",
-                "text": "<blockquote>Du überzeugst das ängstliche Mädchen davon, dass man die schwache künstliche Intelligenz des Monsters leicht überlisten kann. Sie beobachtet die Bewegungen des Butzemanns und nickt dir dann zu. Gemeinsam seht ihr, wie der Kopf des Butzemanns schlaff wie ein Ballon wird und er nur noch unverständliche Worte babbeln kann.\nDas Mädchen dankt dir für deine Hilfe. „Mein Name ist Tilde. Ich bin für den Hauptserver und die Cybersicherheit des Schiffs verantwortlich. Ich hatte lange Kopfschmerzen, aber jetzt geht es mir viel besser.“ Gewissenhaft umgeht sie den Butzemann und verlässt die Schule.</blockquote>\nFüge diese Karte dem Siegpunktestapel hinzu und platziere 1 Horror aus dem Markervorrat auf den Butzemann. \nWenn 4 Horror auf dem Butzemann liegen, ist er besiegt.",
+                "text": "::: blockquote\nDu überzeugst das ängstliche Mädchen davon, dass man die schwache künstliche Intelligenz des Monsters leicht überlisten kann. Sie beobachtet die Bewegungen des Butzemanns und nickt dir dann zu. Gemeinsam seht ihr, wie der Kopf des Butzemanns schlaff wie ein Ballon wird und er nur noch unverständliche Worte babbeln kann.\nDas Mädchen dankt dir für deine Hilfe. „Mein Name ist Tilde. Ich bin für den Hauptserver und die Cybersicherheit des Schiffs verantwortlich. Ich hatte lange Kopfschmerzen, aber jetzt geht es mir viel besser.“ Gewissenhaft umgeht sie den Butzemann und verlässt die Schule.\n:::\nFüge diese Karte dem Siegpunktestapel hinzu und platziere 1 Horror aus dem Markervorrat auf den Butzemann. \nWenn 4 Horror auf dem Butzemann liegen, ist er besiegt.",
                 "traits": "Avatar.",
                 "victory": "Sieg 1"
             },
@@ -3031,7 +3032,7 @@
             "back": {
                 "name": "Zerstreute Geister",
                 "flavor_text": "Du merkst schnell, dass hier etwas völlig falsch ist. Die Flure sind zu einem unmöglichen Labyrinth verflochten und führen in alle möglichen und unmöglichen Richtungen. Die Simulation der Schule ist vollkommen fehlerhaft. Du wirst die Kinder erst finden können, wenn du den Aufbau der Schule wiederhergestellt hast, ein Codestück nach dem anderen.",
-                "text": "Bringe alle beiseitegelegten Kopien von Undefinierter Raum ins Spiel. Ordne sie dabei nach folgendem Muster um die Eingangshalle herum an:\n\n<center><size 120><image src=\".\\images\\xx\\svg\\connection_cross.svg\"></size> <center><size 120><image src=\".\\images\\xx\\svg\\connection_crescent.svg\"></size> <center><size 120><image src=\".\\images\\xx\\svg\\connection_triangle.svg\"></size><size 50></size><br>\n<center><size 120><image src=\".\\images\\xx\\svg\\connection_Square.svg\"></size> <center><size 120><image src=\".\\images\\xx\\svg\\connection_slash.svg\"></size> <center><size 120><image src=\".\\images\\xx\\svg\\connection_circle.svg\"></size></center>\n\n<left><size 80> <image src=\".\\images\\xx\\svg\\connection_slash.svg\"></size>  ist die Eingangshalle.\n"
+                "text": "Bringe alle beiseitegelegten Kopien von Undefinierter Raum ins Spiel. Ordne sie dabei nach folgendem Muster um die Eingangshalle herum an:\n\n::: center, center, center\n<size 120><image src=\".\\images\\xx\\svg\\connection_cross.svg\"></size> <size 120><image src=\".\\images\\xx\\svg\\connection_crescent.svg\"></size> <size 120><image src=\".\\images\\xx\\svg\\connection_triangle.svg\"></size><size 50></size><br>\n::: center, center\n<size 120><image src=\".\\images\\xx\\svg\\connection_Square.svg\"></size> <size 120><image src=\".\\images\\xx\\svg\\connection_slash.svg\"></size> <size 120><image src=\".\\images\\xx\\svg\\connection_circle.svg\"></size>\n\n::: left\n<size 80> <image src=\".\\images\\xx\\svg\\connection_slash.svg\"></size>  ist die Eingangshalle.\n"
             }
         },
         "b07b6acf-7762-457e-96da-6a3e9c2be7b7": {
@@ -3077,7 +3078,7 @@
             "back": {
                 "name": "Zerstreute Geister",
                 "flavor_text": "Du merkst schnell, dass hier etwas völlig falsch ist. Die Flure sind zu einem unmöglichen Labyrinth verflochten und führen in alle möglichen und unmöglichen Richtungen. Die Simulation der Schule ist vollkommen fehlerhaft. Du wirst die Kinder erst finden können, wenn du den Aufbau der Schule wiederhergestellt hast, ein Codestück nach dem anderen.",
-                "text": "Bringe alle beiseitegelegten Kopien von Undefinierter Raum ins Spiel. Ordne sie dabei nach folgendem Muster um die Eingangshalle herum an:\n\n<center><size 120><image src=\".\\images\\xx\\svg\\connection_cross.svg\"></size> <center><size 120><image src=\".\\images\\xx\\svg\\connection_crescent.svg\"></size> <center><size 120><image src=\".\\images\\xx\\svg\\connection_triangle.svg\"></size><size 50></size><br>\n<center><size 120><image src=\".\\images\\xx\\svg\\connection_Square.svg\"></size> <center><size 120><image src=\".\\images\\xx\\svg\\connection_slash.svg\"></size> <center><size 120><image src=\".\\images\\xx\\svg\\connection_circle.svg\"></size></center>\n\n<left><size 80> <image src=\".\\images\\xx\\svg\\connection_slash.svg\"></size>  ist die Eingangshalle.\n\n\n"
+                "text": "Bringe alle beiseitegelegten Kopien von Undefinierter Raum ins Spiel. Ordne sie dabei nach folgendem Muster um die Eingangshalle herum an:\n\n::: center, center, center\n<size 120><image src=\".\\images\\xx\\svg\\connection_cross.svg\"></size> <size 120><image src=\".\\images\\xx\\svg\\connection_crescent.svg\"></size> <size 120><image src=\".\\images\\xx\\svg\\connection_triangle.svg\"></size><size 50></size><br>\n::: center, center\n<size 120><image src=\".\\images\\xx\\svg\\connection_Square.svg\"></size> <size 120><image src=\".\\images\\xx\\svg\\connection_slash.svg\"></size> <size 120><image src=\".\\images\\xx\\svg\\connection_circle.svg\"></size>\n\n::: left\n<size 80> <image src=\".\\images\\xx\\svg\\connection_slash.svg\"></size>  ist die Eingangshalle.\n\n\n"
             }
         },
         "b1db3ade-4ed7-4874-8d7e-ee4aacb5b3d8": {
@@ -3090,7 +3091,7 @@
             "back": {
                 "name": "Sie kommen von oben!",
                 "flavor_text": "Ein Schrei wie ihn kein Wesen der Erde von sich geben könnte schallt durch die Kammern. Unzählige Flügel verdunkeln die Sonne und stürzen sich auf die Anlage. Die Lichter in den Räumen werden dunkler und nehmen eine bläuliche Farbe an – du vermutest, dass das die Mi-Go-Version eines Alarms ist. Erst jetzt wird dir klar, dass du dich mitten in einem interstellaren Überfall befindest.",
-                "text": "Mische das beiseitegelegte Begegnungsset <i>Interstellare Jäger</i> zusammen mit dem Begegnungs-Ablagestapel in das Begegnungsdeck. Dieses Begegnungsset kann an folgendem Symbol erkannt werden:<br>\n<center><size 120><image src=\".\\images\\Interstellar Predators.png\"></size>\n<left>Lege Karten oben vom Begegnungsdeck ab, bis ein <t>Byakhee</t>-Gegner abgelegt wurde. Jener Gegner erscheint am Eingangstunnel."
+                "text": "Mische das beiseitegelegte Begegnungsset <i>Interstellare Jäger</i> zusammen mit dem Begegnungs-Ablagestapel in das Begegnungsdeck. Dieses Begegnungsset kann an folgendem Symbol erkannt werden:<br>\n::: center\n<size 120><image src=\".\\images\\Interstellar Predators.png\"></size>\n::: left\nLege Karten oben vom Begegnungsdeck ab, bis ein <t>Byakhee</t>-Gegner abgelegt wurde. Jener Gegner erscheint am Eingangstunnel."
             }
         },
         "b1dd8e97-e24d-4165-996d-4da4e84d4310": {
@@ -3118,11 +3119,11 @@
             "name": "Die Elbrus-Station",
             "front": {
                 "name": "<name>",
-                "flavor_text": "<center><font \"./fonts/AgencyFB Bold Italic.ttf\">QUANTENFELD INSTABIL.\nEVAKUIEREN SIE DIE ELBRUS-STATION SOFORT.</font>\n</center>\nDie Warnung rüttelt dich wach. Trotz der schwierigen Landung ist das Shuttle nur leicht beschädigt in einem der Krater aufgekommen. Der Asteroid scheint schon evakuiert worden zu sein. Aber wer hat dich dann bei der Landung gewarnt?"
+                "flavor_text": "::: center\n<font \"./fonts/AgencyFB Bold Italic.ttf\">QUANTENFELD INSTABIL.\nEVAKUIEREN SIE DIE ELBRUS-STATION SOFORT.</font>\n:::\nDie Warnung rüttelt dich wach. Trotz der schwierigen Landung ist das Shuttle nur leicht beschädigt in einem der Krater aufgekommen. Der Asteroid scheint schon evakuiert worden zu sein. Aber wer hat dich dann bei der Landung gewarnt?"
             },
             "back": {
                 "name": "Quantengaunerei",
-                "text": "<blockquote>Endlich findest du den einsamen Wissenschaftler auf dem Asteroiden. Er stellt sich als Erwin Simmons vor, der Quantenforschungsleiter dieser Einrichtung. „Sie haben die Stabilisatorkristalle gestohlen! Die Kultisten!“ Er erklärt, was hier geschehen ist. „Ohne die Kristalle war der ganze Asteroid schnell in Unsicherheit verloren. Alle anderen wurden gerettet, aber ich bin hiergeblieben, um die Anomalie einzudämmen.“</blockquote>\n<hr>\n <b>Falls sich im Kampagnenlogbuch 3 oder mehr Zählstriche unter „Drohendes Unheil“ befinden:</b>\n<blockquote>„Leider ist es zu spät. Der Quantenstrudel hat meine Realität schon aufgesogen. Ihr müsst diesen Ort so schnell wie möglich verlassen, damit ihr nicht auch hier gefangen werdet!“ Bevor du antworten kannst, hört der Physiker vor deinen Augen auf zu existieren.</blockquote>\nMische den Begegnungs-Ablagestapel in das Begegnungsdeck. Mische die beiseitegelegte Karte Erwin Simmons (Schwindend) mit den obersten 3<per_large> Karten des Begegnungsdecks zusammen. Lege diese Karten danach verdeckt in die Bedrohungszonen der Ermittler. Verteile sie dabei so gleichmäßig wie möglich.\nRücke zu Szene 2a – „Destabilisierung“ vor und entferne Szene 2a – „Quantenzenon“ aus dem Spiel.\n<hr>\n <b>Ansonsten:</b>\n<blockquote>Trotz dieser Umstände glaubt er, dass die Einrichtung immer noch gerettet werden kann, wenn ihr ihm helft, die modifizierten Q-Kristallsplitter auf dem Asteroiden zu verteilen.</blockquote>\nBringe die beiseitegelegte Karte Erwin Simmons (Quantenphysiker) unter der Kontrolle eines beliebigen Ermittlers ins Spiel. Bis zum Ende des Szenarios benötigt diese Karte keinen Verbündeter-Slot.\nRücke zu Szene 2a – „Quantenzenon“ vor und entferne Szene 2a – „Destabilisierung“ aus dem Spiel."
+                "text": "::: blockquote\nEndlich findest du den einsamen Wissenschaftler auf dem Asteroiden. Er stellt sich als Erwin Simmons vor, der Quantenforschungsleiter dieser Einrichtung. „Sie haben die Stabilisatorkristalle gestohlen! Die Kultisten!“ Er erklärt, was hier geschehen ist. „Ohne die Kristalle war der ganze Asteroid schnell in Unsicherheit verloren. Alle anderen wurden gerettet, aber ich bin hiergeblieben, um die Anomalie einzudämmen.“\n:::\n::: hr\n <b>Falls sich im Kampagnenlogbuch 3 oder mehr Zählstriche unter „Drohendes Unheil“ befinden:</b>\n::: blockquote\n„Leider ist es zu spät. Der Quantenstrudel hat meine Realität schon aufgesogen. Ihr müsst diesen Ort so schnell wie möglich verlassen, damit ihr nicht auch hier gefangen werdet!“ Bevor du antworten kannst, hört der Physiker vor deinen Augen auf zu existieren.\n:::\nMische den Begegnungs-Ablagestapel in das Begegnungsdeck. Mische die beiseitegelegte Karte Erwin Simmons (Schwindend) mit den obersten 3<per_large> Karten des Begegnungsdecks zusammen. Lege diese Karten danach verdeckt in die Bedrohungszonen der Ermittler. Verteile sie dabei so gleichmäßig wie möglich.\nRücke zu Szene 2a – „Destabilisierung“ vor und entferne Szene 2a – „Quantenzenon“ aus dem Spiel.\n::: hr\n <b>Ansonsten:</b>\n::: blockquote\nTrotz dieser Umstände glaubt er, dass die Einrichtung immer noch gerettet werden kann, wenn ihr ihm helft, die modifizierten Q-Kristallsplitter auf dem Asteroiden zu verteilen.\n:::\nBringe die beiseitegelegte Karte Erwin Simmons (Quantenphysiker) unter der Kontrolle eines beliebigen Ermittlers ins Spiel. Bis zum Ende des Szenarios benötigt diese Karte keinen Verbündeter-Slot.\nRücke zu Szene 2a – „Quantenzenon“ vor und entferne Szene 2a – „Destabilisierung“ aus dem Spiel."
             }
         },
         "b51b3f6e-8f27-49a3-a214-f166d2b3ae89": {
@@ -3185,7 +3186,7 @@
             "front": {
                 "name": "<name>",
                 "flavor_text": "Die außerirdische Beschriftung dieses Zylinders ist bis zur Unleserlichkeit verblasst – er muss schon Jahrzehnte alt sein.",
-                "text": "\n<center><size 120><image src=\".\\images\\xx\\svg\\connection_square.svg\"></size>",
+                "text": "\n::: center\n<size 120><image src=\".\\images\\xx\\svg\\connection_square.svg\"></size>",
                 "traits": "Gehirn."
             }
         },
@@ -3206,7 +3207,7 @@
                 "flavor_text": "",
                 "name_unique": "<unique>",
                 "subtitle": "Künstlicher Co-Pilot",
-                "text": "Zurückhaltend. Alarmiert.\n<act>: <b>Verhandlung.</b> Lege eine <wil>-Probe (3) ab. Wenn die Probe misslingt, greift JV-7 „Hyaden“ dich an. Wenn die Probe gelingt, wähle eines der unten stehenden Symbole; <b>Scannen.</b> Durchsuche das Scan-Deck nach der obersten Karte, die das gewählte Symbol besitzt, und ziehe sie. Mische das Scan-Deck.\n\n<center><size 120>  <image src=\".\\images\\xx\\svg\\connection_clover.svg\"> <image src=\".\\images\\xx\\svg\\connection_t.svg\"></size>\n",
+                "text": "Zurückhaltend. Alarmiert.\n<act>: <b>Verhandlung.</b> Lege eine <wil>-Probe (3) ab. Wenn die Probe misslingt, greift JV-7 „Hyaden“ dich an. Wenn die Probe gelingt, wähle eines der unten stehenden Symbole; <b>Scannen.</b> Durchsuche das Scan-Deck nach der obersten Karte, die das gewählte Symbol besitzt, und ziehe sie. Mische das Scan-Deck.\n\n::: center\n<size 120>  <image src=\".\\images\\xx\\svg\\connection_clover.svg\"> <image src=\".\\images\\xx\\svg\\connection_t.svg\"></size>\n",
                 "traits": "KI. Maschine.",
                 "victory": "Sieg 0."
             }
@@ -3290,7 +3291,7 @@
             "name": "Ein Reisender im All",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Du kannst ein leises piependes Geräusch aus den Weiten des Alls hören.\n„Voyager 1 ist eine Raumsonde, die am 5. September 1977 als Teil des Voyager-Programms der NASA gestartet wurde, um das äußere Sonnensystem und den interstellaren Raum jenseits der Heliosphäre der Sonne zu erforschen. Voyager 1 entdeckte einen schwach ausgeprägten Planetenring um den Jupiter und zwei neue Jupitermonde: Thebe und Metis. Am Saturn entdeckte Voyager 1 fünf neue Monde und einen neuen Ring, der als G-Ring bezeichnet wurde. Voyager 1 ist das erste von Menschen gebaute Objekt, das in den interstellaren Raum eintrat, und ist auch heute noch das menschen-gemachte Objekt, das am weitesten von der Erde entfernt ist.“\n<right>-Maja, Informationsarchiv</blockquote>\n\n<left>Jeder Ermittler erhält für jede <t>Wissenschaft</t>-Karte im Spiel, die er kontrolliert oder besitzt, 1 Ressource. Entferne <name> aus dem Spiel."
+                "text": "::: blockquote\nDu kannst ein leises piependes Geräusch aus den Weiten des Alls hören.\n„Voyager 1 ist eine Raumsonde, die am 5. September 1977 als Teil des Voyager-Programms der NASA gestartet wurde, um das äußere Sonnensystem und den interstellaren Raum jenseits der Heliosphäre der Sonne zu erforschen. Voyager 1 entdeckte einen schwach ausgeprägten Planetenring um den Jupiter und zwei neue Jupitermonde: Thebe und Metis. Am Saturn entdeckte Voyager 1 fünf neue Monde und einen neuen Ring, der als G-Ring bezeichnet wurde. Voyager 1 ist das erste von Menschen gebaute Objekt, das in den interstellaren Raum eintrat, und ist auch heute noch das menschen-gemachte Objekt, das am weitesten von der Erde entfernt ist.“\n::: right\n-Maja, Informationsarchiv\n:::\n:::\n::: right\n\n::: left\nJeder Ermittler erhält für jede <t>Wissenschaft</t>-Karte im Spiel, die er kontrolliert oder besitzt, 1 Ressource. Entferne <name> aus dem Spiel."
             },
             "back": {
                 "illustration": "./images/scanningBack.png"
@@ -3421,7 +3422,7 @@
             "name": "Die Lehrerin",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Eine undeutliche Stimme kommt aus der Maschine und erzählt, dass sie Grundschullehrerin war, bis sie vor über einhundert Jahren während der großen Katastrophe von Kultisten entführt wurde.</blockquote>\n<hr>\n<b>Falls sich Ein Versteck im Siegpunktestapel befindet:</b>\n<blockquote>Du hilfst ihr, sich zu erinnern, indem du von den Umständen ihrer Entführung erzählst. Sie beschreibt, dass in den Nachrichten davon berichtet wurde, dass die Kultisten während der Aufstände irgendeine Art von biologischem Kampfstoff verwendet haben.</blockquote>\nFüge diese Karte dem Siegpunktestapel hinzu. \n<hr>\n<b>Ansonsten:</b>\n<blockquote>Sie kann sich nicht mehr daran erinnern, was genau vor so langer Zeit passiert ist. Wie im Halbschlaf wünscht sie dir aber viel Glück.</blockquote>\nHeile 1 Horror. Mische diese Karte in das Scan-Deck zurück.",
+                "text": "::: blockquote\nEine undeutliche Stimme kommt aus der Maschine und erzählt, dass sie Grundschullehrerin war, bis sie vor über einhundert Jahren während der großen Katastrophe von Kultisten entführt wurde.\n:::\n::: hr\n<b>Falls sich Ein Versteck im Siegpunktestapel befindet:</b>\n::: blockquote\nDu hilfst ihr, sich zu erinnern, indem du von den Umständen ihrer Entführung erzählst. Sie beschreibt, dass in den Nachrichten davon berichtet wurde, dass die Kultisten während der Aufstände irgendeine Art von biologischem Kampfstoff verwendet haben.\n:::\nFüge diese Karte dem Siegpunktestapel hinzu. \n::: hr\n<b>Ansonsten:</b>\n::: blockquote\nSie kann sich nicht mehr daran erinnern, was genau vor so langer Zeit passiert ist. Wie im Halbschlaf wünscht sie dir aber viel Glück.\n:::\nHeile 1 Horror. Mische diese Karte in das Scan-Deck zurück.",
                 "victory": "Sieg 1."
             }
         },
@@ -3525,7 +3526,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Dieses experimentelle Raumschiff besitzt einen energiehungrigen Antimateriereaktor, durch den es sehr schnell beschleunigen und abbremsen kann. Es wurde für höchstmögliche Geschwindigkeit und Manövrierbarkeit konstruiert.",
+                "flavor_text": "::: valign center\nDieses experimentelle Raumschiff besitzt einen energiehungrigen Antimateriereaktor, durch den es sehr schnell beschleunigen und abbremsen kann. Es wurde für höchstmögliche Geschwindigkeit und Manövrierbarkeit konstruiert.",
                 "text": "",
                 "traits": "Raumschiff."
             }
@@ -3550,7 +3551,7 @@
             },
             "back": {
                 "name": "Undefinierter Raum",
-                "flavor_text": "<valign>In den leeren Gängen hallt jedes deiner Geräusche wider und kündigt den Schrecken, die hier lauern, dein Kommen an. Du bist in diesem riesigen Puzzle verloren.",
+                "flavor_text": "::: valign center\nIn den leeren Gängen hallt jedes deiner Geräusche wider und kündigt den Schrecken, die hier lauern, dein Kommen an. Du bist in diesem riesigen Puzzle verloren.",
                 "text": "",
                 "traits": "Schule."
             }
@@ -3643,7 +3644,7 @@
             "name": "Die Ankunft des Königs",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Überall im Ballsaal stehen und sitzen Statuen von den Bewohnern des Palasts. Sie sind alle edel für einen Maskenball gekleidet, haben ihre Masken aber abgenommen.\nBei näherer Betrachtung stellst du fest, dass die Statuen in tiefen, dumpfen Tönen sprechen, so als ob die Zeit für sie fast bis zum Stillstand verlangsamt wurde. Flüsternd teilen sie ihre Gerüchte über die Königsfamilie von Carcosa miteinander. Dies ist ein Echo von dem Zeitpunkt, als die Stadt Yhtill, in der dieser Palast steht, zu einem Teil von Carcosa wurde – als die Herrscher dieses Palasts von ihrem unausweichlichen Untergang erfahren haben. Jetzt stehen sie hier, missmutig und unsicher. Seele und Verstand aller Palastbewohner sind wahrhaftig verloren.</blockquote>\nDie Ermittler dürfen als Gruppe beliebig viele ihrer „Erinnerungen“ durchstreichen. Für jeweils 2<per_large> „Erinnerungen“, die dabei durchgestrichen wurden, streiche im Kampagnenlogbuch 1 Zählstrich unter „Drohendes Unheil“ durch.\nFüge diese Karte dem Siegpunktestapel hinzu.",
+                "text": "::: blockquote\nÜberall im Ballsaal stehen und sitzen Statuen von den Bewohnern des Palasts. Sie sind alle edel für einen Maskenball gekleidet, haben ihre Masken aber abgenommen.\nBei näherer Betrachtung stellst du fest, dass die Statuen in tiefen, dumpfen Tönen sprechen, so als ob die Zeit für sie fast bis zum Stillstand verlangsamt wurde. Flüsternd teilen sie ihre Gerüchte über die Königsfamilie von Carcosa miteinander. Dies ist ein Echo von dem Zeitpunkt, als die Stadt Yhtill, in der dieser Palast steht, zu einem Teil von Carcosa wurde – als die Herrscher dieses Palasts von ihrem unausweichlichen Untergang erfahren haben. Jetzt stehen sie hier, missmutig und unsicher. Seele und Verstand aller Palastbewohner sind wahrhaftig verloren.\n:::\nDie Ermittler dürfen als Gruppe beliebig viele ihrer „Erinnerungen“ durchstreichen. Für jeweils 2<per_large> „Erinnerungen“, die dabei durchgestrichen wurden, streiche im Kampagnenlogbuch 1 Zählstrich unter „Drohendes Unheil“ durch.\nFüge diese Karte dem Siegpunktestapel hinzu.",
                 "victory": "Sieg 1."
             },
             "back": {
@@ -3672,7 +3673,7 @@
             "name": "Verborgener Durchgang",
             "front": {
                 "name": "<name>",
-                "flavor_text": "<valign>Ein Riss im Felsen, der zwischen den riesigen Strukturen des Asteroiden kaum auffällt. Der Weg führt direkt in ein dunkles und unübersichtliches Höhlensystem unter der Oberfläche.",
+                "flavor_text": "::: valign center\nEin Riss im Felsen, der zwischen den riesigen Strukturen des Asteroiden kaum auffällt. Der Weg führt direkt in ein dunkles und unübersichtliches Höhlensystem unter der Oberfläche.",
                 "traits": "Oberfläche. Höhle."
             },
             "back": {
@@ -3686,7 +3687,7 @@
             "name": "Nur für dich",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Die Flure hier werden immer unübersichtlicher, und die Kammern, die einst hell beleuchtet und geräumig gewesen sein müssen, sind jetzt dunkel, verstaubt und eng. Du wanderst weiter durch das Labyrinth, bis du eine Kammer erreichst, die durch und durch mit Regalreihen vollgestellt ist.\nJedes Regal steht voller Glasflaschen. Alle Flaschen sind unterschiedlich geformt und gestaltet, und jede Flasche ist mit einem Namen beschriftet. Hier gibt es unzählige dieser Flaschen – es sind wahrscheinlich genug für alle Bewohner des Universums, menschliche und nichtmenschliche, vergangene und zukünftige.\nIrgendwann findest du ein einzelnes dunkles Gefäß in einer Ecke, das dich zu rufen scheint. Du nimmst es in die Hand und siehst deinen Namen auf die Unterseite gekritzelt. Dies ist <b>deine</b> Flasche. Sie wurde für dich gemacht.</blockquote>\nEin beliebiger Ermittler nimmt die beiseitegelegte Schwäche Flüsternde Flasche auf seine Hand und fügt sie seinem Deck hinzu. Sie zählt nicht gegen die Deckgröße jenes Ermittlers. Füge diese Karte dem Siegpunktestapel hinzu.",
+                "text": "::: blockquote\nDie Flure hier werden immer unübersichtlicher, und die Kammern, die einst hell beleuchtet und geräumig gewesen sein müssen, sind jetzt dunkel, verstaubt und eng. Du wanderst weiter durch das Labyrinth, bis du eine Kammer erreichst, die durch und durch mit Regalreihen vollgestellt ist.\nJedes Regal steht voller Glasflaschen. Alle Flaschen sind unterschiedlich geformt und gestaltet, und jede Flasche ist mit einem Namen beschriftet. Hier gibt es unzählige dieser Flaschen – es sind wahrscheinlich genug für alle Bewohner des Universums, menschliche und nichtmenschliche, vergangene und zukünftige.\nIrgendwann findest du ein einzelnes dunkles Gefäß in einer Ecke, das dich zu rufen scheint. Du nimmst es in die Hand und siehst deinen Namen auf die Unterseite gekritzelt. Dies ist <b>deine</b> Flasche. Sie wurde für dich gemacht.\n:::\nEin beliebiger Ermittler nimmt die beiseitegelegte Schwäche Flüsternde Flasche auf seine Hand und fügt sie seinem Deck hinzu. Sie zählt nicht gegen die Deckgröße jenes Ermittlers. Füge diese Karte dem Siegpunktestapel hinzu.",
                 "victory": "Sieg 1."
             },
             "back": {
@@ -3706,7 +3707,7 @@
             "name": "Kybernetische Gehirne 2C-OES187",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Endlich findest du eine Konsole, über die du mit 2C-OES187, dem Hauptcomputer der Tatter-<br>demalion, interagieren kannst. Allerdings wird dir schnell klar, dass du ihn nicht einfach neu verdrahten oder ausschalten kannst. 2C-OES187 ist kein Computer im eigentlichen Sinne, sondern ein kybernetischer Organismus. Tief in der Elektronik der Schiffsbrücke verborgen liegt der Computerkern, und im Computerkern befinden sich die körperlosen Gehirne von sechs jungen Kindern. Diese Gehirne wurden miteinander vernetzt und bilden einen äußerst mächtigen Supercomputer. Die Situation widert dich zutiefst an. Wer würde so etwas tun? Diese jungen Geister dazu zu verdammen, auf ewig Flugbahnen zu berechnen und Algorithmen auszuführen. Du fühlst dich schuldig, weil du weißt, dass du wahrscheinlich ein Teil dieser abscheulichen Besatzung warst.</blockquote>      \nJeder Ermittler (an jedem Ort) notiert einen Zählstrich bei seinen „Erinnerungen“. Rücke zu Szene 2b vor. Füge diese Karte dem Siegpunkte-<br>stapel hinzu.\n",
+                "text": "::: blockquote\nEndlich findest du eine Konsole, über die du mit 2C-OES187, dem Hauptcomputer der Tatter-<br>demalion, interagieren kannst. Allerdings wird dir schnell klar, dass du ihn nicht einfach neu verdrahten oder ausschalten kannst. 2C-OES187 ist kein Computer im eigentlichen Sinne, sondern ein kybernetischer Organismus. Tief in der Elektronik der Schiffsbrücke verborgen liegt der Computerkern, und im Computerkern befinden sich die körperlosen Gehirne von sechs jungen Kindern. Diese Gehirne wurden miteinander vernetzt und bilden einen äußerst mächtigen Supercomputer. Die Situation widert dich zutiefst an. Wer würde so etwas tun? Diese jungen Geister dazu zu verdammen, auf ewig Flugbahnen zu berechnen und Algorithmen auszuführen. Du fühlst dich schuldig, weil du weißt, dass du wahrscheinlich ein Teil dieser abscheulichen Besatzung warst.      \n:::\nJeder Ermittler (an jedem Ort) notiert einen Zählstrich bei seinen „Erinnerungen“. Rücke zu Szene 2b vor. Füge diese Karte dem Siegpunkte-<br>stapel hinzu.\n",
                 "victory": "Sieg 1."
             },
             "back": {
@@ -3789,7 +3790,7 @@
             "name": "Die verlorene Expedition",
             "front": {
                 "name": "<name>",
-                "text": "<b>Wenn du diese Karte zum ersten Mal liest:</b>\n<blockquote>Du findest die Leichen mehrerer Kultisten – das verlorene Erkundungsteam. Sie haben ihre Helme abgenommen und sind durch den plötzlichen Unterdruck gestorben. Als du ihre Notizen durchliest, bestätigen sich deine schlimmsten Befürchtungen. Tassilda existiert nicht mehr in dieser Dimension, sondern ist zu einer Gottheit geworden und herrscht nun an der Seite ihres Vaters, inmitten des Gewebes der Raumzeit – und im Kern aller Sterne.\nDoch die Situation wird noch schwieriger, als die Notizen des Erkundungsteams die wahre Natur des Königs in Gelb enthüllen:\nUnsere Zerstörung gibt ihm eine Gestalt, unsere Gewalt gibt ihm einen Namen, unsere Schreie geben ihm eine Stimme. Er ist kein Gott, ebenso wie die Schwerkraft kein Gott ist, ganz egal, wie viele Leute ihn verehren und ihm eine Persönlichkeit und Intelligenz zuschreiben. Er ist nichts anderes als das thermodynamische Konzept der Entropie – der langsame und unvermeidliche Verfall jedes Systems in absolutes Chaos. Und nach allem Verständnis der Physik kann es nicht aufgehalten werden.</blockquote>\n<hr>\n<b>Lies in jedem Fall Folgendes:</b>\nRücke die aktuelle Szene vor und lege diese Karte wieder beiseite."
+                "text": "<b>Wenn du diese Karte zum ersten Mal liest:</b>\n::: blockquote\nDu findest die Leichen mehrerer Kultisten – das verlorene Erkundungsteam. Sie haben ihre Helme abgenommen und sind durch den plötzlichen Unterdruck gestorben. Als du ihre Notizen durchliest, bestätigen sich deine schlimmsten Befürchtungen. Tassilda existiert nicht mehr in dieser Dimension, sondern ist zu einer Gottheit geworden und herrscht nun an der Seite ihres Vaters, inmitten des Gewebes der Raumzeit – und im Kern aller Sterne.\nDoch die Situation wird noch schwieriger, als die Notizen des Erkundungsteams die wahre Natur des Königs in Gelb enthüllen:\nUnsere Zerstörung gibt ihm eine Gestalt, unsere Gewalt gibt ihm einen Namen, unsere Schreie geben ihm eine Stimme. Er ist kein Gott, ebenso wie die Schwerkraft kein Gott ist, ganz egal, wie viele Leute ihn verehren und ihm eine Persönlichkeit und Intelligenz zuschreiben. Er ist nichts anderes als das thermodynamische Konzept der Entropie – der langsame und unvermeidliche Verfall jedes Systems in absolutes Chaos. Und nach allem Verständnis der Physik kann es nicht aufgehalten werden.\n:::\n::: hr\n<b>Lies in jedem Fall Folgendes:</b>\nRücke die aktuelle Szene vor und lege diese Karte wieder beiseite."
             },
             "back": {
                 "text": "\n\n\n\n"
@@ -3820,11 +3821,11 @@
             "front": {
                 "name": "<name>",
                 "flavor_text": "",
-                "text": "<act>: <b>Scannen.</b> Du suchst nach medizinischen Vorräten. Durchsuche das Scan-Deck nach der obersten Karte, die das unten stehende Symbol besitzt, und ziehe sie. Mische das Scan-Deck.\n</size><center><size 120><image src=\".\\images\\xx\\svg\\connection_heart.svg\"></size><size 20>"
+                "text": "<act>: <b>Scannen.</b> Du suchst nach medizinischen Vorräten. Durchsuche das Scan-Deck nach der obersten Karte, die das unten stehende Symbol besitzt, und ziehe sie. Mische das Scan-Deck.\n::: center\n</size><size 120><image src=\".\\images\\xx\\svg\\connection_heart.svg\"></size><size 20>"
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Die Richtlinien der Kolonien schreiben vor, dass auf Krankenstationen immer ausreichende medizinische Vorräte verschiedenster Arten vorhanden sein müssen.",
+                "flavor_text": "::: valign center\nDie Richtlinien der Kolonien schreiben vor, dass auf Krankenstationen immer ausreichende medizinische Vorräte verschiedenster Arten vorhanden sein müssen.",
                 "text": ""
             }
         },
@@ -3857,7 +3858,7 @@
             "back": {
                 "name": "Systeme online",
                 "flavor_text": "Als das Ionentriebwerk seinen Neustart beginnt, geht die Not-<br>beleuchtung aus. Alles wird dunkel. Vor dir blitzt ein Bild auf – eine Erinnerung. Du stehst vor einem großen goldenen Palast, der älter ist als die Zeit selbst. Ein Thron für eine Königin, die über die unendliche Leere eines sonnenlosen Weltalls herrscht. Als die glimmende Haupt-<br>beleuchtung wieder angeht, hallt ein spitzer Schrei aus dem Kommunikationssystem. Es ist der Klang mehrerer robotischer Kinderstimmen, die im Gleichklang schreien: „Eindringlinge entdeckt! Geht weg! Bitte lasst uns in Ruhe!“",
-                "text": "Mische das beiseitegelegte Begegnungsset <i>Künstliche Intelligenz</i> zusammen mit dem Begegnungs-Ablagestapel in das Begegnungs-<br>deck. Dieses Begegnungsset kann an folgendem Symbol erkannt werden:\n\n<center><size 120><image src=\".\\images\\Artificial Intelligence.png\"></size>\n<left>Rücke zu Agenda 2a und Szene 2a vor. Entferne dabei kein Verderben aus dem Spiel. Bewege alle Verderbensmarker von Agenda 1a auf Agenda 2a.\n\n\n"
+                "text": "Mische das beiseitegelegte Begegnungsset <i>Künstliche Intelligenz</i> zusammen mit dem Begegnungs-Ablagestapel in das Begegnungs-<br>deck. Dieses Begegnungsset kann an folgendem Symbol erkannt werden:\n\n::: center\n<size 120><image src=\".\\images\\Artificial Intelligence.png\"></size>\n::: left\nRücke zu Agenda 2a und Szene 2a vor. Entferne dabei kein Verderben aus dem Spiel. Bewege alle Verderbensmarker von Agenda 1a auf Agenda 2a.\n\n\n"
             }
         },
         "f0c93f89-4251-4c3e-a133-43261e910464": {
@@ -3906,7 +3907,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Ein Schiff dieser Größe braucht Dutzende von Crewmitgliedern, um funktionieren zu können. Wo sind sie alle hin?",
+                "flavor_text": "::: valign center\nEin Schiff dieser Größe braucht Dutzende von Crewmitgliedern, um funktionieren zu können. Wo sind sie alle hin?",
                 "text": ""
             }
         },
@@ -3914,7 +3915,7 @@
             "name": "In die Archive",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Im digitalen Speicher des Schiffs findest du einen Ordner, der Petabytes an Daten enthält. Scheinbar enthalten die Archive der Tatterdemalion die Gehirnscans und Lebensgeschichten hunderter Menschen aus dem 20. und 21. Jahrhundert. Neugierig gibst du deinen eigenen Namen in das Suchfeld ein und bist überrascht, als du Dateien findest, die zu deinem vergangenen Leben passen. Laut diesen Aufzeichnungen wurdest du in eine psychiatrische Anstalt eingewiesen, nachdem du versucht hast, eine Theateraufführung zu sabotieren. Dort hast du den Rest deines Lebens in Isolation verbracht und wolltest alle vor „Carcosa“ und einem Wesen namens „Hastur“ warnen. Nach deinem Tod wurde dein Gehirn von dieser Anstalt konserviert und irgendwann später zu wissenschaftlichen Forschungszwecken eingescannt. Du fühlst Trauer um dein vergangenes Leben, kannst die alte Realität jetzt aber endlich loslassen. Auch wenn dies nicht die Welt ist, die du erwartet hast, hast du eine zweite Chance bekommen, und beschließt, die Fehler deines vergangenen Lebens nicht zu wiederholen.</blockquote> \nJeder Ermittler an deinem Ort notiert einen Zählstrich bei seinen „Erinnerungen“. Du darfst bis zu 2 Horror heilen. Füge diese Karte dem Siegpunktestapel hinzu.\n",
+                "text": "::: blockquote\nIm digitalen Speicher des Schiffs findest du einen Ordner, der Petabytes an Daten enthält. Scheinbar enthalten die Archive der Tatterdemalion die Gehirnscans und Lebensgeschichten hunderter Menschen aus dem 20. und 21. Jahrhundert. Neugierig gibst du deinen eigenen Namen in das Suchfeld ein und bist überrascht, als du Dateien findest, die zu deinem vergangenen Leben passen. Laut diesen Aufzeichnungen wurdest du in eine psychiatrische Anstalt eingewiesen, nachdem du versucht hast, eine Theateraufführung zu sabotieren. Dort hast du den Rest deines Lebens in Isolation verbracht und wolltest alle vor „Carcosa“ und einem Wesen namens „Hastur“ warnen. Nach deinem Tod wurde dein Gehirn von dieser Anstalt konserviert und irgendwann später zu wissenschaftlichen Forschungszwecken eingescannt. Du fühlst Trauer um dein vergangenes Leben, kannst die alte Realität jetzt aber endlich loslassen. Auch wenn dies nicht die Welt ist, die du erwartet hast, hast du eine zweite Chance bekommen, und beschließt, die Fehler deines vergangenen Lebens nicht zu wiederholen. \n:::\nJeder Ermittler an deinem Ort notiert einen Zählstrich bei seinen „Erinnerungen“. Du darfst bis zu 2 Horror heilen. Füge diese Karte dem Siegpunktestapel hinzu.\n",
                 "victory": "Sieg 1."
             },
             "back": {
@@ -3925,7 +3926,7 @@
             "name": "Beweis (MR-D12 „Marder“)",
             "front": {
                 "name": "<name>",
-                "text": "<blockquote>Der medizinische Roboter „Marder“ besitzt zwar kein Bewusstsein, aber das, was dieses Schiff befallen hat, könnte trotzdem seine Systeme infiziert haben und sich auf deinem Schiff weiter ausbreiten. Zum Glück bestätigt das Antivirenprogramm auf dem Hauptcomputer der Nostalgia II, dass keinerlei Systeme des medizinischen Roboters davon betroffen sind.</blockquote>\nMR-D12 „Marder“ ist keine Nachbildung.\nBringe diese Karte neben dem Szenendeck ins Spiel.\n<hr>\n<for> Nachdem du die Storyvorteilskarte MR-D12 „Marder“ vom Scan-Deck gezogen hast: Ziehe die oberste Karte des Begegnungsdecks."
+                "text": "::: blockquote\nDer medizinische Roboter „Marder“ besitzt zwar kein Bewusstsein, aber das, was dieses Schiff befallen hat, könnte trotzdem seine Systeme infiziert haben und sich auf deinem Schiff weiter ausbreiten. Zum Glück bestätigt das Antivirenprogramm auf dem Hauptcomputer der Nostalgia II, dass keinerlei Systeme des medizinischen Roboters davon betroffen sind.\n:::\nMR-D12 „Marder“ ist keine Nachbildung.\nBringe diese Karte neben dem Szenendeck ins Spiel.\n::: hr\n<for> Nachdem du die Storyvorteilskarte MR-D12 „Marder“ vom Scan-Deck gezogen hast: Ziehe die oberste Karte des Begegnungsdecks."
             },
             "back": {
                 "text": "\n\n\n\n"
@@ -3941,7 +3942,7 @@
             },
             "back": {
                 "name": "Undefinierter Raum",
-                "flavor_text": "<valign>In den leeren Gängen hallt jedes deiner Geräusche wider und kündigt den Schrecken, die hier lauern, dein Kommen an. Du bist in diesem riesigen Puzzle verloren.",
+                "flavor_text": "::: valign center\nIn den leeren Gängen hallt jedes deiner Geräusche wider und kündigt den Schrecken, die hier lauern, dein Kommen an. Du bist in diesem riesigen Puzzle verloren.",
                 "traits": "Schule."
             }
         },
@@ -3959,7 +3960,7 @@
             "front": {
                 "name": "<name>",
                 "flavor_text": "In das Glas dieses Zylinders ist ein eindeutig menschliches Symbol eingeritzt. Du kennst es als das Gelbe Zeichen.",
-                "text": "\n<center><size 120><image src=\".\\images\\xx\\svg\\connection_diamond.svg\"></size>",
+                "text": "\n::: center\n<size 120><image src=\".\\images\\xx\\svg\\connection_diamond.svg\"></size>",
                 "traits": "Gehirn."
             }
         },
@@ -4050,7 +4051,7 @@
             },
             "back": {
                 "name": "<name>",
-                "flavor_text": "<valign>Das Dröhnen und die Vibrationen werden deutlich stärker, als du dich dem Reaktor näherst.",
+                "flavor_text": "::: valign center\nDas Dröhnen und die Vibrationen werden deutlich stärker, als du dich dem Reaktor näherst.",
                 "text": ""
             }
         }
